@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29 02:39:23 UTC",
+  "updated_utc": "2026-11-29 02:44:24 UTC",
   "total_episodes": 1830,
   "strategy_stats": {
     "SND": {
@@ -672,6 +672,36 @@
       "opened_epoch": 1795919963.304325,
       "tp1_hit": false,
       "peak_r": 0.228
+    },
+    {
+      "key": "BTCUSD:DERIV_FLOW",
+      "symbol": "BTCUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
+      "regime": "RANGING",
+      "entry_price": 59263.79,
+      "sl_price": 59394.17034,
+      "sl_dist": 130.38034,
+      "tp1_price": 59179.04278,
+      "tp2_price": 59074.73851,
+      "opened_epoch": 1795920262.328043,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    },
+    {
+      "key": "ETHUSD:DERIV_FLOW",
+      "symbol": "ETHUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
+      "regime": "RANGING",
+      "entry_price": 1642.04,
+      "sl_price": 1645.65249,
+      "sl_dist": 3.61249,
+      "tp1_price": 1639.69188,
+      "tp2_price": 1636.80189,
+      "opened_epoch": 1795920264.394103,
+      "tp1_hit": false,
+      "peak_r": 0.0
     }
   ],
   "shadow_cooldowns": {
@@ -694,8 +724,8 @@
     "XAUUSD:SND": 1794811517.619458,
     "EURUSD:ICT": 1795793407.865747,
     "SOLUSD:DERIV_FLOW": 1795919963.304325,
-    "BTCUSD:DERIV_FLOW": 1795901770.605316,
-    "ETHUSD:DERIV_FLOW": 1795902030.123798,
+    "BTCUSD:DERIV_FLOW": 1795920262.328043,
+    "ETHUSD:DERIV_FLOW": 1795920264.394103,
     "EURUSD:BREAKOUT": 1795792516.451569,
     "USDJPY:BREAKOUT": 1795103102.580275,
     "USDJPY:KRONOS": 1795410007.322975,
