@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-11-29 02:49:58 UTC",
-  "total_episodes": 1831,
+  "updated_utc": "2026-11-29 11:00:09 UTC",
+  "total_episodes": 1833,
   "strategy_stats": {
     "SND": {
       "trades": 82,
@@ -38,11 +38,11 @@
       "multiplier": 0.958
     },
     "DERIV_FLOW": {
-      "trades": 585,
-      "wins": 337,
+      "trades": 587,
+      "wins": 339,
       "losses": 245,
-      "ema_r": -0.092,
-      "multiplier": 0.977
+      "ema_r": 0.102,
+      "multiplier": 1.025
     }
   },
   "regime_strategy_multipliers": {
@@ -65,7 +65,7 @@
     "TRENDING_UP:KRONOS": 1.0,
     "TRENDING_UP:BREAKOUT": 0.935,
     "TRENDING_UP:TREND_PULLBACK": 0.941,
-    "RANGING:DERIV_FLOW": 1.163,
+    "RANGING:DERIV_FLOW": 1.201,
     "TRENDING_DOWN:DERIV_FLOW": 1.247,
     "SESSION_SWEEP_WINDOW:DERIV_FLOW": 1.083,
     "MACRO_NEWS_WINDOW:SND": 0.984,
@@ -659,32 +659,47 @@
   "live_episodes": 42,
   "active_shadow_trades": [
     {
-      "key": "SOLUSD:DERIV_FLOW",
-      "symbol": "SOLUSD",
-      "strategy_name": "DERIV_FLOW",
-      "direction": "SHORT",
-      "regime": "RANGING",
-      "entry_price": 70.34,
-      "sl_price": 70.51566,
-      "sl_dist": 0.17566,
-      "tp1_price": 70.22582,
-      "tp2_price": 70.0853,
-      "opened_epoch": 1795919963.304325,
-      "tp1_hit": false,
-      "peak_r": 0.228
-    },
-    {
       "key": "BTCUSD:DERIV_FLOW",
       "symbol": "BTCUSD",
       "strategy_name": "DERIV_FLOW",
       "direction": "SHORT",
-      "regime": "RANGING",
-      "entry_price": 59263.79,
-      "sl_price": 59394.17034,
-      "sl_dist": 130.38034,
-      "tp1_price": 59179.04278,
-      "tp2_price": 59074.73851,
-      "opened_epoch": 1795920262.328043,
+      "regime": "TRENDING_DOWN",
+      "entry_price": 58513.88,
+      "sl_price": 58687.6511,
+      "sl_dist": 173.7711,
+      "tp1_price": 58400.92879,
+      "tp2_price": 58261.91191,
+      "opened_epoch": 1795950005.90224,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    },
+    {
+      "key": "ETHUSD:DERIV_FLOW",
+      "symbol": "ETHUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
+      "regime": "TRENDING_DOWN",
+      "entry_price": 1616.17,
+      "sl_price": 1622.45339,
+      "sl_dist": 6.28339,
+      "tp1_price": 1612.0858,
+      "tp2_price": 1607.05908,
+      "opened_epoch": 1795950007.777009,
+      "tp1_hit": false,
+      "peak_r": 0.005
+    },
+    {
+      "key": "SOLUSD:DERIV_FLOW",
+      "symbol": "SOLUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
+      "regime": "TRENDING_DOWN",
+      "entry_price": 69.43,
+      "sl_price": 69.68846,
+      "sl_dist": 0.25846,
+      "tp1_price": 69.262,
+      "tp2_price": 69.05523,
+      "opened_epoch": 1795950009.221488,
       "tp1_hit": false,
       "peak_r": 0.0
     }
@@ -708,9 +723,9 @@
     "XAUUSD:BREAKOUT": 1795104314.563999,
     "XAUUSD:SND": 1794811517.619458,
     "EURUSD:ICT": 1795793407.865747,
-    "SOLUSD:DERIV_FLOW": 1795919963.304325,
-    "BTCUSD:DERIV_FLOW": 1795920262.328043,
-    "ETHUSD:DERIV_FLOW": 1795920264.394103,
+    "SOLUSD:DERIV_FLOW": 1795950009.221488,
+    "BTCUSD:DERIV_FLOW": 1795950005.90224,
+    "ETHUSD:DERIV_FLOW": 1795950007.777009,
     "EURUSD:BREAKOUT": 1795792516.451569,
     "USDJPY:BREAKOUT": 1795103102.580275,
     "USDJPY:KRONOS": 1795410007.322975,
@@ -723,7 +738,7 @@
     "EURUSD:SND": 1794841214.521494,
     "USDJPY:SND": 1795107610.766821
   },
-  "shadow_episodes": 1771,
+  "shadow_episodes": 1773,
   "probation_strategies": [
     "SND"
   ]
