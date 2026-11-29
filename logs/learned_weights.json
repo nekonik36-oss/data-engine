@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29 19:08:29 UTC",
+  "updated_utc": "2026-11-29 19:13:58 UTC",
   "total_episodes": 1836,
   "strategy_stats": {
     "SND": {
@@ -672,6 +672,21 @@
       "opened_epoch": 1795979309.537626,
       "tp1_hit": false,
       "peak_r": 0.199
+    },
+    {
+      "key": "BTCUSD:DERIV_FLOW",
+      "symbol": "BTCUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
+      "regime": "TRENDING_UP",
+      "entry_price": 60661.43,
+      "sl_price": 60884.94169,
+      "sl_dist": 223.51169,
+      "tp1_price": 60516.1474,
+      "tp2_price": 60337.33805,
+      "opened_epoch": 1795979638.185705,
+      "tp1_hit": false,
+      "peak_r": 0.315
     }
   ],
   "shadow_cooldowns": {
@@ -694,7 +709,7 @@
     "XAUUSD:SND": 1794811517.619458,
     "EURUSD:ICT": 1795793407.865747,
     "SOLUSD:DERIV_FLOW": 1795950009.221488,
-    "BTCUSD:DERIV_FLOW": 1795950005.90224,
+    "BTCUSD:DERIV_FLOW": 1795979638.185705,
     "ETHUSD:DERIV_FLOW": 1795979309.537626,
     "EURUSD:BREAKOUT": 1795792516.451569,
     "USDJPY:BREAKOUT": 1795103102.580275,

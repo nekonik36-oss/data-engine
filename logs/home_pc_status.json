@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-29 19:13:25 UTC",
+  "updated_utc": "2026-11-29 19:16:11 UTC",
   "hostname": "runnervm3lb7s",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 60614.96,
-    "ETHUSD": 1672.41,
-    "SOLUSD": 72.61
+    "BTCUSD": 60616.64,
+    "ETHUSD": 1671.93,
+    "SOLUSD": 72.56
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-11-29 19:08:29 UTC",
+    "updated_utc": "2026-11-29 19:13:58 UTC",
     "total_episodes": 1836,
     "strategy_stats": {
       "SND": {
@@ -1259,6 +1259,21 @@
         "opened_epoch": 1795979309.537626,
         "tp1_hit": false,
         "peak_r": 0.199
+      },
+      {
+        "key": "BTCUSD:DERIV_FLOW",
+        "symbol": "BTCUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "TRENDING_UP",
+        "entry_price": 60661.43,
+        "sl_price": 60884.94169,
+        "sl_dist": 223.51169,
+        "tp1_price": 60516.1474,
+        "tp2_price": 60337.33805,
+        "opened_epoch": 1795979638.185705,
+        "tp1_hit": false,
+        "peak_r": 0.315
       }
     ],
     "shadow_cooldowns": {
@@ -1281,7 +1296,7 @@
       "XAUUSD:SND": 1794811517.619458,
       "EURUSD:ICT": 1795793407.865747,
       "SOLUSD:DERIV_FLOW": 1795950009.221488,
-      "BTCUSD:DERIV_FLOW": 1795950005.90224,
+      "BTCUSD:DERIV_FLOW": 1795979638.185705,
       "ETHUSD:DERIV_FLOW": 1795979309.537626,
       "EURUSD:BREAKOUT": 1795792516.451569,
       "USDJPY:BREAKOUT": 1795103102.580275,
@@ -1300,7 +1315,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Gov Ueda Speaks @ 2026-11-30 01:05 UTC (in 5h 51m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Gov Ueda Speaks @ 2026-11-30 01:05 UTC (in 5h 48m)",
   "deriv_flow_status": "Graduated Live (590 eps, 57.8% WR, -0.14R EMA)",
-  "cycle_count": 10
+  "cycle_count": 15
 }
