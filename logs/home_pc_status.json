@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-30 10:23:46 UTC",
+  "updated_utc": "2026-11-30 10:26:00 UTC",
   "hostname": "runnervm3lb7s",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 59656.02,
-    "ETHUSD": 1662.74,
-    "SOLUSD": 71.73
+    "BTCUSD": 59666.0,
+    "ETHUSD": 1663.58,
+    "SOLUSD": 71.74
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-11-30 10:20:23 UTC",
-    "total_episodes": 1846,
+    "updated_utc": "2026-11-30 10:25:59 UTC",
+    "total_episodes": 1847,
     "strategy_stats": {
       "SND": {
         "trades": 83,
@@ -597,11 +597,11 @@
         "multiplier": 0.995
       },
       "ICT": {
-        "trades": 429,
-        "wins": 219,
+        "trades": 430,
+        "wins": 220,
         "losses": 207,
-        "ema_r": 0.114,
-        "multiplier": 1.029
+        "ema_r": 0.198,
+        "multiplier": 1.05
       },
       "BREAKOUT": {
         "trades": 314,
@@ -641,7 +641,7 @@
       "SESSION_SWEEP_WINDOW:ICT": 0.921,
       "SESSION_SWEEP_WINDOW:BREAKOUT": 1.002,
       "SESSION_SWEEP_WINDOW:KRONOS": 0.743,
-      "TRENDING_DOWN:ICT": 0.984,
+      "TRENDING_DOWN:ICT": 1.003,
       "TRENDING_DOWN:KRONOS": 1.148,
       "RANGING:BREAKOUT": 1.114,
       "RANGING:SND": 1.066,
@@ -1246,21 +1246,6 @@
     "live_episodes": 42,
     "active_shadow_trades": [
       {
-        "key": "ETHUSD:ICT",
-        "symbol": "ETHUSD",
-        "strategy_name": "ICT",
-        "direction": "LONG",
-        "regime": "TRENDING_DOWN",
-        "entry_price": 1655.75,
-        "sl_price": 1650.76238,
-        "sl_dist": 4.98762,
-        "tp1_price": 1658.99195,
-        "tp2_price": 1662.98204,
-        "opened_epoch": 1796033922.649893,
-        "tp1_hit": true,
-        "peak_r": 1.401
-      },
-      {
         "key": "SOLUSD:ICT",
         "symbol": "SOLUSD",
         "strategy_name": "ICT",
@@ -1288,7 +1273,7 @@
         "tp2_price": 59900.99553,
         "opened_epoch": 1796034022.920581,
         "tp1_hit": false,
-        "peak_r": 0.001
+        "peak_r": 0.06
       },
       {
         "key": "ETHUSD:BREAKOUT",
@@ -1303,7 +1288,7 @@
         "tp2_price": 1670.65613,
         "opened_epoch": 1796034023.854618,
         "tp1_hit": false,
-        "peak_r": 0.065
+        "peak_r": 0.212
       }
     ],
     "shadow_cooldowns": {
@@ -1340,12 +1325,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 1786,
+    "shadow_episodes": 1787,
     "probation_strategies": [
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Average Hourly Earnings m/m @ 2026-12-04 13:30 UTC (in 99h 6m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Average Hourly Earnings m/m @ 2026-12-04 13:30 UTC (in 99h 4m)",
   "deriv_flow_status": "Graduated Live (595 eps, 57.8% WR, +0.01R EMA)",
-  "cycle_count": 10
+  "cycle_count": 14
 }
