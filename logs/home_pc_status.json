@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-30 10:26:34 UTC",
+  "updated_utc": "2026-11-30 10:28:49 UTC",
   "hostname": "runnervm3lb7s",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 59660.76,
-    "ETHUSD": 1663.32,
-    "SOLUSD": 71.7
+    "BTCUSD": 59626.55,
+    "ETHUSD": 1662.51,
+    "SOLUSD": 71.58
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-11-30 10:25:59 UTC",
-    "total_episodes": 1847,
+    "updated_utc": "2026-11-30 10:28:49 UTC",
+    "total_episodes": 1848,
     "strategy_stats": {
       "SND": {
         "trades": 83,
@@ -597,11 +597,11 @@
         "multiplier": 0.995
       },
       "ICT": {
-        "trades": 430,
-        "wins": 220,
+        "trades": 431,
+        "wins": 221,
         "losses": 207,
-        "ema_r": 0.198,
-        "multiplier": 1.05
+        "ema_r": 0.219,
+        "multiplier": 1.055
       },
       "BREAKOUT": {
         "trades": 314,
@@ -638,7 +638,7 @@
       "SESSION_SWEEP_WINDOW:TREND_PULLBACK": 0.846,
       "RANGING:TREND_PULLBACK": 1.136,
       "TRENDING_DOWN:TREND_PULLBACK": 1.138,
-      "SESSION_SWEEP_WINDOW:ICT": 0.921,
+      "SESSION_SWEEP_WINDOW:ICT": 0.928,
       "SESSION_SWEEP_WINDOW:BREAKOUT": 1.002,
       "SESSION_SWEEP_WINDOW:KRONOS": 0.743,
       "TRENDING_DOWN:ICT": 1.003,
@@ -1246,21 +1246,6 @@
     "live_episodes": 42,
     "active_shadow_trades": [
       {
-        "key": "SOLUSD:ICT",
-        "symbol": "SOLUSD",
-        "strategy_name": "ICT",
-        "direction": "LONG",
-        "regime": "SESSION_SWEEP_WINDOW",
-        "entry_price": 71.54,
-        "sl_price": 71.28858,
-        "sl_dist": 0.25142,
-        "tp1_price": 71.70342,
-        "tp2_price": 71.90456,
-        "opened_epoch": 1796033924.78961,
-        "tp1_hit": true,
-        "peak_r": 0.875
-      },
-      {
         "key": "BTCUSD:BREAKOUT",
         "symbol": "BTCUSD",
         "strategy_name": "BREAKOUT",
@@ -1325,12 +1310,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 1787,
+    "shadow_episodes": 1788,
     "probation_strategies": [
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Average Hourly Earnings m/m @ 2026-12-04 13:30 UTC (in 99h 3m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Average Hourly Earnings m/m @ 2026-12-04 13:30 UTC (in 99h 1m)",
   "deriv_flow_status": "Graduated Live (595 eps, 57.8% WR, +0.01R EMA)",
-  "cycle_count": 15
+  "cycle_count": 19
 }
