@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04 08:29:06 UTC",
+  "updated_utc": "2026-12-04 08:31:51 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 50153.88,
-    "ETHUSD": 1536.79,
-    "SOLUSD": 66.2
+    "BTCUSD": 50247.9,
+    "ETHUSD": 1538.97,
+    "SOLUSD": 66.26
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-04 08:26:52 UTC",
+    "updated_utc": "2026-12-04 08:30:12 UTC",
     "total_episodes": 1865,
     "strategy_stats": {
       "SND": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 1525.94216,
         "opened_epoch": 1796372480.078084,
         "tp1_hit": false,
-        "peak_r": 0.572
+        "peak_r": 0.585
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1273,7 +1273,7 @@
         "tp2_price": 65.79167,
         "opened_epoch": 1796372482.100849,
         "tp1_hit": true,
-        "peak_r": 0.735
+        "peak_r": 0.788
       },
       {
         "key": "BTCUSD:DERIV_FLOW",
@@ -1289,6 +1289,21 @@
         "opened_epoch": 1796372812.100715,
         "tp1_hit": false,
         "peak_r": 0.458
+      },
+      {
+        "key": "SOLUSD:BREAKOUT",
+        "symbol": "SOLUSD",
+        "strategy_name": "BREAKOUT",
+        "direction": "SHORT",
+        "regime": "TRENDING_DOWN",
+        "entry_price": 66.15,
+        "sl_price": 66.72568,
+        "sl_dist": 0.57568,
+        "tp1_price": 65.77581,
+        "tp2_price": 65.31526,
+        "opened_epoch": 1796373012.393343,
+        "tp1_hit": false,
+        "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
@@ -1297,7 +1312,7 @@
       "BTCUSD:KRONOS": 1795403120.463123,
       "ETHUSD:BREAKOUT": 1796034023.854618,
       "ETHUSD:KRONOS": 1795404309.575976,
-      "SOLUSD:BREAKOUT": 1795702392.03011,
+      "SOLUSD:BREAKOUT": 1796373012.393343,
       "SOLUSD:KRONOS": 1795414818.395955,
       "BTCUSD:ICT": 1796303731.470086,
       "SOLUSD:SND": 1796001903.284292,
@@ -1330,7 +1345,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Average Hourly Earnings m/m @ 2026-12-04 13:30 UTC (in 5h 0m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Average Hourly Earnings m/m @ 2026-12-04 13:30 UTC (in 4h 58m)",
   "deriv_flow_status": "Graduated Live (603 eps, 57.5% WR, +0.02R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
