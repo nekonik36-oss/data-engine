@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04 08:26:18 UTC",
+  "updated_utc": "2026-12-04 08:29:06 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 50297.52,
-    "ETHUSD": 1539.34,
-    "SOLUSD": 66.34
+    "BTCUSD": 50153.88,
+    "ETHUSD": 1536.79,
+    "SOLUSD": 66.2
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-04 08:21:22 UTC",
+    "updated_utc": "2026-12-04 08:26:52 UTC",
     "total_episodes": 1865,
     "strategy_stats": {
       "SND": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 1525.94216,
         "opened_epoch": 1796372480.078084,
         "tp1_hit": false,
-        "peak_r": 0.365
+        "peak_r": 0.572
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1272,8 +1272,23 @@
         "tp1_price": 66.24868,
         "tp2_price": 65.79167,
         "opened_epoch": 1796372482.100849,
+        "tp1_hit": true,
+        "peak_r": 0.735
+      },
+      {
+        "key": "BTCUSD:DERIV_FLOW",
+        "symbol": "BTCUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "TRENDING_DOWN",
+        "entry_price": 50404.4,
+        "sl_price": 50955.6515,
+        "sl_dist": 551.2515,
+        "tp1_price": 50046.08652,
+        "tp2_price": 49605.08532,
+        "opened_epoch": 1796372812.100715,
         "tp1_hit": false,
-        "peak_r": 0.49
+        "peak_r": 0.458
       }
     ],
     "shadow_cooldowns": {
@@ -1296,7 +1311,7 @@
       "XAUUSD:SND": 1794811517.619458,
       "EURUSD:ICT": 1795793407.865747,
       "SOLUSD:DERIV_FLOW": 1796372482.100849,
-      "BTCUSD:DERIV_FLOW": 1796209130.086228,
+      "BTCUSD:DERIV_FLOW": 1796372812.100715,
       "ETHUSD:DERIV_FLOW": 1796372480.078084,
       "EURUSD:BREAKOUT": 1795792516.451569,
       "USDJPY:BREAKOUT": 1795103102.580275,
@@ -1315,7 +1330,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Average Hourly Earnings m/m @ 2026-12-04 13:30 UTC (in 5h 3m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Average Hourly Earnings m/m @ 2026-12-04 13:30 UTC (in 5h 0m)",
   "deriv_flow_status": "Graduated Live (603 eps, 57.5% WR, +0.02R EMA)",
-  "cycle_count": 10
+  "cycle_count": 15
 }
