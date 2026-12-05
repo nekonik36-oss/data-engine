@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05 07:48:20 UTC",
+  "updated_utc": "2026-12-05 07:51:02 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 44858.24,
-    "ETHUSD": 1408.73,
-    "SOLUSD": 57.59
+    "BTCUSD": 44751.26,
+    "ETHUSD": 1407.31,
+    "SOLUSD": 57.47
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-05 07:46:10 UTC",
+    "updated_utc": "2026-12-05 07:50:30 UTC",
     "total_episodes": 1872,
     "strategy_stats": {
       "SND": {
@@ -1244,7 +1244,38 @@
       }
     ],
     "live_episodes": 42,
-    "active_shadow_trades": [],
+    "active_shadow_trades": [
+      {
+        "key": "BTCUSD:ICT",
+        "symbol": "BTCUSD",
+        "strategy_name": "ICT",
+        "direction": "SHORT",
+        "regime": "RANGING",
+        "entry_price": 44767.9,
+        "sl_price": 45154.29807,
+        "sl_dist": 386.39807,
+        "tp1_price": 44516.74126,
+        "tp2_price": 44207.6228,
+        "opened_epoch": 1796457028.869337,
+        "tp1_hit": false,
+        "peak_r": 0.043
+      },
+      {
+        "key": "SOLUSD:ICT",
+        "symbol": "SOLUSD",
+        "strategy_name": "ICT",
+        "direction": "SHORT",
+        "regime": "RANGING",
+        "entry_price": 57.56,
+        "sl_price": 58.03848,
+        "sl_dist": 0.47848,
+        "tp1_price": 57.24899,
+        "tp2_price": 56.86621,
+        "opened_epoch": 1796457030.175088,
+        "tp1_hit": false,
+        "peak_r": 0.188
+      }
+    ],
     "shadow_cooldowns": {
       "ETHUSD:ICT": 1796209534.184458,
       "BTCUSD:BREAKOUT": 1796034022.920581,
@@ -1253,9 +1284,9 @@
       "ETHUSD:KRONOS": 1795404309.575976,
       "SOLUSD:BREAKOUT": 1796373012.393343,
       "SOLUSD:KRONOS": 1795414818.395955,
-      "BTCUSD:ICT": 1796404539.918445,
+      "BTCUSD:ICT": 1796457028.869337,
       "SOLUSD:SND": 1796001903.284292,
-      "SOLUSD:ICT": 1796209502.195539,
+      "SOLUSD:ICT": 1796457030.175088,
       "ETHUSD:TREND_PULLBACK": 1796127302.830851,
       "BTCUSD:TREND_PULLBACK": 1796127300.989517,
       "SOLUSD:TREND_PULLBACK": 1795755921.465718,
@@ -1286,5 +1317,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (608 eps, 57.5% WR, +0.14R EMA)",
-  "cycle_count": 5
+  "cycle_count": 10
 }
