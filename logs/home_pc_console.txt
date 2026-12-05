@@ -60,3 +60,29 @@
   [BTCUSD (M5  Live data-api.binance.vision)] Price=44751.26   | Watching for A+ Sniper setup...
   [ETHUSD (M5  Live data-api.binance.vision)] Price=1407.31    | Watching for A+ Sniper setup...
   [SOLUSD (M5  Live data-api.binance.vision)] Price=57.47      | Watching for A+ Sniper setup...
+
+[2026-12-05 07:51:33 UTC] Scanning 24/7 Crypto (BTC/ETH/SOL) + Forex | Open Trades: 0 | Record: 18W-32L ($-507.93) | Equity: $9,492.07
+  [BTCUSD (M5  Live data-api.binance.vision)] Price=44840.2    | Watching for A+ Sniper setup...
+  [ETHUSD (M5  Live data-api.binance.vision)] Price=1407.65    | Watching for A+ Sniper setup...
+==========================================================================
+  HIGH-CONFLUENCE SETUP DETECTED | SOLUSD (M5) | SELL (SHORT)
+==========================================================================
+  Timestamp (UTC)   : 2026-12-05 07:45 UTC
+  Market Regime     : RANGING
+  Confluence Score  : 87.1 / 100.0  [HYBRID_REGIME_KRONOS]
+--------------------------------------------------------------------------
+  Entry Price       : 57.56000
+  Stop Loss (SL)    : 58.28354  (Invalidation + ATR Buffer)
+  Take Profit 1     : 57.01734  (0.8R -> Close 50% & Move SL to BE)
+  Take Profit 2     : 56.40233  (1.6R -> Runner Target)
+  Suggested Lot     : 6.55 lots  (Risk: $47.39 / 0.50%)
+--------------------------------------------------------------------------
+  STRATEGY BREAKDOWN (Why this setup triggered):
+    [AGREES ] ICT             (conf   90%): BSL Liquidity Sweep above 58.090 (high 58.140) + Bearish FVG [57.750-57.900]
+    [NEUTRAL] BREAKOUT        (conf    0%): Inside compression box [57.17 - 58.14]
+    [NEUTRAL] TREND_PULLBACK  (conf    0%): Waiting for H1-aligned Connors RSI(2) pullback break
+    [AGREES ] DERIV_FLOW      (conf   88%): [okx_swap_full] Bearish Long-Squeeze Flow: Crowd 78% Long, Seller Taker 0.92x, Perp Discount -7.0bps
+--------------------------------------------------------------------------
+  KRONOS AI FORECAST (NeoQuasar/Kronos-base [Offline-Ready Simulation]): 10-Path Forecast: Bullish=24.1%, Bearish=75.9% | Expected 8-Bar Drift=-0.74 ATR
+==========================================================================
+  [COPILOT MODE: signal_only] Setup displayed for manual review. No automated order was placed.
