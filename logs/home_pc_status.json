@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06 20:59:18 UTC",
+  "updated_utc": "2026-12-06 21:02:03 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 46784.46,
-    "ETHUSD": 1452.4,
-    "SOLUSD": 62.28
+    "BTCUSD": 46694.96,
+    "ETHUSD": 1449.63,
+    "SOLUSD": 62.2
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-06 20:57:04 UTC",
+    "updated_utc": "2026-12-06 21:00:24 UTC",
     "total_episodes": 1892,
     "strategy_stats": {
       "SND": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 46325.96011,
         "opened_epoch": 1796590622.861225,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.185
       },
       {
         "key": "ETHUSD:DERIV_FLOW",
@@ -1274,10 +1274,25 @@
         "opened_epoch": 1796590624.678692,
         "tp1_hit": false,
         "peak_r": 0.0
+      },
+      {
+        "key": "ETHUSD:ICT",
+        "symbol": "ETHUSD",
+        "strategy_name": "ICT",
+        "direction": "SHORT",
+        "regime": "TRENDING_UP",
+        "entry_price": 1452.12,
+        "sl_price": 1459.42661,
+        "sl_dist": 7.30661,
+        "tp1_price": 1447.37071,
+        "tp2_price": 1441.52542,
+        "opened_epoch": 1796590824.403661,
+        "tp1_hit": false,
+        "peak_r": 0.383
       }
     ],
     "shadow_cooldowns": {
-      "ETHUSD:ICT": 1796490018.356251,
+      "ETHUSD:ICT": 1796590824.403661,
       "BTCUSD:BREAKOUT": 1796511611.873138,
       "BTCUSD:KRONOS": 1795403120.463123,
       "ETHUSD:BREAKOUT": 1796511612.504941,
@@ -1315,7 +1330,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 16h 30m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 16h 28m)",
   "deriv_flow_status": "Graduated Live (618 eps, 57.9% WR, +0.30R EMA)",
-  "cycle_count": 5
+  "cycle_count": 10
 }
