@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06 21:04:50 UTC",
+  "updated_utc": "2026-12-06 21:07:35 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 46624.1,
-    "ETHUSD": 1446.75,
-    "SOLUSD": 62.11
+    "BTCUSD": 46558.62,
+    "ETHUSD": 1446.12,
+    "SOLUSD": 62.0
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-06 21:00:24 UTC",
+    "updated_utc": "2026-12-06 21:05:24 UTC",
     "total_episodes": 1892,
     "strategy_stats": {
       "SND": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 46325.96011,
         "opened_epoch": 1796590622.861225,
         "tp1_hit": false,
-        "peak_r": 0.339
+        "peak_r": 0.583
       },
       {
         "key": "ETHUSD:DERIV_FLOW",
@@ -1288,7 +1288,22 @@
         "tp2_price": 1441.52542,
         "opened_epoch": 1796590824.403661,
         "tp1_hit": true,
-        "peak_r": 0.735
+        "peak_r": 0.938
+      },
+      {
+        "key": "SOLUSD:ICT",
+        "symbol": "SOLUSD",
+        "strategy_name": "ICT",
+        "direction": "SHORT",
+        "regime": "RANGING",
+        "entry_price": 62.08,
+        "sl_price": 62.39865,
+        "sl_dist": 0.31865,
+        "tp1_price": 61.87288,
+        "tp2_price": 61.61796,
+        "opened_epoch": 1796591124.644914,
+        "tp1_hit": false,
+        "peak_r": 0.345
       }
     ],
     "shadow_cooldowns": {
@@ -1301,7 +1316,7 @@
       "SOLUSD:KRONOS": 1795414818.395955,
       "BTCUSD:ICT": 1796590622.861225,
       "SOLUSD:SND": 1796001903.284292,
-      "SOLUSD:ICT": 1796528615.409378,
+      "SOLUSD:ICT": 1796591124.644914,
       "ETHUSD:TREND_PULLBACK": 1796127302.830851,
       "BTCUSD:TREND_PULLBACK": 1796127300.989517,
       "SOLUSD:TREND_PULLBACK": 1795755921.465718,
@@ -1330,7 +1345,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 16h 25m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 16h 22m)",
   "deriv_flow_status": "Graduated Live (618 eps, 57.9% WR, +0.30R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
