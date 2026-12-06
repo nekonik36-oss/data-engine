@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06 03:43:35 UTC",
+  "updated_utc": "2026-12-06 03:45:13 UTC",
   "total_episodes": 1884,
   "strategy_stats": {
     "SND": {
@@ -671,7 +671,7 @@
       "tp2_price": 1380.9996,
       "opened_epoch": 1796528613.491453,
       "tp1_hit": false,
-      "peak_r": 0.052
+      "peak_r": 0.116
     },
     {
       "key": "SOLUSD:DERIV_FLOW",
@@ -686,7 +686,7 @@
       "tp2_price": 60.23056,
       "opened_epoch": 1796528615.407872,
       "tp1_hit": false,
-      "peak_r": 0.0
+      "peak_r": 0.018
     },
     {
       "key": "SOLUSD:ICT",
@@ -701,7 +701,22 @@
       "tp2_price": 58.62944,
       "opened_epoch": 1796528615.409378,
       "tp1_hit": false,
-      "peak_r": 0.072
+      "peak_r": 0.091
+    },
+    {
+      "key": "BTCUSD:ICT",
+      "symbol": "BTCUSD",
+      "strategy_name": "ICT",
+      "direction": "SHORT",
+      "regime": "TRENDING_UP",
+      "entry_price": 44284.34,
+      "sl_price": 44617.54916,
+      "sl_dist": 333.20916,
+      "tp1_price": 44067.75405,
+      "tp2_price": 43801.18672,
+      "opened_epoch": 1796528713.960499,
+      "tp1_hit": false,
+      "peak_r": 0.05
     }
   ],
   "shadow_cooldowns": {
@@ -712,7 +727,7 @@
     "ETHUSD:KRONOS": 1795404309.575976,
     "SOLUSD:BREAKOUT": 1796511613.109912,
     "SOLUSD:KRONOS": 1795414818.395955,
-    "BTCUSD:ICT": 1796457028.869337,
+    "BTCUSD:ICT": 1796528713.960499,
     "SOLUSD:SND": 1796001903.284292,
     "SOLUSD:ICT": 1796528615.409378,
     "ETHUSD:TREND_PULLBACK": 1796127302.830851,
