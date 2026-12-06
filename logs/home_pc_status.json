@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06 12:40:28 UTC",
+  "updated_utc": "2026-12-06 12:42:42 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 46946.36,
-    "ETHUSD": 1447.0,
-    "SOLUSD": 61.71
+    "BTCUSD": 47154.22,
+    "ETHUSD": 1448.02,
+    "SOLUSD": 61.93
   },
   "active_trades": {},
   "bot_stats": {
@@ -1257,8 +1257,8 @@
         "tp1_price": 47090.64227,
         "tp2_price": 47456.6389,
         "opened_epoch": 1796560824.302613,
-        "tp1_hit": false,
-        "peak_r": 0.335
+        "tp1_hit": true,
+        "peak_r": 0.789
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1273,7 +1273,7 @@
         "tp2_price": 62.3692,
         "opened_epoch": 1796560828.297701,
         "tp1_hit": false,
-        "peak_r": 0.121
+        "peak_r": 0.565
       }
     ],
     "shadow_cooldowns": {
@@ -1315,7 +1315,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 24h 49m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 24h 47m)",
   "deriv_flow_status": "Graduated Live (616 eps, 57.7% WR, +0.27R EMA)",
-  "cycle_count": 1
+  "cycle_count": 5
 }
