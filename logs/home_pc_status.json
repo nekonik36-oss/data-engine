@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07 12:00:43 UTC",
+  "updated_utc": "2026-12-07 12:03:28 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 47577.99,
-    "ETHUSD": 1478.86,
-    "SOLUSD": 62.2
+    "BTCUSD": 47414.99,
+    "ETHUSD": 1474.66,
+    "SOLUSD": 61.91
   },
   "active_trades": {},
   "bot_stats": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 1466.23458,
         "opened_epoch": 1796644538.535608,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.595
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1272,8 +1272,8 @@
         "tp1_price": 62.01211,
         "tp2_price": 61.69471,
         "opened_epoch": 1796644540.297629,
-        "tp1_hit": false,
-        "peak_r": 0.176
+        "tp1_hit": true,
+        "peak_r": 0.907
       },
       {
         "key": "SOLUSD:ICT",
@@ -1303,7 +1303,7 @@
         "tp2_price": 47982.34971,
         "opened_epoch": 1796644805.03479,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.12
       },
       {
         "key": "ETHUSD:ICT",
@@ -1318,7 +1318,7 @@
         "tp2_price": 1490.80755,
         "opened_epoch": 1796644806.534498,
         "tp1_hit": false,
-        "peak_r": 0.005
+        "peak_r": 0.139
       }
     ],
     "shadow_cooldowns": {
@@ -1360,7 +1360,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 1h 29m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 1h 26m)",
   "deriv_flow_status": "Graduated Live (621 eps, 57.8% WR, +0.18R EMA)",
-  "cycle_count": 10
+  "cycle_count": 15
 }
