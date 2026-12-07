@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07 02:30:05 UTC",
+  "updated_utc": "2026-12-07 02:32:53 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "statistical_mc_fallback",
   "latest_prices": {
-    "BTCUSD": 47037.5,
-    "ETHUSD": 1458.47,
-    "SOLUSD": 61.78
+    "BTCUSD": 46926.03,
+    "ETHUSD": 1455.05,
+    "SOLUSD": 61.66
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-07 02:22:18 UTC",
+    "updated_utc": "2026-12-07 02:32:19 UTC",
     "total_episodes": 1896,
     "strategy_stats": {
       "SND": {
@@ -1259,6 +1259,21 @@
         "opened_epoch": 1796610138.521874,
         "tp1_hit": false,
         "peak_r": 0.483
+      },
+      {
+        "key": "ETHUSD:DERIV_FLOW",
+        "symbol": "ETHUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "TRENDING_UP",
+        "entry_price": 1458.63,
+        "sl_price": 1469.63686,
+        "sl_dist": 11.00686,
+        "tp1_price": 1451.47554,
+        "tp2_price": 1442.67005,
+        "opened_epoch": 1796610739.107226,
+        "tp1_hit": false,
+        "peak_r": 0.325
       }
     ],
     "shadow_cooldowns": {
@@ -1282,7 +1297,7 @@
       "EURUSD:ICT": 1795793407.865747,
       "SOLUSD:DERIV_FLOW": 1796610138.521874,
       "BTCUSD:DERIV_FLOW": 1796560824.302613,
-      "ETHUSD:DERIV_FLOW": 1796590624.678692,
+      "ETHUSD:DERIV_FLOW": 1796610739.107226,
       "EURUSD:BREAKOUT": 1795792516.451569,
       "USDJPY:BREAKOUT": 1795103102.580275,
       "USDJPY:KRONOS": 1795410007.322975,
@@ -1300,7 +1315,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 10h 59m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 10h 57m)",
   "deriv_flow_status": "Graduated Live (619 eps, 58.0% WR, +0.36R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
