@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-07 11:57:52 UTC",
+  "updated_utc": "2026-12-07 12:00:43 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 47642.16,
-    "ETHUSD": 1480.99,
-    "SOLUSD": 62.35
+    "BTCUSD": 47577.99,
+    "ETHUSD": 1478.86,
+    "SOLUSD": 62.2
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-07 11:55:40 UTC",
+    "updated_utc": "2026-12-07 12:00:06 UTC",
     "total_episodes": 1898,
     "strategy_stats": {
       "SND": {
@@ -1273,7 +1273,7 @@
         "tp2_price": 61.69471,
         "opened_epoch": 1796644540.297629,
         "tp1_hit": false,
-        "peak_r": 0.076
+        "peak_r": 0.176
       },
       {
         "key": "SOLUSD:ICT",
@@ -1289,17 +1289,47 @@
         "opened_epoch": 1796644540.298701,
         "tp1_hit": false,
         "peak_r": 0.202
+      },
+      {
+        "key": "BTCUSD:ICT",
+        "symbol": "BTCUSD",
+        "strategy_name": "ICT",
+        "direction": "LONG",
+        "regime": "RANGING",
+        "entry_price": 47599.32,
+        "sl_price": 47335.16158,
+        "sl_dist": 264.15842,
+        "tp1_price": 47771.02297,
+        "tp2_price": 47982.34971,
+        "opened_epoch": 1796644805.03479,
+        "tp1_hit": false,
+        "peak_r": 0.0
+      },
+      {
+        "key": "ETHUSD:ICT",
+        "symbol": "ETHUSD",
+        "strategy_name": "ICT",
+        "direction": "LONG",
+        "regime": "RANGING",
+        "entry_price": 1479.21,
+        "sl_price": 1471.21169,
+        "sl_dist": 7.99831,
+        "tp1_price": 1484.4089,
+        "tp2_price": 1490.80755,
+        "opened_epoch": 1796644806.534498,
+        "tp1_hit": false,
+        "peak_r": 0.005
       }
     ],
     "shadow_cooldowns": {
-      "ETHUSD:ICT": 1796590824.403661,
+      "ETHUSD:ICT": 1796644806.534498,
       "BTCUSD:BREAKOUT": 1796511611.873138,
       "BTCUSD:KRONOS": 1795403120.463123,
       "ETHUSD:BREAKOUT": 1796511612.504941,
       "ETHUSD:KRONOS": 1795404309.575976,
       "SOLUSD:BREAKOUT": 1796561132.332303,
       "SOLUSD:KRONOS": 1795414818.395955,
-      "BTCUSD:ICT": 1796590622.861225,
+      "BTCUSD:ICT": 1796644805.03479,
       "SOLUSD:SND": 1796001903.284292,
       "SOLUSD:ICT": 1796644540.298701,
       "ETHUSD:TREND_PULLBACK": 1796127302.830851,
@@ -1330,7 +1360,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 1h 32m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 1h 29m)",
   "deriv_flow_status": "Graduated Live (621 eps, 57.8% WR, +0.18R EMA)",
-  "cycle_count": 5
+  "cycle_count": 10
 }
