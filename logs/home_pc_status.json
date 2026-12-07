@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06 21:07:35 UTC",
+  "updated_utc": "2026-12-07 02:22:18 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -18,11 +18,11 @@
   "crypto_feed_source": "data-api.binance.vision",
   "live_equity": 9492.07,
   "telegram_configured": false,
-  "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
+  "kronos_active_backend": "statistical_mc_fallback",
   "latest_prices": {
-    "BTCUSD": 46558.62,
-    "ETHUSD": 1446.12,
-    "SOLUSD": 62.0
+    "BTCUSD": 47096.35,
+    "ETHUSD": 1460.81,
+    "SOLUSD": 61.98
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-06 21:05:24 UTC",
-    "total_episodes": 1892,
+    "updated_utc": "2026-12-07 02:22:18 UTC",
+    "total_episodes": 1896,
     "strategy_stats": {
       "SND": {
         "trades": 84,
@@ -597,11 +597,11 @@
         "multiplier": 0.976
       },
       "ICT": {
-        "trades": 441,
-        "wins": 225,
-        "losses": 213,
-        "ema_r": 0.095,
-        "multiplier": 1.024
+        "trades": 444,
+        "wins": 227,
+        "losses": 214,
+        "ema_r": 0.064,
+        "multiplier": 1.016
       },
       "BREAKOUT": {
         "trades": 322,
@@ -625,15 +625,15 @@
         "multiplier": 0.958
       },
       "DERIV_FLOW": {
-        "trades": 618,
-        "wins": 356,
+        "trades": 619,
+        "wins": 357,
         "losses": 259,
-        "ema_r": 0.3,
-        "multiplier": 1.075
+        "ema_r": 0.359,
+        "multiplier": 1.09
       }
     },
     "regime_strategy_multipliers": {
-      "RANGING:ICT": 0.787,
+      "RANGING:ICT": 0.792,
       "RANGING:KRONOS": 0.607,
       "SESSION_SWEEP_WINDOW:TREND_PULLBACK": 0.846,
       "RANGING:TREND_PULLBACK": 1.136,
@@ -647,7 +647,7 @@
       "RANGING:SND": 1.066,
       "TRENDING_DOWN:BREAKOUT": 1.112,
       "TRENDING_DOWN:SND": 0.996,
-      "TRENDING_UP:ICT": 0.989,
+      "TRENDING_UP:ICT": 0.98,
       "SESSION_SWEEP_WINDOW:SND": 0.836,
       "TRENDING_UP:KRONOS": 1.0,
       "TRENDING_UP:BREAKOUT": 0.903,
@@ -658,7 +658,7 @@
       "MACRO_NEWS_WINDOW:SND": 0.984,
       "MACRO_NEWS_WINDOW:TREND_PULLBACK": 0.966,
       "MACRO_NEWS_WINDOW:ICT": 1.041,
-      "TRENDING_UP:DERIV_FLOW": 1.022,
+      "TRENDING_UP:DERIV_FLOW": 1.039,
       "MACRO_NEWS_WINDOW:DERIV_FLOW": 0.983,
       "MACRO_NEWS_WINDOW:BREAKOUT": 1.016,
       "TRENDING_UP:SND": 0.915,
@@ -1246,64 +1246,19 @@
     "live_episodes": 42,
     "active_shadow_trades": [
       {
-        "key": "BTCUSD:ICT",
-        "symbol": "BTCUSD",
-        "strategy_name": "ICT",
-        "direction": "SHORT",
-        "regime": "TRENDING_UP",
-        "entry_price": 46715.13,
-        "sl_price": 46983.52303,
-        "sl_dist": 268.39303,
-        "tp1_price": 46540.67453,
-        "tp2_price": 46325.96011,
-        "opened_epoch": 1796590622.861225,
-        "tp1_hit": false,
-        "peak_r": 0.583
-      },
-      {
-        "key": "ETHUSD:DERIV_FLOW",
-        "symbol": "ETHUSD",
-        "strategy_name": "DERIV_FLOW",
-        "direction": "LONG",
-        "regime": "TRENDING_UP",
-        "entry_price": 1452.88,
-        "sl_price": 1445.21904,
-        "sl_dist": 7.66096,
-        "tp1_price": 1457.85962,
-        "tp2_price": 1463.98839,
-        "opened_epoch": 1796590624.678692,
-        "tp1_hit": false,
-        "peak_r": 0.0
-      },
-      {
-        "key": "ETHUSD:ICT",
-        "symbol": "ETHUSD",
-        "strategy_name": "ICT",
-        "direction": "SHORT",
-        "regime": "TRENDING_UP",
-        "entry_price": 1452.12,
-        "sl_price": 1459.42661,
-        "sl_dist": 7.30661,
-        "tp1_price": 1447.37071,
-        "tp2_price": 1441.52542,
-        "opened_epoch": 1796590824.403661,
-        "tp1_hit": true,
-        "peak_r": 0.938
-      },
-      {
-        "key": "SOLUSD:ICT",
+        "key": "SOLUSD:DERIV_FLOW",
         "symbol": "SOLUSD",
-        "strategy_name": "ICT",
+        "strategy_name": "DERIV_FLOW",
         "direction": "SHORT",
         "regime": "RANGING",
-        "entry_price": 62.08,
-        "sl_price": 62.39865,
-        "sl_dist": 0.31865,
-        "tp1_price": 61.87288,
-        "tp2_price": 61.61796,
-        "opened_epoch": 1796591124.644914,
+        "entry_price": 61.87,
+        "sl_price": 62.34601,
+        "sl_dist": 0.47601,
+        "tp1_price": 61.5606,
+        "tp2_price": 61.17979,
+        "opened_epoch": 1796610138.521874,
         "tp1_hit": false,
-        "peak_r": 0.345
+        "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
@@ -1325,7 +1280,7 @@
       "XAUUSD:BREAKOUT": 1795104314.563999,
       "XAUUSD:SND": 1794811517.619458,
       "EURUSD:ICT": 1795793407.865747,
-      "SOLUSD:DERIV_FLOW": 1796560828.297701,
+      "SOLUSD:DERIV_FLOW": 1796610138.521874,
       "BTCUSD:DERIV_FLOW": 1796560824.302613,
       "ETHUSD:DERIV_FLOW": 1796590624.678692,
       "EURUSD:BREAKOUT": 1795792516.451569,
@@ -1340,12 +1295,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 1832,
+    "shadow_episodes": 1836,
     "probation_strategies": [
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 16h 22m)",
-  "deriv_flow_status": "Graduated Live (618 eps, 57.9% WR, +0.30R EMA)",
-  "cycle_count": 20
+  "macro_shield": "Armed (-35m/+15m) | Next: EUR ECB President-Designate Hernandez de Cos Speaks @ 2026-12-07 13:30 UTC (in 11h 7m)",
+  "deriv_flow_status": "Graduated Live (619 eps, 58.0% WR, +0.36R EMA)",
+  "cycle_count": 1
 }
