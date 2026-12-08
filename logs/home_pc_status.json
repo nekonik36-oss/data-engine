@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-08 12:23:23 UTC",
+  "updated_utc": "2026-12-08 12:23:57 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 47909.89,
-    "ETHUSD": 1456.6,
-    "SOLUSD": 60.44
+    "BTCUSD": 47895.59,
+    "ETHUSD": 1455.32,
+    "SOLUSD": 60.4
   },
   "active_trades": {},
   "bot_stats": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 1447.59468,
         "opened_epoch": 1796732169.872119,
         "tp1_hit": false,
-        "peak_r": 0.005
+        "peak_r": 0.162
       },
       {
         "key": "SOLUSD:BREAKOUT",
@@ -1317,5 +1317,5 @@
   },
   "macro_shield": "Armed (-35m/+15m) | Next: USD Federal Funds Rate @ 2026-12-09 19:00 UTC (in 30h 36m)",
   "deriv_flow_status": "Graduated Live (625 eps, 57.7% WR, +0.16R EMA)",
-  "cycle_count": 14
+  "cycle_count": 15
 }
