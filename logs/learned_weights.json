@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-09 08:09:22 UTC",
-  "total_episodes": 1916,
+  "updated_utc": "2026-12-09 23:20:43 UTC",
+  "total_episodes": 1918,
   "strategy_stats": {
     "SND": {
       "trades": 84,
@@ -38,11 +38,11 @@
       "multiplier": 0.958
     },
     "DERIV_FLOW": {
-      "trades": 626,
+      "trades": 628,
       "wins": 360,
-      "losses": 263,
-      "ema_r": 0.244,
-      "multiplier": 1.061
+      "losses": 265,
+      "ema_r": 0.088,
+      "multiplier": 1.022
     }
   },
   "regime_strategy_multipliers": {
@@ -67,11 +67,11 @@
     "TRENDING_UP:TREND_PULLBACK": 0.909,
     "RANGING:DERIV_FLOW": 1.279,
     "TRENDING_DOWN:DERIV_FLOW": 1.185,
-    "SESSION_SWEEP_WINDOW:DERIV_FLOW": 1.086,
+    "SESSION_SWEEP_WINDOW:DERIV_FLOW": 1.07,
     "MACRO_NEWS_WINDOW:SND": 0.984,
     "MACRO_NEWS_WINDOW:TREND_PULLBACK": 0.966,
     "MACRO_NEWS_WINDOW:ICT": 1.041,
-    "TRENDING_UP:DERIV_FLOW": 1.042,
+    "TRENDING_UP:DERIV_FLOW": 1.033,
     "MACRO_NEWS_WINDOW:DERIV_FLOW": 0.983,
     "MACRO_NEWS_WINDOW:BREAKOUT": 1.016,
     "TRENDING_UP:SND": 0.915,
@@ -657,38 +657,7 @@
     }
   ],
   "live_episodes": 42,
-  "active_shadow_trades": [
-    {
-      "key": "ETHUSD:DERIV_FLOW",
-      "symbol": "ETHUSD",
-      "strategy_name": "DERIV_FLOW",
-      "direction": "SHORT",
-      "regime": "SESSION_SWEEP_WINDOW",
-      "entry_price": 1439.6,
-      "sl_price": 1447.31859,
-      "sl_dist": 7.71859,
-      "tp1_price": 1434.58292,
-      "tp2_price": 1428.40805,
-      "opened_epoch": 1796803154.362814,
-      "tp1_hit": false,
-      "peak_r": 0.628
-    },
-    {
-      "key": "SOLUSD:DERIV_FLOW",
-      "symbol": "SOLUSD",
-      "strategy_name": "DERIV_FLOW",
-      "direction": "SHORT",
-      "regime": "TRENDING_UP",
-      "entry_price": 60.11,
-      "sl_price": 60.43668,
-      "sl_dist": 0.32668,
-      "tp1_price": 59.89766,
-      "tp2_price": 59.63632,
-      "opened_epoch": 1796803762.843009,
-      "tp1_hit": false,
-      "peak_r": 0.0
-    }
-  ],
+  "active_shadow_trades": [],
   "shadow_cooldowns": {
     "ETHUSD:ICT": 1796693431.612993,
     "BTCUSD:BREAKOUT": 1796732433.051857,
@@ -723,7 +692,7 @@
     "EURUSD:SND": 1794841214.521494,
     "USDJPY:SND": 1795107610.766821
   },
-  "shadow_episodes": 1856,
+  "shadow_episodes": 1858,
   "probation_strategies": [
     "SND"
   ]
