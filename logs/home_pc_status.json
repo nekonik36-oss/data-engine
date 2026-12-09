@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-09 08:07:06 UTC",
+  "updated_utc": "2026-12-09 08:09:55 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "statistical_mc_fallback",
   "latest_prices": {
-    "BTCUSD": 48252.33,
-    "ETHUSD": 1435.7,
-    "SOLUSD": 60.17
+    "BTCUSD": 48258.88,
+    "ETHUSD": 1435.63,
+    "SOLUSD": 60.15
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-09 07:59:14 UTC",
+    "updated_utc": "2026-12-09 08:09:22 UTC",
     "total_episodes": 1916,
     "strategy_stats": {
       "SND": {
@@ -1259,6 +1259,21 @@
         "opened_epoch": 1796803154.362814,
         "tp1_hit": false,
         "peak_r": 0.628
+      },
+      {
+        "key": "SOLUSD:DERIV_FLOW",
+        "symbol": "SOLUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "TRENDING_UP",
+        "entry_price": 60.11,
+        "sl_price": 60.43668,
+        "sl_dist": 0.32668,
+        "tp1_price": 59.89766,
+        "tp2_price": 59.63632,
+        "opened_epoch": 1796803762.843009,
+        "tp1_hit": false,
+        "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
@@ -1280,7 +1295,7 @@
       "XAUUSD:BREAKOUT": 1795104314.563999,
       "XAUUSD:SND": 1794811517.619458,
       "EURUSD:ICT": 1795793407.865747,
-      "SOLUSD:DERIV_FLOW": 1796732171.695981,
+      "SOLUSD:DERIV_FLOW": 1796803762.843009,
       "BTCUSD:DERIV_FLOW": 1796560824.302613,
       "ETHUSD:DERIV_FLOW": 1796803154.362814,
       "EURUSD:BREAKOUT": 1795792516.451569,
@@ -1300,7 +1315,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Federal Funds Rate @ 2026-12-09 19:00 UTC (in 10h 52m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Federal Funds Rate @ 2026-12-09 19:00 UTC (in 10h 50m)",
   "deriv_flow_status": "Graduated Live (626 eps, 57.8% WR, +0.24R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
