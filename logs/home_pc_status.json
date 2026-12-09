@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-09 07:59:16 UTC",
+  "updated_utc": "2026-12-09 08:01:30 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "statistical_mc_fallback",
   "latest_prices": {
-    "BTCUSD": 48289.18,
-    "ETHUSD": 1438.4,
-    "SOLUSD": 60.31
+    "BTCUSD": 48224.52,
+    "ETHUSD": 1436.81,
+    "SOLUSD": 60.21
   },
   "active_trades": {},
   "bot_stats": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 1428.40805,
         "opened_epoch": 1796803154.362814,
         "tp1_hit": false,
-        "peak_r": 0.155
+        "peak_r": 0.361
       }
     ],
     "shadow_cooldowns": {
@@ -1300,7 +1300,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Federal Funds Rate @ 2026-12-09 19:00 UTC (in 11h 0m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Federal Funds Rate @ 2026-12-09 19:00 UTC (in 10h 58m)",
   "deriv_flow_status": "Graduated Live (626 eps, 57.8% WR, +0.24R EMA)",
-  "cycle_count": 1
+  "cycle_count": 5
 }
