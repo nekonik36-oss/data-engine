@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-11 21:28:54 UTC",
+  "updated_utc": "2026-12-11 21:35:33 UTC",
   "total_episodes": 1922,
   "strategy_stats": {
     "SND": {
@@ -672,6 +672,21 @@
       "opened_epoch": 1797024534.410609,
       "tp1_hit": false,
       "peak_r": 0.04
+    },
+    {
+      "key": "SOLUSD:BREAKOUT",
+      "symbol": "SOLUSD",
+      "strategy_name": "BREAKOUT",
+      "direction": "LONG",
+      "regime": "RANGING",
+      "entry_price": 56.75,
+      "sl_price": 56.49903,
+      "sl_dist": 0.25097,
+      "tp1_price": 56.91313,
+      "tp2_price": 57.11391,
+      "opened_epoch": 1797024933.537809,
+      "tp1_hit": false,
+      "peak_r": 0.04
     }
   ],
   "shadow_cooldowns": {
@@ -680,7 +695,7 @@
     "BTCUSD:KRONOS": 1795403120.463123,
     "ETHUSD:BREAKOUT": 1796511612.504941,
     "ETHUSD:KRONOS": 1795404309.575976,
-    "SOLUSD:BREAKOUT": 1796732402.248067,
+    "SOLUSD:BREAKOUT": 1797024933.537809,
     "SOLUSD:KRONOS": 1795414818.395955,
     "BTCUSD:ICT": 1796732702.282695,
     "SOLUSD:SND": 1796001903.284292,
