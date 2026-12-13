@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13 03:18:38 UTC",
+  "updated_utc": "2026-12-13 03:21:23 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 48004.2,
-    "ETHUSD": 1472.11,
-    "SOLUSD": 57.67
+    "BTCUSD": 48011.08,
+    "ETHUSD": 1472.03,
+    "SOLUSD": 57.69
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-13 03:10:54 UTC",
+    "updated_utc": "2026-12-13 03:20:17 UTC",
     "total_episodes": 1928,
     "strategy_stats": {
       "SND": {
@@ -1259,6 +1259,21 @@
         "opened_epoch": 1797131450.662579,
         "tp1_hit": false,
         "peak_r": 0.437
+      },
+      {
+        "key": "SOLUSD:ICT",
+        "symbol": "SOLUSD",
+        "strategy_name": "ICT",
+        "direction": "SHORT",
+        "regime": "RANGING",
+        "entry_price": 57.68,
+        "sl_price": 57.83576,
+        "sl_dist": 0.15576,
+        "tp1_price": 57.57875,
+        "tp2_price": 57.45414,
+        "opened_epoch": 1797132017.956945,
+        "tp1_hit": false,
+        "peak_r": 0.064
       }
     ],
     "shadow_cooldowns": {
@@ -1271,7 +1286,7 @@
       "SOLUSD:KRONOS": 1795414818.395955,
       "BTCUSD:ICT": 1796732702.282695,
       "SOLUSD:SND": 1796001903.284292,
-      "SOLUSD:ICT": 1797074778.611304,
+      "SOLUSD:ICT": 1797132017.956945,
       "ETHUSD:TREND_PULLBACK": 1796693229.104752,
       "BTCUSD:TREND_PULLBACK": 1796732168.075507,
       "SOLUSD:TREND_PULLBACK": 1797075309.363719,
@@ -1302,5 +1317,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (635 eps, 57.8% WR, +0.29R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
