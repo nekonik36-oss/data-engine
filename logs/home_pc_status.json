@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-15 03:53:28 UTC",
+  "updated_utc": "2026-12-15 03:56:13 UTC",
   "hostname": "ip-10-0-128-57",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 45200.0,
-    "ETHUSD": 1380.17,
-    "SOLUSD": 55.26
+    "BTCUSD": 45227.93,
+    "ETHUSD": 1380.94,
+    "SOLUSD": 55.3
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-15 03:51:15 UTC",
+    "updated_utc": "2026-12-15 03:55:06 UTC",
     "total_episodes": 1934,
     "strategy_stats": {
       "SND": {
@@ -1274,6 +1274,21 @@
         "opened_epoch": 1797306675.138367,
         "tp1_hit": false,
         "peak_r": 0.035
+      },
+      {
+        "key": "BTCUSD:ICT",
+        "symbol": "BTCUSD",
+        "strategy_name": "ICT",
+        "direction": "LONG",
+        "regime": "TRENDING_DOWN",
+        "entry_price": 45253.06,
+        "sl_price": 45072.5829,
+        "sl_dist": 180.4771,
+        "tp1_price": 45370.37012,
+        "tp2_price": 45514.7518,
+        "opened_epoch": 1797306906.649146,
+        "tp1_hit": false,
+        "peak_r": 0.003
       }
     ],
     "shadow_cooldowns": {
@@ -1284,7 +1299,7 @@
       "ETHUSD:KRONOS": 1795404309.575976,
       "SOLUSD:BREAKOUT": 1797024933.537809,
       "SOLUSD:KRONOS": 1795414818.395955,
-      "BTCUSD:ICT": 1796732702.282695,
+      "BTCUSD:ICT": 1797306906.649146,
       "SOLUSD:SND": 1796001903.284292,
       "SOLUSD:ICT": 1797132017.956945,
       "ETHUSD:TREND_PULLBACK": 1796693229.104752,
@@ -1315,7 +1330,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PPI m/m @ 2026-12-15 13:30 UTC (in 9h 36m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PPI m/m @ 2026-12-15 13:30 UTC (in 9h 33m)",
   "deriv_flow_status": "Graduated Live (639 eps, 57.9% WR, +0.43R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
