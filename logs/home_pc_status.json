@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16 00:05:10 UTC",
+  "updated_utc": "2026-12-16 00:07:52 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 44403.89,
-    "ETHUSD": 1382.82,
-    "SOLUSD": 54.93
+    "BTCUSD": 44283.76,
+    "ETHUSD": 1378.2,
+    "SOLUSD": 54.82
   },
   "active_trades": {},
   "bot_stats": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 1371.82361,
         "opened_epoch": 1797379379.702894,
         "tp1_hit": false,
-        "peak_r": 0.089
+        "peak_r": 0.468
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1273,7 +1273,7 @@
         "tp2_price": 54.51473,
         "opened_epoch": 1797379381.10849,
         "tp1_hit": false,
-        "peak_r": 0.155
+        "peak_r": 0.27
       },
       {
         "key": "BTCUSD:ICT",
@@ -1330,7 +1330,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Core Retail Sales m/m @ 2026-12-16 13:30 UTC (in 13h 24m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Core Retail Sales m/m @ 2026-12-16 13:30 UTC (in 13h 22m)",
   "deriv_flow_status": "Graduated Live (641 eps, 58.0% WR, +0.47R EMA)",
-  "cycle_count": 5
+  "cycle_count": 10
 }
