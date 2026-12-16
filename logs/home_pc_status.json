@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16 11:52:29 UTC",
+  "updated_utc": "2026-12-16 11:55:18 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 43999.9,
-    "ETHUSD": 1376.78,
-    "SOLUSD": 55.46
+    "BTCUSD": 43990.31,
+    "ETHUSD": 1375.51,
+    "SOLUSD": 55.32
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-16 11:44:40 UTC",
+    "updated_utc": "2026-12-16 11:54:45 UTC",
     "total_episodes": 1940,
     "strategy_stats": {
       "SND": {
@@ -1274,6 +1274,21 @@
         "opened_epoch": 1797421478.955371,
         "tp1_hit": false,
         "peak_r": 0.475
+      },
+      {
+        "key": "SOLUSD:DERIV_FLOW",
+        "symbol": "SOLUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "RANGING",
+        "entry_price": 55.33,
+        "sl_price": 55.56762,
+        "sl_dist": 0.23762,
+        "tp1_price": 55.17554,
+        "tp2_price": 54.98545,
+        "opened_epoch": 1797422085.346414,
+        "tp1_hit": false,
+        "peak_r": 0.042
       }
     ],
     "shadow_cooldowns": {
@@ -1295,7 +1310,7 @@
       "XAUUSD:BREAKOUT": 1795104314.563999,
       "XAUUSD:SND": 1794811517.619458,
       "EURUSD:ICT": 1795793407.865747,
-      "SOLUSD:DERIV_FLOW": 1797379381.10849,
+      "SOLUSD:DERIV_FLOW": 1797422085.346414,
       "BTCUSD:DERIV_FLOW": 1797421477.016252,
       "ETHUSD:DERIV_FLOW": 1797421478.955371,
       "EURUSD:BREAKOUT": 1795792516.451569,
@@ -1315,7 +1330,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Core Retail Sales m/m @ 2026-12-16 13:30 UTC (in 1h 37m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Core Retail Sales m/m @ 2026-12-16 13:30 UTC (in 1h 34m)",
   "deriv_flow_status": "Graduated Live (643 eps, 58.0% WR, +0.35R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
