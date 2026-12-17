@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-17 14:55:07 UTC",
-  "total_episodes": 1953,
+  "updated_utc": "2026-12-17 14:57:17 UTC",
+  "total_episodes": 1954,
   "strategy_stats": {
     "SND": {
       "trades": 84,
@@ -17,11 +17,11 @@
       "multiplier": 1.003
     },
     "BREAKOUT": {
-      "trades": 327,
-      "wins": 180,
+      "trades": 328,
+      "wins": 181,
       "losses": 145,
-      "ema_r": -0.009,
-      "multiplier": 0.998
+      "ema_r": 0.029,
+      "multiplier": 1.007
     },
     "TREND_PULLBACK": {
       "trades": 201,
@@ -63,7 +63,7 @@
     "TRENDING_UP:ICT": 0.983,
     "SESSION_SWEEP_WINDOW:SND": 0.836,
     "TRENDING_UP:KRONOS": 1.0,
-    "TRENDING_UP:BREAKOUT": 0.91,
+    "TRENDING_UP:BREAKOUT": 0.917,
     "TRENDING_UP:TREND_PULLBACK": 0.909,
     "RANGING:DERIV_FLOW": 1.323,
     "TRENDING_DOWN:DERIV_FLOW": 1.22,
@@ -689,21 +689,6 @@
       "peak_r": 0.194
     },
     {
-      "key": "ETHUSD:BREAKOUT",
-      "symbol": "ETHUSD",
-      "strategy_name": "BREAKOUT",
-      "direction": "LONG",
-      "regime": "TRENDING_UP",
-      "entry_price": 1480.4,
-      "sl_price": 1468.59806,
-      "sl_dist": 11.80194,
-      "tp1_price": 1488.07126,
-      "tp2_price": 1497.51281,
-      "opened_epoch": 1797519306.529232,
-      "tp1_hit": true,
-      "peak_r": 0.691
-    },
-    {
       "key": "SOLUSD:ICT",
       "symbol": "SOLUSD",
       "strategy_name": "ICT",
@@ -768,7 +753,7 @@
     "EURUSD:SND": 1794841214.521494,
     "USDJPY:SND": 1795107610.766821
   },
-  "shadow_episodes": 1893,
+  "shadow_episodes": 1894,
   "probation_strategies": [
     "SND"
   ]
