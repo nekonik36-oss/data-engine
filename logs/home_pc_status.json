@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17 23:13:59 UTC",
+  "updated_utc": "2026-12-17 23:16:46 UTC",
   "hostname": "runnervm5g69j",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 45510.21,
-    "ETHUSD": 1465.89,
-    "SOLUSD": 57.09
+    "BTCUSD": 45476.92,
+    "ETHUSD": 1464.7,
+    "SOLUSD": 56.93
   },
   "active_trades": {},
   "bot_stats": {
@@ -1257,8 +1257,8 @@
         "tp1_price": 45450.53315,
         "tp2_price": 45321.10933,
         "opened_epoch": 1797548770.144465,
-        "tp1_hit": false,
-        "peak_r": 0.451
+        "tp1_hit": true,
+        "peak_r": 0.653
       },
       {
         "key": "BTCUSD:BREAKOUT",
@@ -1272,8 +1272,8 @@
         "tp1_price": 45450.53315,
         "tp2_price": 45321.10933,
         "opened_epoch": 1797548770.146295,
-        "tp1_hit": false,
-        "peak_r": 0.451
+        "tp1_hit": true,
+        "peak_r": 0.653
       },
       {
         "key": "ETHUSD:BREAKOUT",
@@ -1288,7 +1288,7 @@
         "tp2_price": 1458.44278,
         "opened_epoch": 1797548771.902802,
         "tp1_hit": false,
-        "peak_r": 0.37
+        "peak_r": 0.623
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1302,8 +1302,8 @@
         "tp1_price": 57.00306,
         "tp2_price": 56.8099,
         "opened_epoch": 1797548773.631663,
-        "tp1_hit": false,
-        "peak_r": 0.331
+        "tp1_hit": true,
+        "peak_r": 1.035
       }
     ],
     "shadow_cooldowns": {
@@ -1345,7 +1345,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Policy Rate @ 2026-12-18 03:30 UTC (in 4h 16m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Policy Rate @ 2026-12-18 03:30 UTC (in 4h 13m)",
   "deriv_flow_status": "Graduated Live (654 eps, 57.8% WR, +0.15R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
