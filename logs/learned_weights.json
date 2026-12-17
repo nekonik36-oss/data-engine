@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17 19:32:21 UTC",
+  "updated_utc": "2026-12-17 19:40:09 UTC",
   "total_episodes": 1958,
   "strategy_stats": {
     "SND": {
@@ -702,6 +702,21 @@
       "opened_epoch": 1797535941.133083,
       "tp1_hit": true,
       "peak_r": 0.877
+    },
+    {
+      "key": "ETHUSD:TREND_PULLBACK",
+      "symbol": "ETHUSD",
+      "strategy_name": "TREND_PULLBACK",
+      "direction": "LONG",
+      "regime": "TRENDING_UP",
+      "entry_price": 1487.71,
+      "sl_price": 1480.67881,
+      "sl_dist": 7.03119,
+      "tp1_price": 1492.28027,
+      "tp2_price": 1497.90522,
+      "opened_epoch": 1797536409.732036,
+      "tp1_hit": false,
+      "peak_r": 0.0
     }
   ],
   "shadow_cooldowns": {
@@ -715,7 +730,7 @@
     "BTCUSD:ICT": 1797519305.914867,
     "SOLUSD:SND": 1796001903.284292,
     "SOLUSD:ICT": 1797519307.136799,
-    "ETHUSD:TREND_PULLBACK": 1796693229.104752,
+    "ETHUSD:TREND_PULLBACK": 1797536409.732036,
     "BTCUSD:TREND_PULLBACK": 1796732168.075507,
     "SOLUSD:TREND_PULLBACK": 1797232449.075409,
     "ETHUSD:SND": 1796127302.829666,
