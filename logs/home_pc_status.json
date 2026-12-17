@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17 14:54:33 UTC",
+  "updated_utc": "2026-12-17 14:55:07 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 45997.28,
-    "ETHUSD": 1471.34,
-    "SOLUSD": 57.52
+    "BTCUSD": 46059.4,
+    "ETHUSD": 1485.13,
+    "SOLUSD": 57.86
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-17 14:54:33 UTC",
+    "updated_utc": "2026-12-17 14:55:07 UTC",
     "total_episodes": 1953,
     "strategy_stats": {
       "SND": {
@@ -1244,18 +1244,94 @@
       }
     ],
     "live_episodes": 42,
-    "active_shadow_trades": [],
+    "active_shadow_trades": [
+      {
+        "key": "BTCUSD:ICT",
+        "symbol": "BTCUSD",
+        "strategy_name": "ICT",
+        "direction": "LONG",
+        "regime": "SESSION_SWEEP_WINDOW",
+        "entry_price": 46026.38,
+        "sl_price": 45772.02871,
+        "sl_dist": 254.35129,
+        "tp1_price": 46191.70834,
+        "tp2_price": 46395.18937,
+        "opened_epoch": 1797519305.914867,
+        "tp1_hit": false,
+        "peak_r": 0.13
+      },
+      {
+        "key": "BTCUSD:BREAKOUT",
+        "symbol": "BTCUSD",
+        "strategy_name": "BREAKOUT",
+        "direction": "LONG",
+        "regime": "SESSION_SWEEP_WINDOW",
+        "entry_price": 46026.38,
+        "sl_price": 45772.02871,
+        "sl_dist": 254.35129,
+        "tp1_price": 46191.70834,
+        "tp2_price": 46395.18937,
+        "opened_epoch": 1797519305.917274,
+        "tp1_hit": false,
+        "peak_r": 0.13
+      },
+      {
+        "key": "ETHUSD:BREAKOUT",
+        "symbol": "ETHUSD",
+        "strategy_name": "BREAKOUT",
+        "direction": "LONG",
+        "regime": "TRENDING_UP",
+        "entry_price": 1480.4,
+        "sl_price": 1468.59806,
+        "sl_dist": 11.80194,
+        "tp1_price": 1488.07126,
+        "tp2_price": 1497.51281,
+        "opened_epoch": 1797519306.529232,
+        "tp1_hit": false,
+        "peak_r": 0.401
+      },
+      {
+        "key": "SOLUSD:ICT",
+        "symbol": "SOLUSD",
+        "strategy_name": "ICT",
+        "direction": "LONG",
+        "regime": "TRENDING_UP",
+        "entry_price": 57.69,
+        "sl_price": 57.36318,
+        "sl_dist": 0.32682,
+        "tp1_price": 57.90243,
+        "tp2_price": 58.16388,
+        "opened_epoch": 1797519307.136799,
+        "tp1_hit": false,
+        "peak_r": 0.52
+      },
+      {
+        "key": "SOLUSD:BREAKOUT",
+        "symbol": "SOLUSD",
+        "strategy_name": "BREAKOUT",
+        "direction": "LONG",
+        "regime": "TRENDING_UP",
+        "entry_price": 57.69,
+        "sl_price": 57.36318,
+        "sl_dist": 0.32682,
+        "tp1_price": 57.90243,
+        "tp2_price": 58.16388,
+        "opened_epoch": 1797519307.13808,
+        "tp1_hit": false,
+        "peak_r": 0.52
+      }
+    ],
     "shadow_cooldowns": {
       "ETHUSD:ICT": 1797493805.936341,
-      "BTCUSD:BREAKOUT": 1797471601.445464,
+      "BTCUSD:BREAKOUT": 1797519305.917274,
       "BTCUSD:KRONOS": 1795403120.463123,
-      "ETHUSD:BREAKOUT": 1796511612.504941,
+      "ETHUSD:BREAKOUT": 1797519306.529232,
       "ETHUSD:KRONOS": 1795404309.575976,
-      "SOLUSD:BREAKOUT": 1797471603.582207,
+      "SOLUSD:BREAKOUT": 1797519307.13808,
       "SOLUSD:KRONOS": 1795414818.395955,
-      "BTCUSD:ICT": 1797493671.334115,
+      "BTCUSD:ICT": 1797519305.914867,
       "SOLUSD:SND": 1796001903.284292,
-      "SOLUSD:ICT": 1797132017.956945,
+      "SOLUSD:ICT": 1797519307.136799,
       "ETHUSD:TREND_PULLBACK": 1796693229.104752,
       "BTCUSD:TREND_PULLBACK": 1796732168.075507,
       "SOLUSD:TREND_PULLBACK": 1797232449.075409,
@@ -1284,7 +1360,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Policy Rate @ 2026-12-18 03:30 UTC (in 12h 35m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Policy Rate @ 2026-12-18 03:30 UTC (in 12h 34m)",
   "deriv_flow_status": "Graduated Live (652 eps, 57.6% WR, -0.03R EMA)",
-  "cycle_count": 1
+  "cycle_count": 2
 }
