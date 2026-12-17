@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-17 01:37:14 UTC",
+  "updated_utc": "2026-12-17 01:40:03 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 45065.64,
-    "ETHUSD": 1390.22,
-    "SOLUSD": 54.96
+    "BTCUSD": 45152.55,
+    "ETHUSD": 1391.8,
+    "SOLUSD": 55.13
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-17 01:32:18 UTC",
+    "updated_utc": "2026-12-17 01:40:03 UTC",
     "total_episodes": 1946,
     "strategy_stats": {
       "SND": {
@@ -1244,14 +1244,45 @@
       }
     ],
     "live_episodes": 42,
-    "active_shadow_trades": [],
+    "active_shadow_trades": [
+      {
+        "key": "BTCUSD:BREAKOUT",
+        "symbol": "BTCUSD",
+        "strategy_name": "BREAKOUT",
+        "direction": "LONG",
+        "regime": "TRENDING_UP",
+        "entry_price": 45159.81,
+        "sl_price": 44888.30489,
+        "sl_dist": 271.50511,
+        "tp1_price": 45336.28832,
+        "tp2_price": 45553.49241,
+        "opened_epoch": 1797471601.445464,
+        "tp1_hit": false,
+        "peak_r": 0.0
+      },
+      {
+        "key": "SOLUSD:BREAKOUT",
+        "symbol": "SOLUSD",
+        "strategy_name": "BREAKOUT",
+        "direction": "LONG",
+        "regime": "RANGING",
+        "entry_price": 55.11,
+        "sl_price": 54.83458,
+        "sl_dist": 0.27542,
+        "tp1_price": 55.28902,
+        "tp2_price": 55.50936,
+        "opened_epoch": 1797471603.582207,
+        "tp1_hit": false,
+        "peak_r": 0.073
+      }
+    ],
     "shadow_cooldowns": {
       "ETHUSD:ICT": 1796693431.612993,
-      "BTCUSD:BREAKOUT": 1796732433.051857,
+      "BTCUSD:BREAKOUT": 1797471601.445464,
       "BTCUSD:KRONOS": 1795403120.463123,
       "ETHUSD:BREAKOUT": 1796511612.504941,
       "ETHUSD:KRONOS": 1795404309.575976,
-      "SOLUSD:BREAKOUT": 1797024933.537809,
+      "SOLUSD:BREAKOUT": 1797471603.582207,
       "SOLUSD:KRONOS": 1795414818.395955,
       "BTCUSD:ICT": 1797379509.286526,
       "SOLUSD:SND": 1796001903.284292,
@@ -1284,7 +1315,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: EUR Main Refinancing Rate @ 2026-12-17 13:15 UTC (in 11h 37m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: EUR Main Refinancing Rate @ 2026-12-17 13:15 UTC (in 11h 34m)",
   "deriv_flow_status": "Graduated Live (649 eps, 57.9% WR, +0.24R EMA)",
-  "cycle_count": 10
+  "cycle_count": 15
 }
