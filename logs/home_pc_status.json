@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18 02:25:19 UTC",
+  "updated_utc": "2026-12-18 02:25:53 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 44634.11,
-    "ETHUSD": 1428.81,
-    "SOLUSD": 55.52
+    "BTCUSD": 44663.6,
+    "ETHUSD": 1431.53,
+    "SOLUSD": 55.54
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-18 02:20:16 UTC",
-    "total_episodes": 1966,
+    "updated_utc": "2026-12-18 02:25:53 UTC",
+    "total_episodes": 1967,
     "strategy_stats": {
       "SND": {
         "trades": 84,
@@ -604,11 +604,11 @@
         "multiplier": 1.02
       },
       "BREAKOUT": {
-        "trades": 333,
-        "wins": 186,
+        "trades": 334,
+        "wins": 187,
         "losses": 145,
-        "ema_r": 0.333,
-        "multiplier": 1.083
+        "ema_r": 0.343,
+        "multiplier": 1.086
       },
       "TREND_PULLBACK": {
         "trades": 202,
@@ -643,7 +643,7 @@
       "SESSION_SWEEP_WINDOW:KRONOS": 0.743,
       "TRENDING_DOWN:ICT": 1.017,
       "TRENDING_DOWN:KRONOS": 1.148,
-      "RANGING:BREAKOUT": 1.177,
+      "RANGING:BREAKOUT": 1.184,
       "RANGING:SND": 1.066,
       "TRENDING_DOWN:BREAKOUT": 1.112,
       "TRENDING_DOWN:SND": 0.996,
@@ -1276,21 +1276,6 @@
         "peak_r": 1.348
       },
       {
-        "key": "ETHUSD:BREAKOUT",
-        "symbol": "ETHUSD",
-        "strategy_name": "BREAKOUT",
-        "direction": "SHORT",
-        "regime": "RANGING",
-        "entry_price": 1433.78,
-        "sl_price": 1441.29645,
-        "sl_dist": 7.51645,
-        "tp1_price": 1428.8943,
-        "tp2_price": 1422.88114,
-        "opened_epoch": 1797560414.45919,
-        "tp1_hit": true,
-        "peak_r": 0.894
-      },
-      {
         "key": "SOLUSD:DERIV_FLOW",
         "symbol": "SOLUSD",
         "strategy_name": "DERIV_FLOW",
@@ -1355,12 +1340,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 1906,
+    "shadow_episodes": 1907,
     "probation_strategies": [
       "SND"
     ]
   },
   "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Policy Rate @ 2026-12-18 03:30 UTC (in 1h 4m)",
   "deriv_flow_status": "Graduated Live (656 eps, 57.9% WR, +0.31R EMA)",
-  "cycle_count": 10
+  "cycle_count": 11
 }
