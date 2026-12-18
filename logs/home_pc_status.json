@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18 02:22:30 UTC",
+  "updated_utc": "2026-12-18 02:25:19 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 44695.02,
-    "ETHUSD": 1432.02,
-    "SOLUSD": 55.56
+    "BTCUSD": 44634.11,
+    "ETHUSD": 1428.81,
+    "SOLUSD": 55.52
   },
   "active_trades": {},
   "bot_stats": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 44535.16266,
         "opened_epoch": 1797560412.518616,
         "tp1_hit": true,
-        "peak_r": 0.712
+        "peak_r": 1.348
       },
       {
         "key": "BTCUSD:BREAKOUT",
@@ -1273,7 +1273,7 @@
         "tp2_price": 44535.16266,
         "opened_epoch": 1797560412.520462,
         "tp1_hit": true,
-        "peak_r": 0.712
+        "peak_r": 1.348
       },
       {
         "key": "ETHUSD:BREAKOUT",
@@ -1287,8 +1287,8 @@
         "tp1_price": 1428.8943,
         "tp2_price": 1422.88114,
         "opened_epoch": 1797560414.45919,
-        "tp1_hit": false,
-        "peak_r": 0.237
+        "tp1_hit": true,
+        "peak_r": 0.894
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1302,8 +1302,8 @@
         "tp1_price": 55.52647,
         "tp2_price": 55.32519,
         "opened_epoch": 1797560416.374095,
-        "tp1_hit": false,
-        "peak_r": 0.517
+        "tp1_hit": true,
+        "peak_r": 0.994
       },
       {
         "key": "SOLUSD:BREAKOUT",
@@ -1317,8 +1317,8 @@
         "tp1_price": 55.52647,
         "tp2_price": 55.32519,
         "opened_epoch": 1797560416.375616,
-        "tp1_hit": false,
-        "peak_r": 0.517
+        "tp1_hit": true,
+        "peak_r": 0.994
       }
     ],
     "shadow_cooldowns": {
@@ -1360,7 +1360,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Policy Rate @ 2026-12-18 03:30 UTC (in 1h 7m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Policy Rate @ 2026-12-18 03:30 UTC (in 1h 4m)",
   "deriv_flow_status": "Graduated Live (656 eps, 57.9% WR, +0.31R EMA)",
-  "cycle_count": 5
+  "cycle_count": 10
 }
