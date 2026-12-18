@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-18 02:25:53 UTC",
-  "total_episodes": 1967,
+  "updated_utc": "2026-12-18 02:27:34 UTC",
+  "total_episodes": 1969,
   "strategy_stats": {
     "SND": {
       "trades": 84,
@@ -17,11 +17,11 @@
       "multiplier": 1.02
     },
     "BREAKOUT": {
-      "trades": 334,
-      "wins": 187,
+      "trades": 335,
+      "wins": 188,
       "losses": 145,
-      "ema_r": 0.343,
-      "multiplier": 1.086
+      "ema_r": 0.352,
+      "multiplier": 1.088
     },
     "TREND_PULLBACK": {
       "trades": 202,
@@ -38,11 +38,11 @@
       "multiplier": 0.958
     },
     "DERIV_FLOW": {
-      "trades": 656,
-      "wins": 378,
+      "trades": 657,
+      "wins": 379,
       "losses": 275,
-      "ema_r": 0.308,
-      "multiplier": 1.077
+      "ema_r": 0.32,
+      "multiplier": 1.08
     }
   },
   "regime_strategy_multipliers": {
@@ -58,7 +58,7 @@
     "TRENDING_DOWN:KRONOS": 1.148,
     "RANGING:BREAKOUT": 1.184,
     "RANGING:SND": 1.066,
-    "TRENDING_DOWN:BREAKOUT": 1.112,
+    "TRENDING_DOWN:BREAKOUT": 1.119,
     "TRENDING_DOWN:SND": 0.996,
     "TRENDING_UP:ICT": 0.99,
     "SESSION_SWEEP_WINDOW:SND": 0.836,
@@ -66,7 +66,7 @@
     "TRENDING_UP:BREAKOUT": 0.924,
     "TRENDING_UP:TREND_PULLBACK": 0.893,
     "RANGING:DERIV_FLOW": 1.38,
-    "TRENDING_DOWN:DERIV_FLOW": 1.22,
+    "TRENDING_DOWN:DERIV_FLOW": 1.227,
     "SESSION_SWEEP_WINDOW:DERIV_FLOW": 1.092,
     "MACRO_NEWS_WINDOW:SND": 0.984,
     "MACRO_NEWS_WINDOW:TREND_PULLBACK": 0.966,
@@ -687,36 +687,6 @@
       "opened_epoch": 1797560412.520462,
       "tp1_hit": true,
       "peak_r": 1.348
-    },
-    {
-      "key": "SOLUSD:DERIV_FLOW",
-      "symbol": "SOLUSD",
-      "strategy_name": "DERIV_FLOW",
-      "direction": "SHORT",
-      "regime": "TRENDING_DOWN",
-      "entry_price": 55.69,
-      "sl_price": 55.94159,
-      "sl_dist": 0.25159,
-      "tp1_price": 55.52647,
-      "tp2_price": 55.32519,
-      "opened_epoch": 1797560416.374095,
-      "tp1_hit": true,
-      "peak_r": 0.994
-    },
-    {
-      "key": "SOLUSD:BREAKOUT",
-      "symbol": "SOLUSD",
-      "strategy_name": "BREAKOUT",
-      "direction": "SHORT",
-      "regime": "TRENDING_DOWN",
-      "entry_price": 55.69,
-      "sl_price": 55.94159,
-      "sl_dist": 0.25159,
-      "tp1_price": 55.52647,
-      "tp2_price": 55.32519,
-      "opened_epoch": 1797560416.375616,
-      "tp1_hit": true,
-      "peak_r": 0.994
     }
   ],
   "shadow_cooldowns": {
@@ -753,7 +723,7 @@
     "EURUSD:SND": 1794841214.521494,
     "USDJPY:SND": 1795107610.766821
   },
-  "shadow_episodes": 1907,
+  "shadow_episodes": 1909,
   "probation_strategies": [
     "SND"
   ]
