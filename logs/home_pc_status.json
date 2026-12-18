@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-18 02:30:58 UTC",
+  "updated_utc": "2026-12-18 08:38:24 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 44595.49,
-    "ETHUSD": 1429.22,
-    "SOLUSD": 55.42
+    "BTCUSD": 44628.99,
+    "ETHUSD": 1431.02,
+    "SOLUSD": 55.37
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-18 02:30:23 UTC",
-    "total_episodes": 1969,
+    "updated_utc": "2026-12-18 08:38:24 UTC",
+    "total_episodes": 1973,
     "strategy_stats": {
       "SND": {
         "trades": 84,
@@ -597,18 +597,18 @@
         "multiplier": 0.976
       },
       "ICT": {
-        "trades": 460,
+        "trades": 462,
         "wins": 236,
-        "losses": 221,
-        "ema_r": 0.079,
-        "multiplier": 1.02
+        "losses": 223,
+        "ema_r": 0.036,
+        "multiplier": 1.009
       },
       "BREAKOUT": {
-        "trades": 335,
-        "wins": 188,
+        "trades": 336,
+        "wins": 189,
         "losses": 145,
-        "ema_r": 0.352,
-        "multiplier": 1.088
+        "ema_r": 0.405,
+        "multiplier": 1.101
       },
       "TREND_PULLBACK": {
         "trades": 202,
@@ -625,15 +625,15 @@
         "multiplier": 0.958
       },
       "DERIV_FLOW": {
-        "trades": 657,
-        "wins": 379,
+        "trades": 658,
+        "wins": 380,
         "losses": 275,
-        "ema_r": 0.32,
-        "multiplier": 1.08
+        "ema_r": 0.376,
+        "multiplier": 1.094
       }
     },
     "regime_strategy_multipliers": {
-      "RANGING:ICT": 0.746,
+      "RANGING:ICT": 0.744,
       "RANGING:KRONOS": 0.607,
       "SESSION_SWEEP_WINDOW:TREND_PULLBACK": 0.837,
       "RANGING:TREND_PULLBACK": 1.12,
@@ -641,9 +641,9 @@
       "SESSION_SWEEP_WINDOW:ICT": 0.954,
       "SESSION_SWEEP_WINDOW:BREAKOUT": 0.986,
       "SESSION_SWEEP_WINDOW:KRONOS": 0.743,
-      "TRENDING_DOWN:ICT": 1.017,
+      "TRENDING_DOWN:ICT": 1.012,
       "TRENDING_DOWN:KRONOS": 1.148,
-      "RANGING:BREAKOUT": 1.184,
+      "RANGING:BREAKOUT": 1.2,
       "RANGING:SND": 1.066,
       "TRENDING_DOWN:BREAKOUT": 1.119,
       "TRENDING_DOWN:SND": 0.996,
@@ -652,7 +652,7 @@
       "TRENDING_UP:KRONOS": 1.0,
       "TRENDING_UP:BREAKOUT": 0.924,
       "TRENDING_UP:TREND_PULLBACK": 0.893,
-      "RANGING:DERIV_FLOW": 1.38,
+      "RANGING:DERIV_FLOW": 1.396,
       "TRENDING_DOWN:DERIV_FLOW": 1.227,
       "SESSION_SWEEP_WINDOW:DERIV_FLOW": 1.092,
       "MACRO_NEWS_WINDOW:SND": 0.984,
@@ -1250,60 +1250,30 @@
         "symbol": "BTCUSD",
         "strategy_name": "DERIV_FLOW",
         "direction": "SHORT",
-        "regime": "RANGING",
-        "entry_price": 44849.12,
-        "sl_price": 45065.6423,
-        "sl_dist": 216.5223,
-        "tp1_price": 44708.3805,
-        "tp2_price": 44535.16266,
-        "opened_epoch": 1797560412.518616,
-        "tp1_hit": true,
-        "peak_r": 1.348
+        "regime": "SESSION_SWEEP_WINDOW",
+        "entry_price": 44648.88,
+        "sl_price": 44795.1584,
+        "sl_dist": 146.2784,
+        "tp1_price": 44553.79904,
+        "tp2_price": 44436.77633,
+        "opened_epoch": 1797583099.743177,
+        "tp1_hit": false,
+        "peak_r": 0.136
       },
       {
-        "key": "BTCUSD:BREAKOUT",
-        "symbol": "BTCUSD",
-        "strategy_name": "BREAKOUT",
+        "key": "SOLUSD:DERIV_FLOW",
+        "symbol": "SOLUSD",
+        "strategy_name": "DERIV_FLOW",
         "direction": "SHORT",
-        "regime": "RANGING",
-        "entry_price": 44849.12,
-        "sl_price": 45065.6423,
-        "sl_dist": 216.5223,
-        "tp1_price": 44708.3805,
-        "tp2_price": 44535.16266,
-        "opened_epoch": 1797560412.520462,
-        "tp1_hit": true,
-        "peak_r": 1.348
-      },
-      {
-        "key": "BTCUSD:ICT",
-        "symbol": "BTCUSD",
-        "strategy_name": "ICT",
-        "direction": "LONG",
-        "regime": "TRENDING_DOWN",
-        "entry_price": 44699.09,
-        "sl_price": 44458.86817,
-        "sl_dist": 240.22183,
-        "tp1_price": 44855.23419,
-        "tp2_price": 45047.41166,
-        "opened_epoch": 1797561021.289502,
+        "regime": "SESSION_SWEEP_WINDOW",
+        "entry_price": 55.4,
+        "sl_price": 55.55922,
+        "sl_dist": 0.15922,
+        "tp1_price": 55.29651,
+        "tp2_price": 55.16913,
+        "opened_epoch": 1797583104.271709,
         "tp1_hit": false,
-        "peak_r": 0.0
-      },
-      {
-        "key": "ETHUSD:ICT",
-        "symbol": "ETHUSD",
-        "strategy_name": "ICT",
-        "direction": "LONG",
-        "regime": "RANGING",
-        "entry_price": 1431.93,
-        "sl_price": 1423.57635,
-        "sl_dist": 8.35365,
-        "tp1_price": 1437.35987,
-        "tp2_price": 1444.0428,
-        "opened_epoch": 1797561023.244239,
-        "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.188
       }
     ],
     "shadow_cooldowns": {
@@ -1325,8 +1295,8 @@
       "XAUUSD:BREAKOUT": 1795104314.563999,
       "XAUUSD:SND": 1794811517.619458,
       "EURUSD:ICT": 1795793407.865747,
-      "SOLUSD:DERIV_FLOW": 1797560416.374095,
-      "BTCUSD:DERIV_FLOW": 1797560412.518616,
+      "SOLUSD:DERIV_FLOW": 1797583104.271709,
+      "BTCUSD:DERIV_FLOW": 1797583099.743177,
       "ETHUSD:DERIV_FLOW": 1797494006.889666,
       "EURUSD:BREAKOUT": 1795792516.451569,
       "USDJPY:BREAKOUT": 1795103102.580275,
@@ -1340,12 +1310,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 1909,
+    "shadow_episodes": 1913,
     "probation_strategies": [
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Policy Rate @ 2026-12-18 03:30 UTC (in 59m)",
-  "deriv_flow_status": "Graduated Live (657 eps, 58.0% WR, +0.32R EMA)",
-  "cycle_count": 20
+  "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
+  "deriv_flow_status": "Graduated Live (658 eps, 58.0% WR, +0.38R EMA)",
+  "cycle_count": 1
 }
