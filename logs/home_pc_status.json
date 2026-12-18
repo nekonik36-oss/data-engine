@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-17 23:16:46 UTC",
-  "hostname": "runnervm5g69j",
+  "updated_utc": "2026-12-18 02:20:16 UTC",
+  "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
     "torch_installed": false,
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 45476.92,
-    "ETHUSD": 1464.7,
-    "SOLUSD": 56.93
+    "BTCUSD": 44837.69,
+    "ETHUSD": 1434.68,
+    "SOLUSD": 55.7
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-17 23:06:13 UTC",
-    "total_episodes": 1962,
+    "updated_utc": "2026-12-18 02:20:16 UTC",
+    "total_episodes": 1966,
     "strategy_stats": {
       "SND": {
         "trades": 84,
@@ -604,11 +604,11 @@
         "multiplier": 1.02
       },
       "BREAKOUT": {
-        "trades": 331,
-        "wins": 184,
+        "trades": 333,
+        "wins": 186,
         "losses": 145,
-        "ema_r": 0.181,
-        "multiplier": 1.045
+        "ema_r": 0.333,
+        "multiplier": 1.083
       },
       "TREND_PULLBACK": {
         "trades": 202,
@@ -625,11 +625,11 @@
         "multiplier": 0.958
       },
       "DERIV_FLOW": {
-        "trades": 654,
-        "wins": 376,
+        "trades": 656,
+        "wins": 378,
         "losses": 275,
-        "ema_r": 0.152,
-        "multiplier": 1.038
+        "ema_r": 0.308,
+        "multiplier": 1.077
       }
     },
     "regime_strategy_multipliers": {
@@ -643,7 +643,7 @@
       "SESSION_SWEEP_WINDOW:KRONOS": 0.743,
       "TRENDING_DOWN:ICT": 1.017,
       "TRENDING_DOWN:KRONOS": 1.148,
-      "RANGING:BREAKOUT": 1.139,
+      "RANGING:BREAKOUT": 1.177,
       "RANGING:SND": 1.066,
       "TRENDING_DOWN:BREAKOUT": 1.112,
       "TRENDING_DOWN:SND": 0.996,
@@ -652,7 +652,7 @@
       "TRENDING_UP:KRONOS": 1.0,
       "TRENDING_UP:BREAKOUT": 0.924,
       "TRENDING_UP:TREND_PULLBACK": 0.893,
-      "RANGING:DERIV_FLOW": 1.342,
+      "RANGING:DERIV_FLOW": 1.38,
       "TRENDING_DOWN:DERIV_FLOW": 1.22,
       "SESSION_SWEEP_WINDOW:DERIV_FLOW": 1.092,
       "MACRO_NEWS_WINDOW:SND": 0.984,
@@ -1251,14 +1251,14 @@
         "strategy_name": "DERIV_FLOW",
         "direction": "SHORT",
         "regime": "RANGING",
-        "entry_price": 45555.69,
-        "sl_price": 45717.46977,
-        "sl_dist": 161.77977,
-        "tp1_price": 45450.53315,
-        "tp2_price": 45321.10933,
-        "opened_epoch": 1797548770.144465,
-        "tp1_hit": true,
-        "peak_r": 0.653
+        "entry_price": 44849.12,
+        "sl_price": 45065.6423,
+        "sl_dist": 216.5223,
+        "tp1_price": 44708.3805,
+        "tp2_price": 44535.16266,
+        "opened_epoch": 1797560412.518616,
+        "tp1_hit": false,
+        "peak_r": 0.053
       },
       {
         "key": "BTCUSD:BREAKOUT",
@@ -1266,14 +1266,14 @@
         "strategy_name": "BREAKOUT",
         "direction": "SHORT",
         "regime": "RANGING",
-        "entry_price": 45555.69,
-        "sl_price": 45717.46977,
-        "sl_dist": 161.77977,
-        "tp1_price": 45450.53315,
-        "tp2_price": 45321.10933,
-        "opened_epoch": 1797548770.146295,
-        "tp1_hit": true,
-        "peak_r": 0.653
+        "entry_price": 44849.12,
+        "sl_price": 45065.6423,
+        "sl_dist": 216.5223,
+        "tp1_price": 44708.3805,
+        "tp2_price": 44535.16266,
+        "opened_epoch": 1797560412.520462,
+        "tp1_hit": false,
+        "peak_r": 0.053
       },
       {
         "key": "ETHUSD:BREAKOUT",
@@ -1281,38 +1281,53 @@
         "strategy_name": "BREAKOUT",
         "direction": "SHORT",
         "regime": "RANGING",
-        "entry_price": 1467.5,
-        "sl_price": 1473.74636,
-        "sl_dist": 6.24636,
-        "tp1_price": 1463.43987,
-        "tp2_price": 1458.44278,
-        "opened_epoch": 1797548771.902802,
+        "entry_price": 1433.78,
+        "sl_price": 1441.29645,
+        "sl_dist": 7.51645,
+        "tp1_price": 1428.8943,
+        "tp2_price": 1422.88114,
+        "opened_epoch": 1797560414.45919,
         "tp1_hit": false,
-        "peak_r": 0.623
+        "peak_r": 0.0
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
         "symbol": "SOLUSD",
         "strategy_name": "DERIV_FLOW",
         "direction": "SHORT",
-        "regime": "RANGING",
-        "entry_price": 57.16,
-        "sl_price": 57.40145,
-        "sl_dist": 0.24145,
-        "tp1_price": 57.00306,
-        "tp2_price": 56.8099,
-        "opened_epoch": 1797548773.631663,
-        "tp1_hit": true,
-        "peak_r": 1.035
+        "regime": "TRENDING_DOWN",
+        "entry_price": 55.69,
+        "sl_price": 55.94159,
+        "sl_dist": 0.25159,
+        "tp1_price": 55.52647,
+        "tp2_price": 55.32519,
+        "opened_epoch": 1797560416.374095,
+        "tp1_hit": false,
+        "peak_r": 0.0
+      },
+      {
+        "key": "SOLUSD:BREAKOUT",
+        "symbol": "SOLUSD",
+        "strategy_name": "BREAKOUT",
+        "direction": "SHORT",
+        "regime": "TRENDING_DOWN",
+        "entry_price": 55.69,
+        "sl_price": 55.94159,
+        "sl_dist": 0.25159,
+        "tp1_price": 55.52647,
+        "tp2_price": 55.32519,
+        "opened_epoch": 1797560416.375616,
+        "tp1_hit": false,
+        "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
       "ETHUSD:ICT": 1797493805.936341,
-      "BTCUSD:BREAKOUT": 1797548770.146295,
+      "BTCUSD:BREAKOUT": 1797560412.520462,
       "BTCUSD:KRONOS": 1795403120.463123,
-      "ETHUSD:BREAKOUT": 1797548771.902802,
+      "ETHUSD:BREAKOUT": 1797560414.45919,
       "ETHUSD:KRONOS": 1795404309.575976,
-      "SOLUSD:BREAKOUT": 1797519307.13808,
+      "SOLUSD:BREAKOUT": 1797560416.375616,
       "SOLUSD:KRONOS": 1795414818.395955,
       "BTCUSD:ICT": 1797519305.914867,
       "SOLUSD:SND": 1796001903.284292,
@@ -1325,8 +1340,8 @@
       "XAUUSD:BREAKOUT": 1795104314.563999,
       "XAUUSD:SND": 1794811517.619458,
       "EURUSD:ICT": 1795793407.865747,
-      "SOLUSD:DERIV_FLOW": 1797548773.631663,
-      "BTCUSD:DERIV_FLOW": 1797548770.144465,
+      "SOLUSD:DERIV_FLOW": 1797560416.374095,
+      "BTCUSD:DERIV_FLOW": 1797560412.518616,
       "ETHUSD:DERIV_FLOW": 1797494006.889666,
       "EURUSD:BREAKOUT": 1795792516.451569,
       "USDJPY:BREAKOUT": 1795103102.580275,
@@ -1340,12 +1355,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 1902,
+    "shadow_episodes": 1906,
     "probation_strategies": [
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Policy Rate @ 2026-12-18 03:30 UTC (in 4h 13m)",
-  "deriv_flow_status": "Graduated Live (654 eps, 57.8% WR, +0.15R EMA)",
-  "cycle_count": 20
+  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Policy Rate @ 2026-12-18 03:30 UTC (in 1h 9m)",
+  "deriv_flow_status": "Graduated Live (656 eps, 57.9% WR, +0.31R EMA)",
+  "cycle_count": 1
 }
