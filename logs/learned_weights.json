@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19 14:41:21 UTC",
+  "updated_utc": "2026-12-19 14:45:11 UTC",
   "total_episodes": 1988,
   "strategy_stats": {
     "SND": {
@@ -657,7 +657,23 @@
     }
   ],
   "live_episodes": 42,
-  "active_shadow_trades": [],
+  "active_shadow_trades": [
+    {
+      "key": "BTCUSD:TREND_PULLBACK",
+      "symbol": "BTCUSD",
+      "strategy_name": "TREND_PULLBACK",
+      "direction": "LONG",
+      "regime": "RANGING",
+      "entry_price": 47370.97,
+      "sl_price": 47261.61761,
+      "sl_dist": 109.35239,
+      "tp1_price": 47442.04905,
+      "tp2_price": 47529.53097,
+      "opened_epoch": 1797691511.522281,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    }
+  ],
   "shadow_cooldowns": {
     "ETHUSD:ICT": 1797669619.136947,
     "BTCUSD:BREAKOUT": 1797560412.520462,
@@ -670,7 +686,7 @@
     "SOLUSD:SND": 1796001903.284292,
     "SOLUSD:ICT": 1797669910.679741,
     "ETHUSD:TREND_PULLBACK": 1797536409.732036,
-    "BTCUSD:TREND_PULLBACK": 1796732168.075507,
+    "BTCUSD:TREND_PULLBACK": 1797691511.522281,
     "SOLUSD:TREND_PULLBACK": 1797232449.075409,
     "ETHUSD:SND": 1796127302.829666,
     "BTCUSD:SND": 1795389010.482708,
