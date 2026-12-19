@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19 08:38:11 UTC",
+  "updated_utc": "2026-12-19 08:40:19 UTC",
   "hostname": "ip-10-0-141-36",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 47182.76,
-    "ETHUSD": 1578.63,
-    "SOLUSD": 60.53
+    "BTCUSD": 47137.49,
+    "ETHUSD": 1577.9,
+    "SOLUSD": 60.52
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-19 08:38:11 UTC",
+    "updated_utc": "2026-12-19 08:40:19 UTC",
     "total_episodes": 1984,
     "strategy_stats": {
       "SND": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 46945.12074,
         "opened_epoch": 1797669488.544819,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.242
       },
       {
         "key": "BTCUSD:ICT",
@@ -1273,11 +1273,26 @@
         "tp2_price": 46945.12074,
         "opened_epoch": 1797669488.546103,
         "tp1_hit": false,
+        "peak_r": 0.242
+      },
+      {
+        "key": "ETHUSD:ICT",
+        "symbol": "ETHUSD",
+        "strategy_name": "ICT",
+        "direction": "SHORT",
+        "regime": "TRENDING_UP",
+        "entry_price": 1577.5,
+        "sl_price": 1583.82966,
+        "sl_dist": 6.32966,
+        "tp1_price": 1573.38572,
+        "tp2_price": 1568.322,
+        "opened_epoch": 1797669619.136947,
+        "tp1_hit": false,
         "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
-      "ETHUSD:ICT": 1797607315.399829,
+      "ETHUSD:ICT": 1797669619.136947,
       "BTCUSD:BREAKOUT": 1797560412.520462,
       "BTCUSD:KRONOS": 1795403120.463123,
       "ETHUSD:BREAKOUT": 1797560414.45919,
@@ -1317,5 +1332,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (666 eps, 57.5% WR, -0.10R EMA)",
-  "cycle_count": 1
+  "cycle_count": 5
 }
