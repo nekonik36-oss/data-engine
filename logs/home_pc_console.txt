@@ -85,3 +85,34 @@
   [BTCUSD (M5  Live data-api.binance.vision)] Price=46961.51   | Watching for A+ Sniper setup...
   [ETHUSD (M5  Live data-api.binance.vision)] Price=1567.07    | Watching for A+ Sniper setup...
   [SOLUSD (M5  Live data-api.binance.vision)] Price=59.48      | Watching for A+ Sniper setup...
+
+[2026-12-19 02:39:46 UTC] Scanning 24/7 Crypto (BTC/ETH/SOL) + Forex | Open Trades: 0 | Record: 18W-32L ($-507.93) | Equity: $9,492.07
+  [BTCUSD (M5  Live data-api.binance.vision)] Price=46953.48   | Watching for A+ Sniper setup...
+  [ETHUSD (M5  Live data-api.binance.vision)] Price=1567.32    | Watching for A+ Sniper setup...
+  [SOLUSD (M5  Live data-api.binance.vision)] Price=59.49      | Watching for A+ Sniper setup...
+
+[2026-12-19 02:40:19 UTC] Scanning 24/7 Crypto (BTC/ETH/SOL) + Forex | Open Trades: 0 | Record: 18W-32L ($-507.93) | Equity: $9,492.07
+  [BTCUSD (M5  Live data-api.binance.vision)] Price=46944.78   | Watching for A+ Sniper setup...
+  [ETHUSD (M5  Live data-api.binance.vision)] Price=1567.39    | Watching for A+ Sniper setup...
+==========================================================================
+  HIGH-CONFLUENCE SETUP DETECTED | SOLUSD (M5) | SELL (SHORT)
+==========================================================================
+  Timestamp (UTC)   : 2026-12-19 02:35 UTC
+  Market Regime     : TRENDING_UP
+  Confluence Score  : 92.3 / 100.0  [HYBRID_REGIME_KRONOS]
+--------------------------------------------------------------------------
+  Entry Price       : 59.49000
+  Stop Loss (SL)    : 60.08657  (Invalidation + ATR Buffer)
+  Take Profit 1     : 59.04257  (0.8R -> Close 50% & Move SL to BE)
+  Take Profit 2     : 58.53549  (1.6R -> Runner Target)
+  Suggested Lot     : 7.95 lots  (Risk: $47.43 / 0.50%)
+--------------------------------------------------------------------------
+  STRATEGY BREAKDOWN (Why this setup triggered):
+    [AGREES ] ICT             (conf   82%): BSL Liquidity Sweep above 59.840 (high 59.970) + Bearish FVG [59.510-59.580]
+    [NEUTRAL] BREAKOUT        (conf    0%): Inside compression box [58.77 - 59.97]
+    [NEUTRAL] TREND_PULLBACK  (conf    0%): Waiting for H1-aligned Connors RSI(2) pullback break
+    [AGREES ] DERIV_FLOW      (conf   88%): [okx_swap_full] Bearish Long-Squeeze Flow: Crowd 78% Long, Seller Taker 0.50x, Perp Discount -5.0bps
+--------------------------------------------------------------------------
+  KRONOS AI FORECAST (NeoQuasar/Kronos-base [Offline-Ready Simulation]): 10-Path Forecast: Bullish=33.0%, Bearish=67.0% | Expected 8-Bar Drift=-0.46 ATR
+==========================================================================
+  [COPILOT MODE: signal_only] Setup displayed for manual review. No automated order was placed.
