@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20 00:32:52 UTC",
+  "updated_utc": "2026-12-20 00:35:33 UTC",
   "hostname": "ip-10-0-139-237",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 46921.01,
-    "ETHUSD": 1561.1,
-    "SOLUSD": 60.11
+    "BTCUSD": 47000.0,
+    "ETHUSD": 1563.85,
+    "SOLUSD": 60.21
   },
   "active_trades": {},
   "bot_stats": {
@@ -1257,8 +1257,8 @@
         "tp1_price": 1563.43236,
         "tp2_price": 1566.90604,
         "opened_epoch": 1797726642.470889,
-        "tp1_hit": false,
-        "peak_r": 0.256
+        "tp1_hit": true,
+        "peak_r": 0.746
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1288,7 +1288,7 @@
         "tp2_price": 60.39085,
         "opened_epoch": 1797726643.773494,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.445
       }
     ],
     "shadow_cooldowns": {
@@ -1332,5 +1332,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (668 eps, 57.4% WR, -0.03R EMA)",
-  "cycle_count": 5
+  "cycle_count": 10
 }
