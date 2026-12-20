@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20 23:34:34 UTC",
+  "updated_utc": "2026-12-20 23:35:07 UTC",
   "total_episodes": 2000,
   "strategy_stats": {
     "SND": {
@@ -657,7 +657,53 @@
     }
   ],
   "live_episodes": 42,
-  "active_shadow_trades": [],
+  "active_shadow_trades": [
+    {
+      "key": "BTCUSD:SND",
+      "symbol": "BTCUSD",
+      "strategy_name": "SND",
+      "direction": "SHORT",
+      "regime": "TRENDING_DOWN",
+      "entry_price": 46305.62,
+      "sl_price": 46512.75549,
+      "sl_dist": 207.13549,
+      "tp1_price": 46170.98193,
+      "tp2_price": 46005.27353,
+      "opened_epoch": 1797809706.727052,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    },
+    {
+      "key": "BTCUSD:TREND_PULLBACK",
+      "symbol": "BTCUSD",
+      "strategy_name": "TREND_PULLBACK",
+      "direction": "SHORT",
+      "regime": "TRENDING_DOWN",
+      "entry_price": 46305.62,
+      "sl_price": 46512.75549,
+      "sl_dist": 207.13549,
+      "tp1_price": 46170.98193,
+      "tp2_price": 46005.27353,
+      "opened_epoch": 1797809706.728427,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    },
+    {
+      "key": "ETHUSD:TREND_PULLBACK",
+      "symbol": "ETHUSD",
+      "strategy_name": "TREND_PULLBACK",
+      "direction": "SHORT",
+      "regime": "TRENDING_DOWN",
+      "entry_price": 1536.47,
+      "sl_price": 1543.90585,
+      "sl_dist": 7.43585,
+      "tp1_price": 1531.6367,
+      "tp2_price": 1525.68801,
+      "opened_epoch": 1797809707.415439,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    }
+  ],
   "shadow_cooldowns": {
     "ETHUSD:ICT": 1797797728.285696,
     "BTCUSD:BREAKOUT": 1797560412.520462,
@@ -669,11 +715,11 @@
     "BTCUSD:ICT": 1797669488.546103,
     "SOLUSD:SND": 1796001903.284292,
     "SOLUSD:ICT": 1797726643.773494,
-    "ETHUSD:TREND_PULLBACK": 1797536409.732036,
-    "BTCUSD:TREND_PULLBACK": 1797783633.944899,
+    "ETHUSD:TREND_PULLBACK": 1797809707.415439,
+    "BTCUSD:TREND_PULLBACK": 1797809706.728427,
     "SOLUSD:TREND_PULLBACK": 1797232449.075409,
     "ETHUSD:SND": 1796127302.829666,
-    "BTCUSD:SND": 1795389010.482708,
+    "BTCUSD:SND": 1797809706.727052,
     "XAUUSD:BREAKOUT": 1795104314.563999,
     "XAUUSD:SND": 1794811517.619458,
     "EURUSD:ICT": 1795793407.865747,
