@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-19 22:04:57 UTC",
-  "total_episodes": 1990,
+  "updated_utc": "2026-12-20 00:30:43 UTC",
+  "total_episodes": 1991,
   "strategy_stats": {
     "SND": {
       "trades": 84,
@@ -38,11 +38,11 @@
       "multiplier": 0.958
     },
     "DERIV_FLOW": {
-      "trades": 667,
-      "wins": 381,
+      "trades": 668,
+      "wins": 382,
       "losses": 283,
-      "ema_r": -0.137,
-      "multiplier": 0.966
+      "ema_r": -0.032,
+      "multiplier": 0.992
     }
   },
   "regime_strategy_multipliers": {
@@ -71,7 +71,7 @@
     "MACRO_NEWS_WINDOW:SND": 0.984,
     "MACRO_NEWS_WINDOW:TREND_PULLBACK": 0.966,
     "MACRO_NEWS_WINDOW:ICT": 1.041,
-    "TRENDING_UP:DERIV_FLOW": 1.013,
+    "TRENDING_UP:DERIV_FLOW": 1.032,
     "MACRO_NEWS_WINDOW:DERIV_FLOW": 0.983,
     "MACRO_NEWS_WINDOW:BREAKOUT": 1.016,
     "TRENDING_UP:SND": 0.915,
@@ -659,23 +659,53 @@
   "live_episodes": 42,
   "active_shadow_trades": [
     {
+      "key": "ETHUSD:ICT",
+      "symbol": "ETHUSD",
+      "strategy_name": "ICT",
+      "direction": "LONG",
+      "regime": "TRENDING_UP",
+      "entry_price": 1560.61,
+      "sl_price": 1556.2679,
+      "sl_dist": 4.3421,
+      "tp1_price": 1563.43236,
+      "tp2_price": 1566.90604,
+      "opened_epoch": 1797726642.470889,
+      "tp1_hit": false,
+      "peak_r": 0.216
+    },
+    {
       "key": "SOLUSD:DERIV_FLOW",
       "symbol": "SOLUSD",
       "strategy_name": "DERIV_FLOW",
       "direction": "SHORT",
-      "regime": "TRENDING_UP",
-      "entry_price": 60.42,
-      "sl_price": 60.61655,
-      "sl_dist": 0.19655,
-      "tp1_price": 60.29224,
-      "tp2_price": 60.135,
-      "opened_epoch": 1797717864.952919,
-      "tp1_hit": true,
-      "peak_r": 1.425
+      "regime": "RANGING",
+      "entry_price": 60.13,
+      "sl_price": 60.3099,
+      "sl_dist": 0.1799,
+      "tp1_price": 60.01307,
+      "tp2_price": 59.86915,
+      "opened_epoch": 1797726643.772561,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    },
+    {
+      "key": "SOLUSD:ICT",
+      "symbol": "SOLUSD",
+      "strategy_name": "ICT",
+      "direction": "LONG",
+      "regime": "RANGING",
+      "entry_price": 60.13,
+      "sl_price": 59.9501,
+      "sl_dist": 0.1799,
+      "tp1_price": 60.24693,
+      "tp2_price": 60.39085,
+      "opened_epoch": 1797726643.773494,
+      "tp1_hit": false,
+      "peak_r": 0.0
     }
   ],
   "shadow_cooldowns": {
-    "ETHUSD:ICT": 1797717629.336699,
+    "ETHUSD:ICT": 1797726642.470889,
     "BTCUSD:BREAKOUT": 1797560412.520462,
     "BTCUSD:KRONOS": 1795403120.463123,
     "ETHUSD:BREAKOUT": 1797560414.45919,
@@ -684,7 +714,7 @@
     "SOLUSD:KRONOS": 1795414818.395955,
     "BTCUSD:ICT": 1797669488.546103,
     "SOLUSD:SND": 1796001903.284292,
-    "SOLUSD:ICT": 1797669910.679741,
+    "SOLUSD:ICT": 1797726643.773494,
     "ETHUSD:TREND_PULLBACK": 1797536409.732036,
     "BTCUSD:TREND_PULLBACK": 1797691511.522281,
     "SOLUSD:TREND_PULLBACK": 1797232449.075409,
@@ -693,7 +723,7 @@
     "XAUUSD:BREAKOUT": 1795104314.563999,
     "XAUUSD:SND": 1794811517.619458,
     "EURUSD:ICT": 1795793407.865747,
-    "SOLUSD:DERIV_FLOW": 1797717864.952919,
+    "SOLUSD:DERIV_FLOW": 1797726643.772561,
     "BTCUSD:DERIV_FLOW": 1797669488.544819,
     "ETHUSD:DERIV_FLOW": 1797583405.588628,
     "EURUSD:BREAKOUT": 1795792516.451569,
@@ -708,7 +738,7 @@
     "EURUSD:SND": 1794841214.521494,
     "USDJPY:SND": 1795107610.766821
   },
-  "shadow_episodes": 1930,
+  "shadow_episodes": 1931,
   "probation_strategies": [
     "SND"
   ]
