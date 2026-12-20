@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20 16:18:22 UTC",
+  "updated_utc": "2026-12-20 16:21:11 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -18,11 +18,11 @@
   "crypto_feed_source": "data-api.binance.vision",
   "live_equity": 9492.07,
   "telegram_configured": false,
-  "kronos_active_backend": "statistical_mc_fallback",
+  "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 46471.02,
-    "ETHUSD": 1537.07,
-    "SOLUSD": 59.82
+    "BTCUSD": 46485.38,
+    "ETHUSD": 1539.05,
+    "SOLUSD": 59.93
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-20 16:10:33 UTC",
+    "updated_utc": "2026-12-20 16:20:33 UTC",
     "total_episodes": 1994,
     "strategy_stats": {
       "SND": {
@@ -1259,6 +1259,21 @@
         "opened_epoch": 1797783033.947157,
         "tp1_hit": false,
         "peak_r": 0.004
+      },
+      {
+        "key": "BTCUSD:TREND_PULLBACK",
+        "symbol": "BTCUSD",
+        "strategy_name": "TREND_PULLBACK",
+        "direction": "SHORT",
+        "regime": "TRENDING_DOWN",
+        "entry_price": 46466.65,
+        "sl_price": 46668.83582,
+        "sl_dist": 202.18582,
+        "tp1_price": 46335.22922,
+        "tp2_price": 46173.48057,
+        "opened_epoch": 1797783633.944899,
+        "tp1_hit": false,
+        "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
@@ -1273,7 +1288,7 @@
       "SOLUSD:SND": 1796001903.284292,
       "SOLUSD:ICT": 1797726643.773494,
       "ETHUSD:TREND_PULLBACK": 1797536409.732036,
-      "BTCUSD:TREND_PULLBACK": 1797691511.522281,
+      "BTCUSD:TREND_PULLBACK": 1797783633.944899,
       "SOLUSD:TREND_PULLBACK": 1797232449.075409,
       "ETHUSD:SND": 1796127302.829666,
       "BTCUSD:SND": 1795389010.482708,
@@ -1300,7 +1315,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 69h 11m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 69h 8m)",
   "deriv_flow_status": "Graduated Live (669 eps, 57.5% WR, +0.06R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
