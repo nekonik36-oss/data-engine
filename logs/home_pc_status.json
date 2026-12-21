@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21 02:41:43 UTC",
+  "updated_utc": "2026-12-21 02:43:55 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 45885.01,
-    "ETHUSD": 1508.65,
-    "SOLUSD": 58.96
+    "BTCUSD": 45835.24,
+    "ETHUSD": 1506.3,
+    "SOLUSD": 58.87
   },
   "active_trades": {},
   "bot_stats": {
@@ -1257,8 +1257,8 @@
         "tp1_price": 45813.47701,
         "tp2_price": 45667.20872,
         "opened_epoch": 1797820899.378254,
-        "tp1_hit": false,
-        "peak_r": 0.259
+        "tp1_hit": true,
+        "peak_r": 0.822
       },
       {
         "key": "ETHUSD:DERIV_FLOW",
@@ -1272,8 +1272,8 @@
         "tp1_price": 1505.6942,
         "tp2_price": 1499.90244,
         "opened_epoch": 1797820901.197327,
-        "tp1_hit": false,
-        "peak_r": 0.242
+        "tp1_hit": true,
+        "peak_r": 0.892
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1288,7 +1288,7 @@
         "tp2_price": 58.6069,
         "opened_epoch": 1797820903.016839,
         "tp1_hit": false,
-        "peak_r": 0.114
+        "peak_r": 0.643
       }
     ],
     "shadow_cooldowns": {
@@ -1330,7 +1330,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 58h 48m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 58h 46m)",
   "deriv_flow_status": "Graduated Live (675 eps, 57.6% WR, +0.28R EMA)",
-  "cycle_count": 1
+  "cycle_count": 5
 }
