@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-21 19:30:07 UTC",
+  "updated_utc": "2026-12-21 19:35:30 UTC",
   "total_episodes": 2011,
   "strategy_stats": {
     "SND": {
@@ -672,6 +672,21 @@
       "opened_epoch": 1797881405.971947,
       "tp1_hit": false,
       "peak_r": 0.0
+    },
+    {
+      "key": "BTCUSD:ICT",
+      "symbol": "BTCUSD",
+      "strategy_name": "ICT",
+      "direction": "LONG",
+      "regime": "TRENDING_DOWN",
+      "entry_price": 44802.73,
+      "sl_price": 44658.17701,
+      "sl_dist": 144.55299,
+      "tp1_price": 44896.68944,
+      "tp2_price": 45012.33183,
+      "opened_epoch": 1797881730.02473,
+      "tp1_hit": false,
+      "peak_r": 0.095
     }
   ],
   "shadow_cooldowns": {
@@ -682,7 +697,7 @@
     "ETHUSD:KRONOS": 1795404309.575976,
     "SOLUSD:BREAKOUT": 1797560416.375616,
     "SOLUSD:KRONOS": 1795414818.395955,
-    "BTCUSD:ICT": 1797669488.546103,
+    "BTCUSD:ICT": 1797881730.02473,
     "SOLUSD:SND": 1796001903.284292,
     "SOLUSD:ICT": 1797726643.773494,
     "ETHUSD:TREND_PULLBACK": 1797809707.415439,
