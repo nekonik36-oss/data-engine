@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-22 01:58:49 UTC",
-  "hostname": "runnervmee2he",
+  "updated_utc": "2026-12-22 08:32:05 UTC",
+  "hostname": "ip-10-0-142-40",
   "python_version": "3.12.16",
   "gpu": {
     "torch_installed": false,
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 44975.68,
-    "ETHUSD": 1485.35,
-    "SOLUSD": 57.55
+    "BTCUSD": 45354.84,
+    "ETHUSD": 1462.77,
+    "SOLUSD": 57.32
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-22 01:58:15 UTC",
-    "total_episodes": 2014,
+    "updated_utc": "2026-12-22 08:32:05 UTC",
+    "total_episodes": 2015,
     "strategy_stats": {
       "SND": {
         "trades": 85,
@@ -597,11 +597,11 @@
         "multiplier": 1.001
       },
       "ICT": {
-        "trades": 474,
+        "trades": 475,
         "wins": 242,
-        "losses": 229,
-        "ema_r": 0.075,
-        "multiplier": 1.019
+        "losses": 230,
+        "ema_r": 0.025,
+        "multiplier": 1.006
       },
       "BREAKOUT": {
         "trades": 336,
@@ -633,7 +633,7 @@
       }
     },
     "regime_strategy_multipliers": {
-      "RANGING:ICT": 0.712,
+      "RANGING:ICT": 0.703,
       "RANGING:KRONOS": 0.607,
       "SESSION_SWEEP_WINDOW:TREND_PULLBACK": 0.837,
       "RANGING:TREND_PULLBACK": 1.104,
@@ -1246,28 +1246,58 @@
     "live_episodes": 42,
     "active_shadow_trades": [
       {
-        "key": "ETHUSD:ICT",
-        "symbol": "ETHUSD",
-        "strategy_name": "ICT",
+        "key": "BTCUSD:BREAKOUT",
+        "symbol": "BTCUSD",
+        "strategy_name": "BREAKOUT",
         "direction": "LONG",
-        "regime": "RANGING",
-        "entry_price": 1488.44,
-        "sl_price": 1483.23588,
-        "sl_dist": 5.20412,
-        "tp1_price": 1491.82268,
-        "tp2_price": 1495.98597,
-        "opened_epoch": 1797904527.582343,
+        "regime": "SESSION_SWEEP_WINDOW",
+        "entry_price": 45268.43,
+        "sl_price": 45101.40449,
+        "sl_dist": 167.02551,
+        "tp1_price": 45376.99658,
+        "tp2_price": 45510.61699,
+        "opened_epoch": 1797928322.681348,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.517
+      },
+      {
+        "key": "ETHUSD:BREAKOUT",
+        "symbol": "ETHUSD",
+        "strategy_name": "BREAKOUT",
+        "direction": "LONG",
+        "regime": "TRENDING_DOWN",
+        "entry_price": 1462.01,
+        "sl_price": 1455.58722,
+        "sl_dist": 6.42278,
+        "tp1_price": 1466.18481,
+        "tp2_price": 1471.32303,
+        "opened_epoch": 1797928323.951679,
+        "tp1_hit": false,
+        "peak_r": 0.118
+      },
+      {
+        "key": "SOLUSD:BREAKOUT",
+        "symbol": "SOLUSD",
+        "strategy_name": "BREAKOUT",
+        "direction": "LONG",
+        "regime": "SESSION_SWEEP_WINDOW",
+        "entry_price": 57.2,
+        "sl_price": 56.95678,
+        "sl_dist": 0.24322,
+        "tp1_price": 57.35809,
+        "tp2_price": 57.55266,
+        "opened_epoch": 1797928325.222483,
+        "tp1_hit": false,
+        "peak_r": 0.493
       }
     ],
     "shadow_cooldowns": {
       "ETHUSD:ICT": 1797904527.582343,
-      "BTCUSD:BREAKOUT": 1797560412.520462,
+      "BTCUSD:BREAKOUT": 1797928322.681348,
       "BTCUSD:KRONOS": 1795403120.463123,
-      "ETHUSD:BREAKOUT": 1797560414.45919,
+      "ETHUSD:BREAKOUT": 1797928323.951679,
       "ETHUSD:KRONOS": 1795404309.575976,
-      "SOLUSD:BREAKOUT": 1797560416.375616,
+      "SOLUSD:BREAKOUT": 1797928325.222483,
       "SOLUSD:KRONOS": 1795414818.395955,
       "BTCUSD:ICT": 1797881730.02473,
       "SOLUSD:SND": 1796001903.284292,
@@ -1295,12 +1325,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 1954,
+    "shadow_episodes": 1955,
     "probation_strategies": [
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 35h 31m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 28h 57m)",
   "deriv_flow_status": "Graduated Live (682 eps, 57.9% WR, +0.50R EMA)",
-  "cycle_count": 20
+  "cycle_count": 1
 }
