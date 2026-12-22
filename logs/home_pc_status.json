@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22 16:19:13 UTC",
+  "updated_utc": "2026-12-22 16:20:52 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,8 +20,8 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 45350.33,
-    "ETHUSD": 1469.34,
+    "BTCUSD": 45400.0,
+    "ETHUSD": 1471.07,
     "SOLUSD": 57.34
   },
   "active_trades": {},
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-22 16:17:01 UTC",
-    "total_episodes": 2021,
+    "updated_utc": "2026-12-22 16:20:52 UTC",
+    "total_episodes": 2022,
     "strategy_stats": {
       "SND": {
         "trades": 85,
@@ -597,11 +597,11 @@
         "multiplier": 1.001
       },
       "ICT": {
-        "trades": 476,
-        "wins": 243,
+        "trades": 477,
+        "wins": 244,
         "losses": 230,
-        "ema_r": 0.06,
-        "multiplier": 1.015
+        "ema_r": 0.092,
+        "multiplier": 1.023
       },
       "BREAKOUT": {
         "trades": 339,
@@ -647,7 +647,7 @@
       "RANGING:SND": 1.066,
       "TRENDING_DOWN:BREAKOUT": 1.138,
       "TRENDING_DOWN:SND": 1.015,
-      "TRENDING_UP:ICT": 1.024,
+      "TRENDING_UP:ICT": 1.031,
       "SESSION_SWEEP_WINDOW:SND": 0.836,
       "TRENDING_UP:KRONOS": 1.0,
       "TRENDING_UP:BREAKOUT": 0.924,
@@ -1246,21 +1246,6 @@
     "live_episodes": 42,
     "active_shadow_trades": [
       {
-        "key": "BTCUSD:ICT",
-        "symbol": "BTCUSD",
-        "strategy_name": "ICT",
-        "direction": "SHORT",
-        "regime": "TRENDING_UP",
-        "entry_price": 45427.45,
-        "sl_price": 45630.71774,
-        "sl_dist": 203.26774,
-        "tp1_price": 45295.32597,
-        "tp2_price": 45132.71178,
-        "opened_epoch": 1797955882.886126,
-        "tp1_hit": true,
-        "peak_r": 0.805
-      },
-      {
         "key": "BTCUSD:DERIV_FLOW",
         "symbol": "BTCUSD",
         "strategy_name": "DERIV_FLOW",
@@ -1310,12 +1295,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 1961,
+    "shadow_episodes": 1962,
     "probation_strategies": [
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 21h 10m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 21h 9m)",
   "deriv_flow_status": "Graduated Live (684 eps, 58.0% WR, +0.50R EMA)",
-  "cycle_count": 15
+  "cycle_count": 18
 }
