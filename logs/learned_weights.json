@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-22 01:55:27 UTC",
-  "total_episodes": 2013,
+  "updated_utc": "2026-12-22 01:58:15 UTC",
+  "total_episodes": 2014,
   "strategy_stats": {
     "SND": {
       "trades": 85,
@@ -10,11 +10,11 @@
       "multiplier": 1.001
     },
     "ICT": {
-      "trades": 473,
+      "trades": 474,
       "wins": 242,
-      "losses": 228,
-      "ema_r": 0.169,
-      "multiplier": 1.042
+      "losses": 229,
+      "ema_r": 0.075,
+      "multiplier": 1.019
     },
     "BREAKOUT": {
       "trades": 336,
@@ -46,7 +46,7 @@
     }
   },
   "regime_strategy_multipliers": {
-    "RANGING:ICT": 0.728,
+    "RANGING:ICT": 0.712,
     "RANGING:KRONOS": 0.607,
     "SESSION_SWEEP_WINDOW:TREND_PULLBACK": 0.837,
     "RANGING:TREND_PULLBACK": 1.104,
@@ -659,21 +659,6 @@
   "live_episodes": 42,
   "active_shadow_trades": [
     {
-      "key": "SOLUSD:ICT",
-      "symbol": "SOLUSD",
-      "strategy_name": "ICT",
-      "direction": "LONG",
-      "regime": "RANGING",
-      "entry_price": 57.81,
-      "sl_price": 57.5871,
-      "sl_dist": 0.2229,
-      "tp1_price": 57.95489,
-      "tp2_price": 58.13321,
-      "opened_epoch": 1797904227.553523,
-      "tp1_hit": false,
-      "peak_r": 0.179
-    },
-    {
       "key": "ETHUSD:ICT",
       "symbol": "ETHUSD",
       "strategy_name": "ICT",
@@ -723,7 +708,7 @@
     "EURUSD:SND": 1794841214.521494,
     "USDJPY:SND": 1795107610.766821
   },
-  "shadow_episodes": 1953,
+  "shadow_episodes": 1954,
   "probation_strategies": [
     "SND"
   ]
