@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22 01:50:27 UTC",
+  "updated_utc": "2026-12-22 01:55:27 UTC",
   "total_episodes": 2013,
   "strategy_stats": {
     "SND": {
@@ -672,10 +672,25 @@
       "opened_epoch": 1797904227.553523,
       "tp1_hit": false,
       "peak_r": 0.179
+    },
+    {
+      "key": "ETHUSD:ICT",
+      "symbol": "ETHUSD",
+      "strategy_name": "ICT",
+      "direction": "LONG",
+      "regime": "RANGING",
+      "entry_price": 1488.44,
+      "sl_price": 1483.23588,
+      "sl_dist": 5.20412,
+      "tp1_price": 1491.82268,
+      "tp2_price": 1495.98597,
+      "opened_epoch": 1797904527.582343,
+      "tp1_hit": false,
+      "peak_r": 0.0
     }
   ],
   "shadow_cooldowns": {
-    "ETHUSD:ICT": 1797797728.285696,
+    "ETHUSD:ICT": 1797904527.582343,
     "BTCUSD:BREAKOUT": 1797560412.520462,
     "BTCUSD:KRONOS": 1795403120.463123,
     "ETHUSD:BREAKOUT": 1797560414.45919,
