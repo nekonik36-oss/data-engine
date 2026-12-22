@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22 01:48:14 UTC",
+  "updated_utc": "2026-12-22 01:50:27 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 44968.88,
-    "ETHUSD": 1484.12,
-    "SOLUSD": 57.73
+    "BTCUSD": 45094.8,
+    "ETHUSD": 1489.27,
+    "SOLUSD": 57.85
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-22 01:48:14 UTC",
+    "updated_utc": "2026-12-22 01:50:27 UTC",
     "total_episodes": 2013,
     "strategy_stats": {
       "SND": {
@@ -1244,7 +1244,23 @@
       }
     ],
     "live_episodes": 42,
-    "active_shadow_trades": [],
+    "active_shadow_trades": [
+      {
+        "key": "SOLUSD:ICT",
+        "symbol": "SOLUSD",
+        "strategy_name": "ICT",
+        "direction": "LONG",
+        "regime": "RANGING",
+        "entry_price": 57.81,
+        "sl_price": 57.5871,
+        "sl_dist": 0.2229,
+        "tp1_price": 57.95489,
+        "tp2_price": 58.13321,
+        "opened_epoch": 1797904227.553523,
+        "tp1_hit": false,
+        "peak_r": 0.179
+      }
+    ],
     "shadow_cooldowns": {
       "ETHUSD:ICT": 1797797728.285696,
       "BTCUSD:BREAKOUT": 1797560412.520462,
@@ -1255,7 +1271,7 @@
       "SOLUSD:KRONOS": 1795414818.395955,
       "BTCUSD:ICT": 1797881730.02473,
       "SOLUSD:SND": 1796001903.284292,
-      "SOLUSD:ICT": 1797726643.773494,
+      "SOLUSD:ICT": 1797904227.553523,
       "ETHUSD:TREND_PULLBACK": 1797809707.415439,
       "BTCUSD:TREND_PULLBACK": 1797809706.728427,
       "SOLUSD:TREND_PULLBACK": 1797232449.075409,
@@ -1284,7 +1300,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 35h 41m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 35h 39m)",
   "deriv_flow_status": "Graduated Live (682 eps, 57.9% WR, +0.50R EMA)",
-  "cycle_count": 1
+  "cycle_count": 5
 }
