@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23 01:40:29 UTC",
+  "updated_utc": "2026-12-23 01:42:42 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 47247.0,
-    "ETHUSD": 1522.58,
-    "SOLUSD": 59.03
+    "BTCUSD": 47181.42,
+    "ETHUSD": 1519.36,
+    "SOLUSD": 58.93
   },
   "active_trades": {},
   "bot_stats": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 46837.06453,
         "opened_epoch": 1797990025.7572,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.197
       },
       {
         "key": "ETHUSD:DERIV_FLOW",
@@ -1273,7 +1273,7 @@
         "tp2_price": 1509.54846,
         "opened_epoch": 1797990027.516021,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.352
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1288,7 +1288,7 @@
         "tp2_price": 58.44354,
         "opened_epoch": 1797990029.272694,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.182
       }
     ],
     "shadow_cooldowns": {
@@ -1330,7 +1330,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 11h 49m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD Core PCE Price Index m/m @ 2026-12-23 13:30 UTC (in 11h 47m)",
   "deriv_flow_status": "Graduated Live (685 eps, 57.9% WR, +0.41R EMA)",
-  "cycle_count": 1
+  "cycle_count": 5
 }
