@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23 15:40:30 UTC",
+  "updated_utc": "2026-12-23 15:43:18 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 46309.58,
-    "ETHUSD": 1489.21,
-    "SOLUSD": 58.1
+    "BTCUSD": 46338.67,
+    "ETHUSD": 1489.37,
+    "SOLUSD": 58.18
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-23 15:37:44 UTC",
+    "updated_utc": "2026-12-23 15:43:17 UTC",
     "total_episodes": 2031,
     "strategy_stats": {
       "SND": {
@@ -1304,6 +1304,21 @@
         "opened_epoch": 1798040264.816081,
         "tp1_hit": false,
         "peak_r": 0.053
+      },
+      {
+        "key": "SOLUSD:DERIV_FLOW",
+        "symbol": "SOLUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "TRENDING_DOWN",
+        "entry_price": 58.09,
+        "sl_price": 58.43362,
+        "sl_dist": 0.34362,
+        "tp1_price": 57.86665,
+        "tp2_price": 57.59176,
+        "opened_epoch": 1798040597.86055,
+        "tp1_hit": false,
+        "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
@@ -1325,7 +1340,7 @@
       "XAUUSD:BREAKOUT": 1795104314.563999,
       "XAUUSD:SND": 1794811517.619458,
       "EURUSD:ICT": 1795793407.865747,
-      "SOLUSD:DERIV_FLOW": 1797990029.272694,
+      "SOLUSD:DERIV_FLOW": 1798040597.86055,
       "BTCUSD:DERIV_FLOW": 1798012669.879671,
       "ETHUSD:DERIV_FLOW": 1798040264.816081,
       "EURUSD:BREAKOUT": 1795792516.451569,
@@ -1345,7 +1360,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Gov Ueda Speaks @ 2026-12-24 01:05 UTC (in 9h 24m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Gov Ueda Speaks @ 2026-12-24 01:05 UTC (in 9h 21m)",
   "deriv_flow_status": "Graduated Live (690 eps, 57.9% WR, +0.42R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
