@@ -1,49 +1,3 @@
-  24/7 3-ENGINE SPECIALIZED QUANT BOT (75.2% Walk-Forward WR) | Mode: SIGNAL_ONLY
-  Data Source    : 24/7 Live Crypto Feed Active (Equity: $9,492.07)
-  BTC/SOL (M5)   : H1 Trend + EMA 50/200 + Connors RSI(2) Pullback Break (65%-75% WR)
-  ETHUSD (M5)    : ICT/SND Sweep + Volume Climax (>=1.2x) + Engulfing (80% WR)
-  Forex/Gold M15 : XAUUSD, EURUSD, USDJPY (5-Module Regime+Kronos | 78%-88% WR)
-  Telegram Alert : Not configured (Run `python setup_telegram.py`)
-  Kronos Model   : NeoQuasar/Kronos-base (Device: cuda)
-  Macro Shield   : Armed (-35m/+15m) | Next: JPY BOJ Gov Ueda Speaks @ 2026-12-24 01:05 UTC (in 4h 10m)
-  Self-Learning  : Dual-Speed RL Active (2031 total / 1971 shadow episodes | SND=1.00x[SHADOW-BENCH], ICT=1.06x, BREAKOUT=1.11x, TREND_PULLBACK=0.99x, KRONOS=0.96x, DERIV_FLOW=1.11x[LIVE])
-==============================================================================
-
-[2026-12-23 20:54:38 UTC] Scanning 24/7 Crypto (BTC/ETH/SOL) + Forex | Open Trades: 0 | Record: 18W-32L ($-507.93) | Equity: $9,492.07
-==========================================================================
-  HIGH-CONFLUENCE SETUP DETECTED | BTCUSD (M5) | BUY (LONG)
-==========================================================================
-  Timestamp (UTC)   : 2026-12-23 20:35 UTC
-  Market Regime     : TRENDING_UP
-  Confluence Score  : 92.6 / 100.0  [HYBRID_REGIME_KRONOS]
---------------------------------------------------------------------------
-  Entry Price       : 47259.78000
-  Stop Loss (SL)    : 47108.61363  (Invalidation + ATR Buffer)
-  Take Profit 1     : 47373.15478  (0.8R -> Close 50% & Move SL to BE)
-  Take Profit 2     : 47501.64619  (1.6R -> Runner Target)
-  Suggested Lot     : 0.31 lots  (Risk: $46.86 / 0.50%)
---------------------------------------------------------------------------
-  STRATEGY BREAKDOWN (Why this setup triggered):
-    [NEUTRAL] SND             (conf    0%): No active SND zone rejection (2 unmitigated zones tracked)
-    [NEUTRAL] ICT             (conf    0%): Waiting for BSL (47200.51) or SSL (46760.94) liquidity sweep
-    [AGREES ] BREAKOUT        (conf   86%): Bullish volatility breakout above compression high 47233.38 (body=0.74x ATR, ADX=28.1)
-    [NEUTRAL] TREND_PULLBACK  (conf    0%): Waiting for H1-aligned Connors RSI(2) pullback break
-    [AGREES ] KRONOS          (conf   70%): 10-Path Forecast: Bullish=79.4%, Bearish=20.6% | Expected 8-Bar Drift=+0.87 ATR
---------------------------------------------------------------------------
-  KRONOS AI FORECAST (NeoQuasar/Kronos-base [Offline-Ready Simulation]): 10-Path Forecast: Bullish=79.4%, Bearish=20.6% | Expected 8-Bar Drift=+0.87 ATR
-==========================================================================
-  [COPILOT MODE: signal_only] Setup displayed for manual review. No automated order was placed.
-  [ETHUSD (M5  Live data-api.binance.vision)] Price=1520.76    | Watching for A+ Sniper setup...
-==========================================================================
-  HIGH-CONFLUENCE SETUP DETECTED | SOLUSD (M5) | BUY (LONG)
-==========================================================================
-  Timestamp (UTC)   : 2026-12-23 20:35 UTC
-  Market Regime     : RANGING
-  Confluence Score  : 93.8 / 100.0  [HYBRID_REGIME_KRONOS]
---------------------------------------------------------------------------
-  Entry Price       : 59.48000
-  Stop Loss (SL)    : 59.09097  (Invalidation + ATR Buffer)
-  Take Profit 1     : 59.77177  (0.8R -> Close 50% & Move SL to BE)
   Take Profit 2     : 60.10244  (1.6R -> Runner Target)
   Suggested Lot     : 12.19 lots  (Risk: $47.42 / 0.50%)
 --------------------------------------------------------------------------
@@ -148,3 +102,49 @@
   [BTCUSD (M5  Live data-api.binance.vision)] Price=47136.87   | Watching for A+ Sniper setup...
   [ETHUSD (M5  Live data-api.binance.vision)] Price=1523.42    | Watching for A+ Sniper setup...
   [SOLUSD (M5  Live data-api.binance.vision)] Price=59.34      | Watching for A+ Sniper setup...
+
+[2026-12-23 21:03:09 UTC] Scanning 24/7 Crypto (BTC/ETH/SOL) + Forex | Open Trades: 0 | Record: 18W-32L ($-507.93) | Equity: $9,492.07
+  [BTCUSD (M5  Live data-api.binance.vision)] Price=47143.53   | Watching for A+ Sniper setup...
+  [ETHUSD (M5  Live data-api.binance.vision)] Price=1523.41    | Watching for A+ Sniper setup...
+  [SOLUSD (M5  Live data-api.binance.vision)] Price=59.34      | Watching for A+ Sniper setup...
+
+[2026-12-23 21:03:42 UTC] Scanning 24/7 Crypto (BTC/ETH/SOL) + Forex | Open Trades: 0 | Record: 18W-32L ($-507.93) | Equity: $9,492.07
+  [BTCUSD (M5  Live data-api.binance.vision)] Price=47136.27   | Watching for A+ Sniper setup...
+  [ETHUSD (M5  Live data-api.binance.vision)] Price=1522.94    | Watching for A+ Sniper setup...
+  [SOLUSD (M5  Live data-api.binance.vision)] Price=59.35      | Watching for A+ Sniper setup...
+
+[2026-12-23 21:04:15 UTC] Scanning 24/7 Crypto (BTC/ETH/SOL) + Forex | Open Trades: 0 | Record: 18W-32L ($-507.93) | Equity: $9,492.07
+  [BTCUSD (M5  Live data-api.binance.vision)] Price=47128.73   | Watching for A+ Sniper setup...
+  [ETHUSD (M5  Live data-api.binance.vision)] Price=1522.03    | Watching for A+ Sniper setup...
+  [SOLUSD (M5  Live data-api.binance.vision)] Price=59.3       | Watching for A+ Sniper setup...
+
+[2026-12-23 21:04:48 UTC] Scanning 24/7 Crypto (BTC/ETH/SOL) + Forex | Open Trades: 0 | Record: 18W-32L ($-507.93) | Equity: $9,492.07
+  [BTCUSD (M5  Live data-api.binance.vision)] Price=47113.87   | Watching for A+ Sniper setup...
+  [ETHUSD (M5  Live data-api.binance.vision)] Price=1521.69    | Watching for A+ Sniper setup...
+  [SOLUSD (M5  Live data-api.binance.vision)] Price=59.29      | Watching for A+ Sniper setup...
+
+[2026-12-23 21:05:22 UTC] Scanning 24/7 Crypto (BTC/ETH/SOL) + Forex | Open Trades: 0 | Record: 18W-32L ($-507.93) | Equity: $9,492.07
+==========================================================================
+  HIGH-CONFLUENCE SETUP DETECTED | BTCUSD (M5) | SELL (SHORT)
+==========================================================================
+  Timestamp (UTC)   : 2026-12-23 21:00 UTC
+  Market Regime     : TRENDING_UP
+  Confluence Score  : 99.7 / 100.0  [HYBRID_REGIME_KRONOS]
+--------------------------------------------------------------------------
+  Entry Price       : 47094.61000
+  Stop Loss (SL)    : 47396.92567  (Invalidation + ATR Buffer)
+  Take Profit 1     : 46867.87325  (0.8R -> Close 50% & Move SL to BE)
+  Take Profit 2     : 46610.90492  (1.6R -> Runner Target)
+  Suggested Lot     : 0.15 lots  (Risk: $45.35 / 0.50%)
+--------------------------------------------------------------------------
+  STRATEGY BREAKDOWN (Why this setup triggered):
+    [AGREES ] ICT             (conf   82%): BSL Liquidity Sweep above 47224.93 (high 47368.00) + Bearish FVG [47202.26-47259.78]
+    [NEUTRAL] BREAKOUT        (conf    0%): Inside compression box [46984.36 - 47368.00]
+    [NEUTRAL] TREND_PULLBACK  (conf    0%): Waiting for H1-aligned Connors RSI(2) pullback break
+    [AGREES ] DERIV_FLOW      (conf   86%): [okx_swap_full] Bearish Long-Squeeze Flow: Crowd 71% Long, Seller Taker 0.67x, Perp Discount -4.8bps
+--------------------------------------------------------------------------
+  KRONOS AI FORECAST (NeoQuasar/Kronos-base [Offline-Ready Simulation]): 10-Path Forecast: Bullish=18.2%, Bearish=81.8% | Expected 8-Bar Drift=-0.97 ATR
+==========================================================================
+  [COPILOT MODE: signal_only] Setup displayed for manual review. No automated order was placed.
+  [ETHUSD (M5  Live data-api.binance.vision)] Price=1521.53    | Watching for A+ Sniper setup...
+  [SOLUSD (M5  Live data-api.binance.vision)] Price=59.23      | Watching for A+ Sniper setup...
