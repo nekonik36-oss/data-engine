@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23 15:34:58 UTC",
+  "updated_utc": "2026-12-23 15:37:46 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 46319.28,
-    "ETHUSD": 1490.22,
-    "SOLUSD": 58.17
+    "BTCUSD": 46372.55,
+    "ETHUSD": 1492.28,
+    "SOLUSD": 58.22
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-23 15:32:46 UTC",
+    "updated_utc": "2026-12-23 15:37:44 UTC",
     "total_episodes": 2031,
     "strategy_stats": {
       "SND": {
@@ -1273,7 +1273,7 @@
         "tp2_price": 1505.0513,
         "opened_epoch": 1798039964.409439,
         "tp1_hit": false,
-        "peak_r": 0.023
+        "peak_r": 0.038
       },
       {
         "key": "SOLUSD:ICT",
@@ -1287,6 +1287,21 @@
         "tp1_price": 58.5318,
         "tp2_price": 58.8171,
         "opened_epoch": 1798039966.230021,
+        "tp1_hit": false,
+        "peak_r": 0.0
+      },
+      {
+        "key": "ETHUSD:DERIV_FLOW",
+        "symbol": "ETHUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "TRENDING_DOWN",
+        "entry_price": 1489.68,
+        "sl_price": 1498.4664,
+        "sl_dist": 8.7864,
+        "tp1_price": 1483.96884,
+        "tp2_price": 1476.93972,
+        "opened_epoch": 1798040264.816081,
         "tp1_hit": false,
         "peak_r": 0.0
       }
@@ -1312,7 +1327,7 @@
       "EURUSD:ICT": 1795793407.865747,
       "SOLUSD:DERIV_FLOW": 1797990029.272694,
       "BTCUSD:DERIV_FLOW": 1798012669.879671,
-      "ETHUSD:DERIV_FLOW": 1798012671.692134,
+      "ETHUSD:DERIV_FLOW": 1798040264.816081,
       "EURUSD:BREAKOUT": 1795792516.451569,
       "USDJPY:BREAKOUT": 1795103102.580275,
       "USDJPY:KRONOS": 1795410007.322975,
@@ -1330,7 +1345,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Gov Ueda Speaks @ 2026-12-24 01:05 UTC (in 9h 30m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Gov Ueda Speaks @ 2026-12-24 01:05 UTC (in 9h 27m)",
   "deriv_flow_status": "Graduated Live (690 eps, 57.9% WR, +0.42R EMA)",
-  "cycle_count": 5
+  "cycle_count": 10
 }
