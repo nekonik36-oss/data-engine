@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-22 21:29:15 UTC",
+  "updated_utc": "2026-12-23 01:40:29 UTC",
   "total_episodes": 2023,
   "strategy_stats": {
     "SND": {
@@ -657,7 +657,53 @@
     }
   ],
   "live_episodes": 42,
-  "active_shadow_trades": [],
+  "active_shadow_trades": [
+    {
+      "key": "BTCUSD:DERIV_FLOW",
+      "symbol": "BTCUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
+      "regime": "RANGING",
+      "entry_price": 47235.45,
+      "sl_price": 47510.1986,
+      "sl_dist": 274.7486,
+      "tp1_price": 47056.86341,
+      "tp2_price": 46837.06453,
+      "opened_epoch": 1797990025.7572,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    },
+    {
+      "key": "ETHUSD:DERIV_FLOW",
+      "symbol": "ETHUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
+      "regime": "RANGING",
+      "entry_price": 1522.5,
+      "sl_price": 1531.4321,
+      "sl_dist": 8.9321,
+      "tp1_price": 1516.69414,
+      "tp2_price": 1509.54846,
+      "opened_epoch": 1797990027.516021,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    },
+    {
+      "key": "SOLUSD:DERIV_FLOW",
+      "symbol": "SOLUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
+      "regime": "RANGING",
+      "entry_price": 59.0,
+      "sl_price": 59.38377,
+      "sl_dist": 0.38377,
+      "tp1_price": 58.75055,
+      "tp2_price": 58.44354,
+      "opened_epoch": 1797990029.272694,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    }
+  ],
   "shadow_cooldowns": {
     "ETHUSD:ICT": 1797904527.582343,
     "BTCUSD:BREAKOUT": 1797928322.681348,
@@ -677,9 +723,9 @@
     "XAUUSD:BREAKOUT": 1795104314.563999,
     "XAUUSD:SND": 1794811517.619458,
     "EURUSD:ICT": 1795793407.865747,
-    "SOLUSD:DERIV_FLOW": 1797955886.574264,
-    "BTCUSD:DERIV_FLOW": 1797956183.300706,
-    "ETHUSD:DERIV_FLOW": 1797955884.729304,
+    "SOLUSD:DERIV_FLOW": 1797990029.272694,
+    "BTCUSD:DERIV_FLOW": 1797990025.7572,
+    "ETHUSD:DERIV_FLOW": 1797990027.516021,
     "EURUSD:BREAKOUT": 1795792516.451569,
     "USDJPY:BREAKOUT": 1795103102.580275,
     "USDJPY:KRONOS": 1795410007.322975,
