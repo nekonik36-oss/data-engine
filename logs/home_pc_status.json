@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-23 20:55:19 UTC",
+  "updated_utc": "2026-12-23 20:56:26 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 47130.44,
-    "ETHUSD": 1521.08,
-    "SOLUSD": 59.26
+    "BTCUSD": 47145.35,
+    "ETHUSD": 1522.3,
+    "SOLUSD": 59.33
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-23 20:55:16 UTC",
-    "total_episodes": 2036,
+    "updated_utc": "2026-12-23 20:56:26 UTC",
+    "total_episodes": 2037,
     "strategy_stats": {
       "SND": {
         "trades": 85,
@@ -625,11 +625,11 @@
         "multiplier": 0.958
       },
       "DERIV_FLOW": {
-        "trades": 692,
-        "wins": 398,
+        "trades": 693,
+        "wins": 399,
         "losses": 291,
-        "ema_r": 0.272,
-        "multiplier": 1.068
+        "ema_r": 0.287,
+        "multiplier": 1.072
       }
     },
     "regime_strategy_multipliers": {
@@ -658,7 +658,7 @@
       "MACRO_NEWS_WINDOW:SND": 0.984,
       "MACRO_NEWS_WINDOW:TREND_PULLBACK": 0.966,
       "MACRO_NEWS_WINDOW:ICT": 1.041,
-      "TRENDING_UP:DERIV_FLOW": 1.051,
+      "TRENDING_UP:DERIV_FLOW": 1.058,
       "MACRO_NEWS_WINDOW:DERIV_FLOW": 0.983,
       "MACRO_NEWS_WINDOW:BREAKOUT": 1.016,
       "TRENDING_UP:SND": 0.915,
@@ -1261,21 +1261,6 @@
         "peak_r": 0.839
       },
       {
-        "key": "ETHUSD:DERIV_FLOW",
-        "symbol": "ETHUSD",
-        "strategy_name": "DERIV_FLOW",
-        "direction": "SHORT",
-        "regime": "TRENDING_UP",
-        "entry_price": 1523.39,
-        "sl_price": 1527.41878,
-        "sl_dist": 4.02878,
-        "tp1_price": 1520.77129,
-        "tp2_price": 1517.54826,
-        "opened_epoch": 1798059282.447969,
-        "tp1_hit": true,
-        "peak_r": 0.653
-      },
-      {
         "key": "SOLUSD:DERIV_FLOW",
         "symbol": "SOLUSD",
         "strategy_name": "DERIV_FLOW",
@@ -1303,7 +1288,7 @@
         "tp2_price": 46929.24333,
         "opened_epoch": 1798059316.913387,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.049
       }
     ],
     "shadow_cooldowns": {
@@ -1340,12 +1325,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 1976,
+    "shadow_episodes": 1977,
     "probation_strategies": [
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Gov Ueda Speaks @ 2026-12-24 01:05 UTC (in 4h 9m)",
-  "deriv_flow_status": "Graduated Live (692 eps, 57.8% WR, +0.27R EMA)",
-  "cycle_count": 2
+  "macro_shield": "Armed (-35m/+15m) | Next: JPY BOJ Gov Ueda Speaks @ 2026-12-24 01:05 UTC (in 4h 8m)",
+  "deriv_flow_status": "Graduated Live (693 eps, 57.8% WR, +0.29R EMA)",
+  "cycle_count": 4
 }
