@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24 15:05:21 UTC",
+  "updated_utc": "2026-12-24 15:06:58 UTC",
   "hostname": "ip-10-0-143-239",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 49324.61,
-    "ETHUSD": 1582.58,
-    "SOLUSD": 61.37
+    "BTCUSD": 49340.6,
+    "ETHUSD": 1583.81,
+    "SOLUSD": 61.4
   },
   "active_trades": {},
   "bot_stats": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 49425.10086,
         "opened_epoch": 1798124523.802981,
         "tp1_hit": true,
-        "peak_r": 1.062
+        "peak_r": 1.124
       },
       {
         "key": "ETHUSD:ICT",
@@ -1273,7 +1273,7 @@
         "tp2_price": 1587.16136,
         "opened_epoch": 1798124525.09199,
         "tp1_hit": true,
-        "peak_r": 0.897
+        "peak_r": 1.046
       },
       {
         "key": "BTCUSD:BREAKOUT",
@@ -1288,7 +1288,7 @@
         "tp2_price": 49674.64302,
         "opened_epoch": 1798124719.835891,
         "tp1_hit": false,
-        "peak_r": 0.181
+        "peak_r": 0.239
       },
       {
         "key": "SOLUSD:ICT",
@@ -1303,7 +1303,7 @@
         "tp2_price": 61.79692,
         "opened_epoch": 1798124721.08056,
         "tp1_hit": false,
-        "peak_r": 0.152
+        "peak_r": 0.243
       },
       {
         "key": "SOLUSD:BREAKOUT",
@@ -1318,7 +1318,7 @@
         "tp2_price": 61.79692,
         "opened_epoch": 1798124721.08155,
         "tp1_hit": false,
-        "peak_r": 0.152
+        "peak_r": 0.243
       }
     ],
     "shadow_cooldowns": {
@@ -1362,5 +1362,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (695 eps, 57.9% WR, +0.31R EMA)",
-  "cycle_count": 7
+  "cycle_count": 10
 }
