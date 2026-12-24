@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-24 15:09:42 UTC",
+  "updated_utc": "2026-12-24 15:10:50 UTC",
   "hostname": "ip-10-0-143-239",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 49408.25,
-    "ETHUSD": 1585.48,
-    "SOLUSD": 61.56
+    "BTCUSD": 49651.47,
+    "ETHUSD": 1594.03,
+    "SOLUSD": 61.86
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-24 15:09:09 UTC",
-    "total_episodes": 2045,
+    "updated_utc": "2026-12-24 15:10:49 UTC",
+    "total_episodes": 2047,
     "strategy_stats": {
       "SND": {
         "trades": 85,
@@ -597,18 +597,18 @@
         "multiplier": 1.001
       },
       "ICT": {
-        "trades": 487,
-        "wins": 251,
+        "trades": 488,
+        "wins": 252,
         "losses": 233,
-        "ema_r": 0.391,
-        "multiplier": 1.098
+        "ema_r": 0.453,
+        "multiplier": 1.113
       },
       "BREAKOUT": {
-        "trades": 340,
-        "wins": 192,
+        "trades": 341,
+        "wins": 193,
         "losses": 146,
-        "ema_r": 0.432,
-        "multiplier": 1.108
+        "ema_r": 0.491,
+        "multiplier": 1.123
       },
       "TREND_PULLBACK": {
         "trades": 207,
@@ -638,8 +638,8 @@
       "SESSION_SWEEP_WINDOW:TREND_PULLBACK": 0.837,
       "RANGING:TREND_PULLBACK": 1.111,
       "TRENDING_DOWN:TREND_PULLBACK": 1.149,
-      "SESSION_SWEEP_WINDOW:ICT": 0.995,
-      "SESSION_SWEEP_WINDOW:BREAKOUT": 1.02,
+      "SESSION_SWEEP_WINDOW:ICT": 1.014,
+      "SESSION_SWEEP_WINDOW:BREAKOUT": 1.039,
       "SESSION_SWEEP_WINDOW:KRONOS": 0.743,
       "TRENDING_DOWN:ICT": 1.087,
       "TRENDING_DOWN:KRONOS": 1.148,
@@ -1257,45 +1257,30 @@
         "tp1_price": 49453.9848,
         "tp2_price": 49674.64302,
         "opened_epoch": 1798124719.835891,
-        "tp1_hit": false,
-        "peak_r": 0.571
-      },
-      {
-        "key": "SOLUSD:ICT",
-        "symbol": "SOLUSD",
-        "strategy_name": "ICT",
-        "direction": "LONG",
-        "regime": "SESSION_SWEEP_WINDOW",
-        "entry_price": 61.32,
-        "sl_price": 60.99109,
-        "sl_dist": 0.32891,
-        "tp1_price": 61.53379,
-        "tp2_price": 61.79692,
-        "opened_epoch": 1798124721.08056,
         "tp1_hit": true,
-        "peak_r": 0.973
+        "peak_r": 1.366
       },
       {
-        "key": "SOLUSD:BREAKOUT",
-        "symbol": "SOLUSD",
+        "key": "ETHUSD:BREAKOUT",
+        "symbol": "ETHUSD",
         "strategy_name": "BREAKOUT",
         "direction": "LONG",
         "regime": "SESSION_SWEEP_WINDOW",
-        "entry_price": 61.32,
-        "sl_price": 60.99109,
-        "sl_dist": 0.32891,
-        "tp1_price": 61.53379,
-        "tp2_price": 61.79692,
-        "opened_epoch": 1798124721.08155,
-        "tp1_hit": true,
-        "peak_r": 0.973
+        "entry_price": 1591.21,
+        "sl_price": 1581.68015,
+        "sl_dist": 9.52985,
+        "tp1_price": 1597.4044,
+        "tp2_price": 1605.02828,
+        "opened_epoch": 1798125016.225616,
+        "tp1_hit": false,
+        "peak_r": 0.296
       }
     ],
     "shadow_cooldowns": {
       "ETHUSD:ICT": 1798124525.09199,
       "BTCUSD:BREAKOUT": 1798124719.835891,
       "BTCUSD:KRONOS": 1795403120.463123,
-      "ETHUSD:BREAKOUT": 1797928323.951679,
+      "ETHUSD:BREAKOUT": 1798125016.225616,
       "ETHUSD:KRONOS": 1795404309.575976,
       "SOLUSD:BREAKOUT": 1798124721.08155,
       "SOLUSD:KRONOS": 1795414818.395955,
@@ -1325,12 +1310,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 1985,
+    "shadow_episodes": 1987,
     "probation_strategies": [
       "SND"
     ]
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (695 eps, 57.9% WR, +0.31R EMA)",
-  "cycle_count": 15
+  "cycle_count": 17
 }
