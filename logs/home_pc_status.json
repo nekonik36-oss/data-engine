@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-25 07:31:55 UTC",
+  "updated_utc": "2026-12-25 07:34:42 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 49509.08,
-    "ETHUSD": 1568.48,
-    "SOLUSD": 61.46
+    "BTCUSD": 49628.45,
+    "ETHUSD": 1570.32,
+    "SOLUSD": 61.52
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-25 07:30:17 UTC",
+    "updated_utc": "2026-12-25 07:32:32 UTC",
     "total_episodes": 2053,
     "strategy_stats": {
       "SND": {
@@ -1289,6 +1289,36 @@
         "opened_epoch": 1798183817.548256,
         "tp1_hit": false,
         "peak_r": 0.0
+      },
+      {
+        "key": "ETHUSD:DERIV_FLOW",
+        "symbol": "ETHUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "SESSION_SWEEP_WINDOW",
+        "entry_price": 1568.28,
+        "sl_price": 1572.91432,
+        "sl_dist": 4.63432,
+        "tp1_price": 1565.26769,
+        "tp2_price": 1561.56023,
+        "opened_epoch": 1798183950.31796,
+        "tp1_hit": false,
+        "peak_r": 0.0
+      },
+      {
+        "key": "SOLUSD:DERIV_FLOW",
+        "symbol": "SOLUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "SESSION_SWEEP_WINDOW",
+        "entry_price": 61.42,
+        "sl_price": 61.61978,
+        "sl_dist": 0.19978,
+        "tp1_price": 61.29015,
+        "tp2_price": 61.13032,
+        "opened_epoch": 1798183952.074023,
+        "tp1_hit": false,
+        "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
@@ -1310,9 +1340,9 @@
       "XAUUSD:BREAKOUT": 1795104314.563999,
       "XAUUSD:SND": 1794811517.619458,
       "EURUSD:ICT": 1795793407.865747,
-      "SOLUSD:DERIV_FLOW": 1798159700.37734,
+      "SOLUSD:DERIV_FLOW": 1798183952.074023,
       "BTCUSD:DERIV_FLOW": 1798059280.53393,
-      "ETHUSD:DERIV_FLOW": 1798160000.408626,
+      "ETHUSD:DERIV_FLOW": 1798183950.31796,
       "EURUSD:BREAKOUT": 1795792516.451569,
       "USDJPY:BREAKOUT": 1795103102.580275,
       "USDJPY:KRONOS": 1795410007.322975,
@@ -1332,5 +1362,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (697 eps, 57.8% WR, +0.14R EMA)",
-  "cycle_count": 10
+  "cycle_count": 15
 }
