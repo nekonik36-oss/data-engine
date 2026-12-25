@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-25 15:10:23 UTC",
-  "total_episodes": 2058,
+  "updated_utc": "2026-12-25 15:12:00 UTC",
+  "total_episodes": 2059,
   "strategy_stats": {
     "SND": {
       "trades": 85,
@@ -10,11 +10,11 @@
       "multiplier": 1.001
     },
     "ICT": {
-      "trades": 489,
+      "trades": 490,
       "wins": 253,
-      "losses": 233,
-      "ema_r": 0.51,
-      "multiplier": 1.128
+      "losses": 234,
+      "ema_r": 0.389,
+      "multiplier": 1.097
     },
     "BREAKOUT": {
       "trades": 347,
@@ -51,7 +51,7 @@
     "SESSION_SWEEP_WINDOW:TREND_PULLBACK": 0.837,
     "RANGING:TREND_PULLBACK": 1.111,
     "TRENDING_DOWN:TREND_PULLBACK": 1.149,
-    "SESSION_SWEEP_WINDOW:ICT": 1.014,
+    "SESSION_SWEEP_WINDOW:ICT": 0.998,
     "SESSION_SWEEP_WINDOW:BREAKOUT": 1.059,
     "SESSION_SWEEP_WINDOW:KRONOS": 0.743,
     "TRENDING_DOWN:ICT": 1.087,
@@ -674,21 +674,6 @@
       "peak_r": 0.851
     },
     {
-      "key": "BTCUSD:ICT",
-      "symbol": "BTCUSD",
-      "strategy_name": "ICT",
-      "direction": "LONG",
-      "regime": "SESSION_SWEEP_WINDOW",
-      "entry_price": 49515.13,
-      "sl_price": 49287.83347,
-      "sl_dist": 227.29653,
-      "tp1_price": 49662.87274,
-      "tp2_price": 49844.70997,
-      "opened_epoch": 1798211129.176394,
-      "tp1_hit": false,
-      "peak_r": 0.0
-    },
-    {
       "key": "BTCUSD:BREAKOUT",
       "symbol": "BTCUSD",
       "strategy_name": "BREAKOUT",
@@ -701,7 +686,7 @@
       "tp2_price": 48948.76142,
       "opened_epoch": 1798211421.701759,
       "tp1_hit": false,
-      "peak_r": 0.0
+      "peak_r": 0.078
     },
     {
       "key": "ETHUSD:BREAKOUT",
@@ -768,7 +753,7 @@
     "EURUSD:SND": 1794841214.521494,
     "USDJPY:SND": 1795107610.766821
   },
-  "shadow_episodes": 1998,
+  "shadow_episodes": 1999,
   "probation_strategies": [
     "SND"
   ]
