@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 00:46:43 UTC",
+  "updated_utc": "2026-12-26 06:42:16 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "statistical_mc_fallback",
   "latest_prices": {
-    "BTCUSD": 49907.84,
-    "ETHUSD": 1588.16,
-    "SOLUSD": 61.27
+    "BTCUSD": 48989.93,
+    "ETHUSD": 1558.6,
+    "SOLUSD": 59.9
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-25 20:33:37 UTC",
+    "updated_utc": "2026-12-26 06:42:15 UTC",
     "total_episodes": 2062,
     "strategy_stats": {
       "SND": {
@@ -1244,7 +1244,23 @@
       }
     ],
     "live_episodes": 42,
-    "active_shadow_trades": [],
+    "active_shadow_trades": [
+      {
+        "key": "ETHUSD:DERIV_FLOW",
+        "symbol": "ETHUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "TRENDING_DOWN",
+        "entry_price": 1558.92,
+        "sl_price": 1562.65541,
+        "sl_dist": 3.73541,
+        "tp1_price": 1556.49199,
+        "tp2_price": 1553.50366,
+        "opened_epoch": 1798267335.033999,
+        "tp1_hit": false,
+        "peak_r": 0.086
+      }
+    ],
     "shadow_cooldowns": {
       "ETHUSD:ICT": 1798124525.09199,
       "BTCUSD:BREAKOUT": 1798211421.701759,
@@ -1266,7 +1282,7 @@
       "EURUSD:ICT": 1795793407.865747,
       "SOLUSD:DERIV_FLOW": 1798210966.843241,
       "BTCUSD:DERIV_FLOW": 1798059280.53393,
-      "ETHUSD:DERIV_FLOW": 1798183950.31796,
+      "ETHUSD:DERIV_FLOW": 1798267335.033999,
       "EURUSD:BREAKOUT": 1795792516.451569,
       "USDJPY:BREAKOUT": 1795103102.580275,
       "USDJPY:KRONOS": 1795410007.322975,
@@ -1286,5 +1302,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (700 eps, 57.8% WR, +0.23R EMA)",
-  "cycle_count": 20
+  "cycle_count": 1
 }
