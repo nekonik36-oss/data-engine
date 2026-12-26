@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 18:39:29 UTC",
+  "updated_utc": "2026-12-26 18:41:42 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 49720.08,
-    "ETHUSD": 1585.8,
-    "SOLUSD": 60.44
+    "BTCUSD": 49676.31,
+    "ETHUSD": 1584.68,
+    "SOLUSD": 60.4
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-26 18:39:29 UTC",
+    "updated_utc": "2026-12-26 18:40:03 UTC",
     "total_episodes": 2069,
     "strategy_stats": {
       "SND": {
@@ -1274,6 +1274,21 @@
         "opened_epoch": 1798310369.293475,
         "tp1_hit": true,
         "peak_r": 1.054
+      },
+      {
+        "key": "ETHUSD:TREND_PULLBACK",
+        "symbol": "ETHUSD",
+        "strategy_name": "TREND_PULLBACK",
+        "direction": "LONG",
+        "regime": "TRENDING_UP",
+        "entry_price": 1585.09,
+        "sl_price": 1581.37883,
+        "sl_dist": 3.71117,
+        "tp1_price": 1587.50226,
+        "tp2_price": 1590.47119,
+        "opened_epoch": 1798310403.562353,
+        "tp1_hit": false,
+        "peak_r": 0.013
       }
     ],
     "shadow_cooldowns": {
@@ -1287,7 +1302,7 @@
       "BTCUSD:ICT": 1798292758.95896,
       "SOLUSD:SND": 1796001903.284292,
       "SOLUSD:ICT": 1798124721.08056,
-      "ETHUSD:TREND_PULLBACK": 1798074735.090455,
+      "ETHUSD:TREND_PULLBACK": 1798310403.562353,
       "BTCUSD:TREND_PULLBACK": 1797809706.728427,
       "SOLUSD:TREND_PULLBACK": 1798267503.812109,
       "ETHUSD:SND": 1796127302.829666,
@@ -1317,5 +1332,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (704 eps, 57.5% WR, -0.05R EMA)",
-  "cycle_count": 1
+  "cycle_count": 5
 }
