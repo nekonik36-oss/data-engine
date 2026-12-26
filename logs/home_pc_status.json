@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 06:44:28 UTC",
+  "updated_utc": "2026-12-26 06:47:17 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -18,11 +18,11 @@
   "crypto_feed_source": "data-api.binance.vision",
   "live_equity": 9492.07,
   "telegram_configured": false,
-  "kronos_active_backend": "statistical_mc_fallback",
+  "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 48957.76,
-    "ETHUSD": 1558.23,
-    "SOLUSD": 59.85
+    "BTCUSD": 48937.88,
+    "ETHUSD": 1557.9,
+    "SOLUSD": 59.81
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-26 06:42:15 UTC",
+    "updated_utc": "2026-12-26 06:45:03 UTC",
     "total_episodes": 2062,
     "strategy_stats": {
       "SND": {
@@ -1258,7 +1258,22 @@
         "tp2_price": 1553.50366,
         "opened_epoch": 1798267335.033999,
         "tp1_hit": false,
-        "peak_r": 0.209
+        "peak_r": 0.273
+      },
+      {
+        "key": "SOLUSD:TREND_PULLBACK",
+        "symbol": "SOLUSD",
+        "strategy_name": "TREND_PULLBACK",
+        "direction": "SHORT",
+        "regime": "TRENDING_DOWN",
+        "entry_price": 59.86,
+        "sl_price": 60.01523,
+        "sl_dist": 0.15523,
+        "tp1_price": 59.7591,
+        "tp2_price": 59.63491,
+        "opened_epoch": 1798267503.812109,
+        "tp1_hit": false,
+        "peak_r": 0.322
       }
     ],
     "shadow_cooldowns": {
@@ -1274,7 +1289,7 @@
       "SOLUSD:ICT": 1798124721.08056,
       "ETHUSD:TREND_PULLBACK": 1798074735.090455,
       "BTCUSD:TREND_PULLBACK": 1797809706.728427,
-      "SOLUSD:TREND_PULLBACK": 1797232449.075409,
+      "SOLUSD:TREND_PULLBACK": 1798267503.812109,
       "ETHUSD:SND": 1796127302.829666,
       "BTCUSD:SND": 1797809706.727052,
       "XAUUSD:BREAKOUT": 1795104314.563999,
@@ -1302,5 +1317,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (700 eps, 57.8% WR, +0.23R EMA)",
-  "cycle_count": 5
+  "cycle_count": 10
 }
