@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27 20:03:39 UTC",
+  "updated_utc": "2026-12-27 20:05:48 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 50087.74,
-    "ETHUSD": 1605.3,
-    "SOLUSD": 60.99
+    "BTCUSD": 50070.19,
+    "ETHUSD": 1604.71,
+    "SOLUSD": 60.96
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-27 20:03:38 UTC",
+    "updated_utc": "2026-12-27 20:05:15 UTC",
     "total_episodes": 2076,
     "strategy_stats": {
       "SND": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 60.86207,
         "opened_epoch": 1798401818.916431,
         "tp1_hit": true,
-        "peak_r": 0.67
+        "peak_r": 0.914
       },
       {
         "key": "SOLUSD:ICT",
@@ -1273,12 +1273,27 @@
         "tp2_price": 60.86207,
         "opened_epoch": 1798401818.917497,
         "tp1_hit": true,
-        "peak_r": 0.67
+        "peak_r": 0.914
+      },
+      {
+        "key": "BTCUSD:BREAKOUT",
+        "symbol": "BTCUSD",
+        "strategy_name": "BREAKOUT",
+        "direction": "SHORT",
+        "regime": "RANGING",
+        "entry_price": 50061.22,
+        "sl_price": 50176.04846,
+        "sl_dist": 114.82846,
+        "tp1_price": 49986.5815,
+        "tp2_price": 49894.71873,
+        "opened_epoch": 1798401915.188774,
+        "tp1_hit": false,
+        "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
       "ETHUSD:ICT": 1798292760.920093,
-      "BTCUSD:BREAKOUT": 1798211421.701759,
+      "BTCUSD:BREAKOUT": 1798401915.188774,
       "BTCUSD:KRONOS": 1795403120.463123,
       "ETHUSD:BREAKOUT": 1798211422.368976,
       "ETHUSD:KRONOS": 1795404309.575976,
@@ -1315,7 +1330,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 70h 56m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 70h 54m)",
   "deriv_flow_status": "Graduated Live (708 eps, 57.6% WR, +0.02R EMA)",
-  "cycle_count": 1
+  "cycle_count": 5
 }
