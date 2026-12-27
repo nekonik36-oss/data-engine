@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27 01:59:13 UTC",
+  "updated_utc": "2026-12-27 08:17:37 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 49284.25,
-    "ETHUSD": 1580.55,
-    "SOLUSD": 59.85
+    "BTCUSD": 49643.15,
+    "ETHUSD": 1593.14,
+    "SOLUSD": 60.27
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-27 01:48:41 UTC",
+    "updated_utc": "2026-12-27 08:17:37 UTC",
     "total_episodes": 2075,
     "strategy_stats": {
       "SND": {
@@ -1244,7 +1244,23 @@
       }
     ],
     "live_episodes": 42,
-    "active_shadow_trades": [],
+    "active_shadow_trades": [
+      {
+        "key": "SOLUSD:DERIV_FLOW",
+        "symbol": "SOLUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "TRENDING_UP",
+        "entry_price": 60.3,
+        "sl_price": 60.45388,
+        "sl_dist": 0.15388,
+        "tp1_price": 60.19998,
+        "tp2_price": 60.07687,
+        "opened_epoch": 1798359457.236685,
+        "tp1_hit": false,
+        "peak_r": 0.195
+      }
+    ],
     "shadow_cooldowns": {
       "ETHUSD:ICT": 1798292760.920093,
       "BTCUSD:BREAKOUT": 1798211421.701759,
@@ -1264,7 +1280,7 @@
       "XAUUSD:BREAKOUT": 1795104314.563999,
       "XAUUSD:SND": 1794811517.619458,
       "EURUSD:ICT": 1795793407.865747,
-      "SOLUSD:DERIV_FLOW": 1798324048.179594,
+      "SOLUSD:DERIV_FLOW": 1798359457.236685,
       "BTCUSD:DERIV_FLOW": 1798059280.53393,
       "ETHUSD:DERIV_FLOW": 1798310367.249573,
       "EURUSD:BREAKOUT": 1795792516.451569,
@@ -1284,7 +1300,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 82h 42m)",
   "deriv_flow_status": "Graduated Live (707 eps, 57.7% WR, +0.11R EMA)",
-  "cycle_count": 20
+  "cycle_count": 1
 }
