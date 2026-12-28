@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2026-12-27 23:53:39 UTC",
-  "total_episodes": 2079,
+  "updated_utc": "2026-12-28 04:59:13 UTC",
+  "total_episodes": 2082,
   "strategy_stats": {
     "SND": {
       "trades": 85,
@@ -10,11 +10,11 @@
       "multiplier": 1.001
     },
     "ICT": {
-      "trades": 495,
+      "trades": 498,
       "wins": 256,
-      "losses": 236,
-      "ema_r": 0.424,
-      "multiplier": 1.106
+      "losses": 239,
+      "ema_r": 0.139,
+      "multiplier": 1.035
     },
     "BREAKOUT": {
       "trades": 350,
@@ -54,7 +54,7 @@
     "SESSION_SWEEP_WINDOW:ICT": 0.998,
     "SESSION_SWEEP_WINDOW:BREAKOUT": 1.049,
     "SESSION_SWEEP_WINDOW:KRONOS": 0.743,
-    "TRENDING_DOWN:ICT": 1.087,
+    "TRENDING_DOWN:ICT": 1.046,
     "TRENDING_DOWN:KRONOS": 1.148,
     "RANGING:BREAKOUT": 1.219,
     "RANGING:SND": 1.066,
@@ -659,49 +659,49 @@
   "live_episodes": 42,
   "active_shadow_trades": [
     {
-      "key": "BTCUSD:ICT",
-      "symbol": "BTCUSD",
-      "strategy_name": "ICT",
-      "direction": "LONG",
+      "key": "ETHUSD:DERIV_FLOW",
+      "symbol": "ETHUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
       "regime": "TRENDING_DOWN",
-      "entry_price": 49272.24,
-      "sl_price": 49028.57706,
-      "sl_dist": 243.66294,
-      "tp1_price": 49430.62091,
-      "tp2_price": 49625.55127,
-      "opened_epoch": 1798415615.800985,
+      "entry_price": 1556.71,
+      "sl_price": 1561.26484,
+      "sl_dist": 4.55484,
+      "tp1_price": 1553.74935,
+      "tp2_price": 1550.10548,
+      "opened_epoch": 1798433952.028581,
       "tp1_hit": false,
-      "peak_r": 0.073
+      "peak_r": 0.0
     },
     {
-      "key": "ETHUSD:ICT",
-      "symbol": "ETHUSD",
-      "strategy_name": "ICT",
-      "direction": "LONG",
-      "regime": "TRENDING_DOWN",
-      "entry_price": 1577.37,
-      "sl_price": 1569.61984,
-      "sl_dist": 7.75016,
-      "tp1_price": 1582.40761,
-      "tp2_price": 1588.60774,
-      "opened_epoch": 1798415617.615718,
+      "key": "SOLUSD:DERIV_FLOW",
+      "symbol": "SOLUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
+      "regime": "RANGING",
+      "entry_price": 59.15,
+      "sl_price": 59.32894,
+      "sl_dist": 0.17894,
+      "tp1_price": 59.03369,
+      "tp2_price": 58.89054,
+      "opened_epoch": 1798433953.283673,
       "tp1_hit": false,
-      "peak_r": 0.266
+      "peak_r": 0.0
     },
     {
       "key": "SOLUSD:ICT",
       "symbol": "SOLUSD",
       "strategy_name": "ICT",
       "direction": "LONG",
-      "regime": "TRENDING_DOWN",
-      "entry_price": 59.77,
-      "sl_price": 59.4533,
-      "sl_dist": 0.3167,
-      "tp1_price": 59.97585,
-      "tp2_price": 60.22921,
-      "opened_epoch": 1798415619.384515,
+      "regime": "RANGING",
+      "entry_price": 59.15,
+      "sl_price": 58.97106,
+      "sl_dist": 0.17894,
+      "tp1_price": 59.26631,
+      "tp2_price": 59.40946,
+      "opened_epoch": 1798433953.28525,
       "tp1_hit": false,
-      "peak_r": 0.221
+      "peak_r": 0.503
     }
   ],
   "shadow_cooldowns": {
@@ -714,7 +714,7 @@
     "SOLUSD:KRONOS": 1795414818.395955,
     "BTCUSD:ICT": 1798415615.800985,
     "SOLUSD:SND": 1796001903.284292,
-    "SOLUSD:ICT": 1798415619.384515,
+    "SOLUSD:ICT": 1798433953.28525,
     "ETHUSD:TREND_PULLBACK": 1798310403.562353,
     "BTCUSD:TREND_PULLBACK": 1797809706.728427,
     "SOLUSD:TREND_PULLBACK": 1798267503.812109,
@@ -723,9 +723,9 @@
     "XAUUSD:BREAKOUT": 1795104314.563999,
     "XAUUSD:SND": 1794811517.619458,
     "EURUSD:ICT": 1795793407.865747,
-    "SOLUSD:DERIV_FLOW": 1798401818.916431,
+    "SOLUSD:DERIV_FLOW": 1798433953.283673,
     "BTCUSD:DERIV_FLOW": 1798059280.53393,
-    "ETHUSD:DERIV_FLOW": 1798310367.249573,
+    "ETHUSD:DERIV_FLOW": 1798433952.028581,
     "EURUSD:BREAKOUT": 1795792516.451569,
     "USDJPY:BREAKOUT": 1795103102.580275,
     "USDJPY:KRONOS": 1795410007.322975,
@@ -738,7 +738,7 @@
     "EURUSD:SND": 1794841214.521494,
     "USDJPY:SND": 1795107610.766821
   },
-  "shadow_episodes": 2019,
+  "shadow_episodes": 2022,
   "probation_strategies": [
     "SND"
   ]
