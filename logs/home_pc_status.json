@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-28 23:59:39 UTC",
+  "updated_utc": "2026-12-29 06:06:51 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 49017.43,
-    "ETHUSD": 1574.43,
-    "SOLUSD": 60.1
+    "BTCUSD": 49048.4,
+    "ETHUSD": 1578.07,
+    "SOLUSD": 60.2
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-28 23:49:21 UTC",
-    "total_episodes": 2089,
+    "updated_utc": "2026-12-29 06:06:51 UTC",
+    "total_episodes": 2090,
     "strategy_stats": {
       "SND": {
         "trades": 85,
@@ -625,11 +625,11 @@
         "multiplier": 0.958
       },
       "DERIV_FLOW": {
-        "trades": 712,
+        "trades": 713,
         "wins": 409,
-        "losses": 300,
-        "ema_r": 0.112,
-        "multiplier": 1.028
+        "losses": 301,
+        "ema_r": 0.059,
+        "multiplier": 1.015
       }
     },
     "regime_strategy_multipliers": {
@@ -658,7 +658,7 @@
       "MACRO_NEWS_WINDOW:SND": 0.984,
       "MACRO_NEWS_WINDOW:TREND_PULLBACK": 0.966,
       "MACRO_NEWS_WINDOW:ICT": 1.041,
-      "TRENDING_UP:DERIV_FLOW": 1.078,
+      "TRENDING_UP:DERIV_FLOW": 1.069,
       "MACRO_NEWS_WINDOW:DERIV_FLOW": 0.983,
       "MACRO_NEWS_WINDOW:BREAKOUT": 1.016,
       "TRENDING_UP:SND": 0.915,
@@ -1246,19 +1246,49 @@
     "live_episodes": 42,
     "active_shadow_trades": [
       {
+        "key": "ETHUSD:DERIV_FLOW",
+        "symbol": "ETHUSD",
+        "strategy_name": "DERIV_FLOW",
+        "direction": "SHORT",
+        "regime": "RANGING",
+        "entry_price": 1576.91,
+        "sl_price": 1581.25103,
+        "sl_dist": 4.34103,
+        "tp1_price": 1574.08833,
+        "tp2_price": 1570.61551,
+        "opened_epoch": 1798524409.987914,
+        "tp1_hit": false,
+        "peak_r": 0.0
+      },
+      {
         "key": "SOLUSD:DERIV_FLOW",
         "symbol": "SOLUSD",
         "strategy_name": "DERIV_FLOW",
         "direction": "SHORT",
-        "regime": "TRENDING_UP",
-        "entry_price": 60.02,
-        "sl_price": 60.24405,
-        "sl_dist": 0.22405,
-        "tp1_price": 59.87437,
-        "tp2_price": 59.69513,
-        "opened_epoch": 1798501761.076308,
+        "regime": "RANGING",
+        "entry_price": 60.17,
+        "sl_price": 60.33774,
+        "sl_dist": 0.16774,
+        "tp1_price": 60.06097,
+        "tp2_price": 59.92677,
+        "opened_epoch": 1798524411.252506,
         "tp1_hit": false,
         "peak_r": 0.0
+      },
+      {
+        "key": "SOLUSD:TREND_PULLBACK",
+        "symbol": "SOLUSD",
+        "strategy_name": "TREND_PULLBACK",
+        "direction": "LONG",
+        "regime": "RANGING",
+        "entry_price": 60.17,
+        "sl_price": 60.00226,
+        "sl_dist": 0.16774,
+        "tp1_price": 60.27903,
+        "tp2_price": 60.41323,
+        "opened_epoch": 1798524411.253915,
+        "tp1_hit": false,
+        "peak_r": 0.179
       }
     ],
     "shadow_cooldowns": {
@@ -1274,15 +1304,15 @@
       "SOLUSD:ICT": 1798433953.28525,
       "ETHUSD:TREND_PULLBACK": 1798434309.757406,
       "BTCUSD:TREND_PULLBACK": 1797809706.728427,
-      "SOLUSD:TREND_PULLBACK": 1798267503.812109,
+      "SOLUSD:TREND_PULLBACK": 1798524411.253915,
       "ETHUSD:SND": 1796127302.829666,
       "BTCUSD:SND": 1797809706.727052,
       "XAUUSD:BREAKOUT": 1795104314.563999,
       "XAUUSD:SND": 1794811517.619458,
       "EURUSD:ICT": 1795793407.865747,
-      "SOLUSD:DERIV_FLOW": 1798501761.076308,
+      "SOLUSD:DERIV_FLOW": 1798524411.252506,
       "BTCUSD:DERIV_FLOW": 1798059280.53393,
-      "ETHUSD:DERIV_FLOW": 1798433952.028581,
+      "ETHUSD:DERIV_FLOW": 1798524409.987914,
       "EURUSD:BREAKOUT": 1795792516.451569,
       "USDJPY:BREAKOUT": 1795103102.580275,
       "USDJPY:KRONOS": 1795410007.322975,
@@ -1295,12 +1325,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 2029,
+    "shadow_episodes": 2030,
     "probation_strategies": [
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 43h 0m)",
-  "deriv_flow_status": "Graduated Live (712 eps, 57.7% WR, +0.11R EMA)",
-  "cycle_count": 20
+  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 36h 53m)",
+  "deriv_flow_status": "Graduated Live (713 eps, 57.6% WR, +0.06R EMA)",
+  "cycle_count": 1
 }
