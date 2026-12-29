@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 06:06:51 UTC",
+  "updated_utc": "2026-12-29 06:09:01 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 49048.4,
-    "ETHUSD": 1578.07,
-    "SOLUSD": 60.2
+    "BTCUSD": 49028.73,
+    "ETHUSD": 1575.82,
+    "SOLUSD": 60.21
   },
   "active_trades": {},
   "bot_stats": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 1570.61551,
         "opened_epoch": 1798524409.987914,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.251
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1288,7 +1288,7 @@
         "tp2_price": 60.41323,
         "opened_epoch": 1798524411.253915,
         "tp1_hit": false,
-        "peak_r": 0.179
+        "peak_r": 0.298
       }
     ],
     "shadow_cooldowns": {
@@ -1330,7 +1330,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 36h 53m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 36h 51m)",
   "deriv_flow_status": "Graduated Live (713 eps, 57.6% WR, +0.06R EMA)",
-  "cycle_count": 1
+  "cycle_count": 5
 }
