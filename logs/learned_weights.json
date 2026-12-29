@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 06:06:51 UTC",
+  "updated_utc": "2026-12-29 06:10:05 UTC",
   "total_episodes": 2090,
   "strategy_stats": {
     "SND": {
@@ -671,7 +671,7 @@
       "tp2_price": 1570.61551,
       "opened_epoch": 1798524409.987914,
       "tp1_hit": false,
-      "peak_r": 0.251
+      "peak_r": 0.528
     },
     {
       "key": "SOLUSD:DERIV_FLOW",
@@ -702,13 +702,28 @@
       "opened_epoch": 1798524411.253915,
       "tp1_hit": false,
       "peak_r": 0.298
+    },
+    {
+      "key": "ETHUSD:BREAKOUT",
+      "symbol": "ETHUSD",
+      "strategy_name": "BREAKOUT",
+      "direction": "SHORT",
+      "regime": "RANGING",
+      "entry_price": 1574.57,
+      "sl_price": 1579.02417,
+      "sl_dist": 4.45417,
+      "tp1_price": 1571.67479,
+      "tp2_price": 1568.11146,
+      "opened_epoch": 1798524605.432158,
+      "tp1_hit": false,
+      "peak_r": 0.0
     }
   ],
   "shadow_cooldowns": {
     "ETHUSD:ICT": 1798466615.689974,
     "BTCUSD:BREAKOUT": 1798401915.188774,
     "BTCUSD:KRONOS": 1795403120.463123,
-    "ETHUSD:BREAKOUT": 1798211422.368976,
+    "ETHUSD:BREAKOUT": 1798524605.432158,
     "ETHUSD:KRONOS": 1795404309.575976,
     "SOLUSD:BREAKOUT": 1798211423.045422,
     "SOLUSD:KRONOS": 1795414818.395955,
