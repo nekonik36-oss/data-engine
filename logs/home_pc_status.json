@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 15:00:21 UTC",
+  "updated_utc": "2026-12-29 15:02:32 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 48388.79,
-    "ETHUSD": 1551.69,
-    "SOLUSD": 59.78
+    "BTCUSD": 48348.77,
+    "ETHUSD": 1550.2,
+    "SOLUSD": 59.7
   },
   "active_trades": {},
   "bot_stats": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 48096.83292,
         "opened_epoch": 1798556417.554364,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.132
       },
       {
         "key": "ETHUSD:ICT",
@@ -1273,7 +1273,7 @@
         "tp2_price": 1541.34187,
         "opened_epoch": 1798556419.430313,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.181
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1288,7 +1288,7 @@
         "tp2_price": 59.41175,
         "opened_epoch": 1798556421.251999,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.283
       }
     ],
     "shadow_cooldowns": {
@@ -1330,7 +1330,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 27h 59m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 27h 57m)",
   "deriv_flow_status": "Graduated Live (715 eps, 57.7% WR, +0.23R EMA)",
-  "cycle_count": 1
+  "cycle_count": 5
 }
