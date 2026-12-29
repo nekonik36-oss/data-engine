@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 06:14:25 UTC",
+  "updated_utc": "2026-12-29 06:17:06 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 49045.43,
-    "ETHUSD": 1576.06,
-    "SOLUSD": 60.24
+    "BTCUSD": 49006.42,
+    "ETHUSD": 1574.74,
+    "SOLUSD": 60.13
   },
   "active_trades": {},
   "bot_stats": {
@@ -1258,7 +1258,7 @@
         "tp2_price": 1570.61551,
         "opened_epoch": 1798524409.987914,
         "tp1_hit": false,
-        "peak_r": 0.528
+        "peak_r": 0.647
       },
       {
         "key": "SOLUSD:DERIV_FLOW",
@@ -1273,7 +1273,7 @@
         "tp2_price": 59.92677,
         "opened_epoch": 1798524411.252506,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.298
       },
       {
         "key": "SOLUSD:TREND_PULLBACK",
@@ -1303,7 +1303,7 @@
         "tp2_price": 1568.11146,
         "opened_epoch": 1798524605.432158,
         "tp1_hit": false,
-        "peak_r": 0.0
+        "peak_r": 0.106
       }
     ],
     "shadow_cooldowns": {
@@ -1345,7 +1345,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 36h 45m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 36h 42m)",
   "deriv_flow_status": "Graduated Live (713 eps, 57.6% WR, +0.06R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
