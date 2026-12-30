@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-29 21:47:43 UTC",
+  "updated_utc": "2026-12-30 09:51:28 UTC",
   "total_episodes": 2098,
   "strategy_stats": {
     "SND": {
@@ -657,7 +657,23 @@
     }
   ],
   "live_episodes": 42,
-  "active_shadow_trades": [],
+  "active_shadow_trades": [
+    {
+      "key": "ETHUSD:DERIV_FLOW",
+      "symbol": "ETHUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
+      "regime": "SESSION_SWEEP_WINDOW",
+      "entry_price": 1574.24,
+      "sl_price": 1578.81778,
+      "sl_dist": 4.57778,
+      "tp1_price": 1571.26444,
+      "tp2_price": 1567.60221,
+      "opened_epoch": 1798624288.769866,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    }
+  ],
   "shadow_cooldowns": {
     "ETHUSD:ICT": 1798556419.430313,
     "BTCUSD:BREAKOUT": 1798401915.188774,
@@ -679,7 +695,7 @@
     "EURUSD:ICT": 1795793407.865747,
     "SOLUSD:DERIV_FLOW": 1798556421.251999,
     "BTCUSD:DERIV_FLOW": 1798059280.53393,
-    "ETHUSD:DERIV_FLOW": 1798524409.987914,
+    "ETHUSD:DERIV_FLOW": 1798624288.769866,
     "EURUSD:BREAKOUT": 1795792516.451569,
     "USDJPY:BREAKOUT": 1795103102.580275,
     "USDJPY:KRONOS": 1795410007.322975,
