@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30 17:28:12 UTC",
+  "updated_utc": "2026-12-30 17:30:25 UTC",
   "hostname": "runnervmee2he",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 48700.0,
-    "ETHUSD": 1569.92,
-    "SOLUSD": 59.5
+    "BTCUSD": 48669.94,
+    "ETHUSD": 1568.15,
+    "SOLUSD": 59.43
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-30 17:28:12 UTC",
+    "updated_utc": "2026-12-30 17:30:24 UTC",
     "total_episodes": 2099,
     "strategy_stats": {
       "SND": {
@@ -1259,17 +1259,47 @@
         "opened_epoch": 1798651692.059557,
         "tp1_hit": false,
         "peak_r": 0.0
+      },
+      {
+        "key": "BTCUSD:ICT",
+        "symbol": "BTCUSD",
+        "strategy_name": "ICT",
+        "direction": "LONG",
+        "regime": "RANGING",
+        "entry_price": 48701.17,
+        "sl_price": 48523.27467,
+        "sl_dist": 177.89533,
+        "tp1_price": 48816.80197,
+        "tp2_price": 48959.11823,
+        "opened_epoch": 1798651823.216867,
+        "tp1_hit": false,
+        "peak_r": 0.0
+      },
+      {
+        "key": "ETHUSD:ICT",
+        "symbol": "ETHUSD",
+        "strategy_name": "ICT",
+        "direction": "LONG",
+        "regime": "RANGING",
+        "entry_price": 1569.16,
+        "sl_price": 1562.11739,
+        "sl_dist": 7.04261,
+        "tp1_price": 1573.73769,
+        "tp2_price": 1579.37178,
+        "opened_epoch": 1798651824.151455,
+        "tp1_hit": false,
+        "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
-      "ETHUSD:ICT": 1798556419.430313,
+      "ETHUSD:ICT": 1798651824.151455,
       "BTCUSD:BREAKOUT": 1798401915.188774,
       "BTCUSD:KRONOS": 1795403120.463123,
       "ETHUSD:BREAKOUT": 1798524605.432158,
       "ETHUSD:KRONOS": 1795404309.575976,
       "SOLUSD:BREAKOUT": 1798211423.045422,
       "SOLUSD:KRONOS": 1795414818.395955,
-      "BTCUSD:ICT": 1798556417.554364,
+      "BTCUSD:ICT": 1798651823.216867,
       "SOLUSD:SND": 1796001903.284292,
       "SOLUSD:ICT": 1798556715.585062,
       "ETHUSD:TREND_PULLBACK": 1798434309.757406,
@@ -1300,7 +1330,7 @@
       "SND"
     ]
   },
-  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 1h 31m)",
+  "macro_shield": "Armed (-35m/+15m) | Next: USD FOMC Meeting Minutes @ 2026-12-30 19:00 UTC (in 1h 29m)",
   "deriv_flow_status": "Graduated Live (717 eps, 57.8% WR, +0.36R EMA)",
-  "cycle_count": 1
+  "cycle_count": 5
 }
