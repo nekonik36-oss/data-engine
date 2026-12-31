@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31 11:32:19 UTC",
+  "updated_utc": "2026-12-31 11:35:07 UTC",
   "hostname": "runnervmtxfie",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 51081.16,
-    "ETHUSD": 1640.26,
-    "SOLUSD": 61.16
+    "BTCUSD": 51091.39,
+    "ETHUSD": 1641.9,
+    "SOLUSD": 61.19
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-31 11:27:17 UTC",
+    "updated_utc": "2026-12-31 11:35:07 UTC",
     "total_episodes": 2106,
     "strategy_stats": {
       "SND": {
@@ -1259,6 +1259,21 @@
         "opened_epoch": 1798716437.398863,
         "tp1_hit": false,
         "peak_r": 0.053
+      },
+      {
+        "key": "SOLUSD:BREAKOUT",
+        "symbol": "SOLUSD",
+        "strategy_name": "BREAKOUT",
+        "direction": "LONG",
+        "regime": "TRENDING_UP",
+        "entry_price": 61.2,
+        "sl_price": 61.01364,
+        "sl_dist": 0.18636,
+        "tp1_price": 61.32113,
+        "tp2_price": 61.47022,
+        "opened_epoch": 1798716907.150912,
+        "tp1_hit": false,
+        "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
@@ -1267,7 +1282,7 @@
       "BTCUSD:KRONOS": 1795403120.463123,
       "ETHUSD:BREAKOUT": 1798524605.432158,
       "ETHUSD:KRONOS": 1795404309.575976,
-      "SOLUSD:BREAKOUT": 1798211423.045422,
+      "SOLUSD:BREAKOUT": 1798716907.150912,
       "SOLUSD:KRONOS": 1795414818.395955,
       "BTCUSD:ICT": 1798651823.216867,
       "SOLUSD:SND": 1796001903.284292,
@@ -1302,5 +1317,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (721 eps, 57.7% WR, +0.12R EMA)",
-  "cycle_count": 10
+  "cycle_count": 15
 }
