@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31 11:37:55 UTC",
+  "updated_utc": "2026-12-31 18:56:48 UTC",
   "hostname": "runnervmtxfie",
   "python_version": "3.12.16",
   "gpu": {
@@ -18,11 +18,11 @@
   "crypto_feed_source": "data-api.binance.vision",
   "live_equity": 9492.07,
   "telegram_configured": false,
-  "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
+  "kronos_active_backend": "statistical_mc_fallback",
   "latest_prices": {
-    "BTCUSD": 51121.35,
-    "ETHUSD": 1642.8,
-    "SOLUSD": 61.25
+    "BTCUSD": 49157.45,
+    "ETHUSD": 1580.41,
+    "SOLUSD": 59.23
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,8 +586,8 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2026-12-31 11:35:41 UTC",
-    "total_episodes": 2107,
+    "updated_utc": "2026-12-31 18:56:48 UTC",
+    "total_episodes": 2108,
     "strategy_stats": {
       "SND": {
         "trades": 85,
@@ -604,11 +604,11 @@
         "multiplier": 1.097
       },
       "BREAKOUT": {
-        "trades": 351,
+        "trades": 352,
         "wins": 200,
-        "losses": 149,
-        "ema_r": 0.514,
-        "multiplier": 1.129
+        "losses": 150,
+        "ema_r": 0.393,
+        "multiplier": 1.098
       },
       "TREND_PULLBACK": {
         "trades": 212,
@@ -650,7 +650,7 @@
       "TRENDING_UP:ICT": 1.064,
       "SESSION_SWEEP_WINDOW:SND": 0.836,
       "TRENDING_UP:KRONOS": 1.0,
-      "TRENDING_UP:BREAKOUT": 0.946,
+      "TRENDING_UP:BREAKOUT": 0.93,
       "TRENDING_UP:TREND_PULLBACK": 0.879,
       "RANGING:DERIV_FLOW": 1.381,
       "TRENDING_DOWN:DERIV_FLOW": 1.309,
@@ -1244,23 +1244,7 @@
       }
     ],
     "live_episodes": 42,
-    "active_shadow_trades": [
-      {
-        "key": "SOLUSD:BREAKOUT",
-        "symbol": "SOLUSD",
-        "strategy_name": "BREAKOUT",
-        "direction": "LONG",
-        "regime": "TRENDING_UP",
-        "entry_price": 61.2,
-        "sl_price": 61.01364,
-        "sl_dist": 0.18636,
-        "tp1_price": 61.32113,
-        "tp2_price": 61.47022,
-        "opened_epoch": 1798716907.150912,
-        "tp1_hit": false,
-        "peak_r": 0.429
-      }
-    ],
+    "active_shadow_trades": [],
     "shadow_cooldowns": {
       "ETHUSD:ICT": 1798651824.151455,
       "BTCUSD:BREAKOUT": 1798401915.188774,
@@ -1295,12 +1279,12 @@
       "EURUSD:SND": 1794841214.521494,
       "USDJPY:SND": 1795107610.766821
     },
-    "shadow_episodes": 2047,
+    "shadow_episodes": 2048,
     "probation_strategies": [
       "SND"
     ]
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (722 eps, 57.6% WR, +0.03R EMA)",
-  "cycle_count": 20
+  "cycle_count": 1
 }
