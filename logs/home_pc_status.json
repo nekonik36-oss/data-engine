@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-31 11:35:41 UTC",
+  "updated_utc": "2026-12-31 11:37:55 UTC",
   "hostname": "runnervmtxfie",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,8 +20,8 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 51102.84,
-    "ETHUSD": 1642.24,
+    "BTCUSD": 51121.35,
+    "ETHUSD": 1642.8,
     "SOLUSD": 61.25
   },
   "active_trades": {},
@@ -1258,7 +1258,7 @@
         "tp2_price": 61.47022,
         "opened_epoch": 1798716907.150912,
         "tp1_hit": false,
-        "peak_r": 0.268
+        "peak_r": 0.429
       }
     ],
     "shadow_cooldowns": {
@@ -1302,5 +1302,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (722 eps, 57.6% WR, +0.03R EMA)",
-  "cycle_count": 16
+  "cycle_count": 20
 }
