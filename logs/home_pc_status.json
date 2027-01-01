@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-01 21:57:54 UTC",
+  "updated_utc": "2027-01-01 22:00:39 UTC",
   "hostname": "runnervmtxfie",
   "python_version": "3.12.16",
   "gpu": {
@@ -20,9 +20,9 @@
   "telegram_configured": false,
   "kronos_active_backend": "NeoQuasar/Kronos-base [Offline-Ready Simulation]",
   "latest_prices": {
-    "BTCUSD": 47767.07,
-    "ETHUSD": 1569.1,
-    "SOLUSD": 59.31
+    "BTCUSD": 47845.14,
+    "ETHUSD": 1570.61,
+    "SOLUSD": 59.43
   },
   "active_trades": {},
   "bot_stats": {
@@ -586,7 +586,7 @@
     "crypto_book_pnl": -25.01
   },
   "learned_weights": {
-    "updated_utc": "2027-01-01 21:55:10 UTC",
+    "updated_utc": "2027-01-01 22:00:03 UTC",
     "total_episodes": 2111,
     "strategy_stats": {
       "SND": {
@@ -1288,7 +1288,7 @@
         "tp2_price": 1583.59678,
         "opened_epoch": 1798840510.124068,
         "tp1_hit": false,
-        "peak_r": 0.03
+        "peak_r": 0.278
       },
       {
         "key": "SOLUSD:ICT",
@@ -1303,7 +1303,22 @@
         "tp2_price": 59.84715,
         "opened_epoch": 1798840510.760563,
         "tp1_hit": false,
-        "peak_r": 0.027
+        "peak_r": 0.405
+      },
+      {
+        "key": "BTCUSD:ICT",
+        "symbol": "BTCUSD",
+        "strategy_name": "ICT",
+        "direction": "LONG",
+        "regime": "TRENDING_DOWN",
+        "entry_price": 47847.46,
+        "sl_price": 47554.20797,
+        "sl_dist": 293.25203,
+        "tp1_price": 48038.07382,
+        "tp2_price": 48272.67544,
+        "opened_epoch": 1798840803.66373,
+        "tp1_hit": false,
+        "peak_r": 0.0
       }
     ],
     "shadow_cooldowns": {
@@ -1314,7 +1329,7 @@
       "ETHUSD:KRONOS": 1795404309.575976,
       "SOLUSD:BREAKOUT": 1798716907.150912,
       "SOLUSD:KRONOS": 1795414818.395955,
-      "BTCUSD:ICT": 1798651823.216867,
+      "BTCUSD:ICT": 1798840803.66373,
       "SOLUSD:SND": 1796001903.284292,
       "SOLUSD:ICT": 1798840510.760563,
       "ETHUSD:TREND_PULLBACK": 1798688109.422227,
@@ -1347,5 +1362,5 @@
   },
   "macro_shield": "Armed (-35m/+15m Red-Folder USD/EUR/JPY)",
   "deriv_flow_status": "Graduated Live (725 eps, 57.6% WR, +0.12R EMA)",
-  "cycle_count": 15
+  "cycle_count": 20
 }
