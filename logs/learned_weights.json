@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2027-01-02 02:34:50 UTC",
+  "updated_utc": "2027-01-02 09:29:39 UTC",
   "total_episodes": 2119,
   "strategy_stats": {
     "SND": {
@@ -657,7 +657,53 @@
     }
   ],
   "live_episodes": 42,
-  "active_shadow_trades": [],
+  "active_shadow_trades": [
+    {
+      "key": "ETHUSD:DERIV_FLOW",
+      "symbol": "ETHUSD",
+      "strategy_name": "DERIV_FLOW",
+      "direction": "SHORT",
+      "regime": "TRENDING_DOWN",
+      "entry_price": 1524.84,
+      "sl_price": 1529.2778,
+      "sl_dist": 4.4378,
+      "tp1_price": 1521.95543,
+      "tp2_price": 1518.40519,
+      "opened_epoch": 1798882179.93653,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    },
+    {
+      "key": "ETHUSD:SND",
+      "symbol": "ETHUSD",
+      "strategy_name": "SND",
+      "direction": "SHORT",
+      "regime": "TRENDING_DOWN",
+      "entry_price": 1524.84,
+      "sl_price": 1529.2778,
+      "sl_dist": 4.4378,
+      "tp1_price": 1521.95543,
+      "tp2_price": 1518.40519,
+      "opened_epoch": 1798882179.937774,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    },
+    {
+      "key": "ETHUSD:TREND_PULLBACK",
+      "symbol": "ETHUSD",
+      "strategy_name": "TREND_PULLBACK",
+      "direction": "SHORT",
+      "regime": "TRENDING_DOWN",
+      "entry_price": 1524.84,
+      "sl_price": 1529.2778,
+      "sl_dist": 4.4378,
+      "tp1_price": 1521.95543,
+      "tp2_price": 1518.40519,
+      "opened_epoch": 1798882179.938634,
+      "tp1_hit": false,
+      "peak_r": 0.0
+    }
+  ],
   "shadow_cooldowns": {
     "ETHUSD:ICT": 1798840510.124068,
     "BTCUSD:BREAKOUT": 1798401915.188774,
@@ -669,17 +715,17 @@
     "BTCUSD:ICT": 1798840803.66373,
     "SOLUSD:SND": 1796001903.284292,
     "SOLUSD:ICT": 1798840510.760563,
-    "ETHUSD:TREND_PULLBACK": 1798688109.422227,
+    "ETHUSD:TREND_PULLBACK": 1798882179.938634,
     "BTCUSD:TREND_PULLBACK": 1797809706.728427,
     "SOLUSD:TREND_PULLBACK": 1798524411.253915,
-    "ETHUSD:SND": 1796127302.829666,
+    "ETHUSD:SND": 1798882179.937774,
     "BTCUSD:SND": 1797809706.727052,
     "XAUUSD:BREAKOUT": 1795104314.563999,
     "XAUUSD:SND": 1794811517.619458,
     "EURUSD:ICT": 1795793407.865747,
     "SOLUSD:DERIV_FLOW": 1798856802.087371,
     "BTCUSD:DERIV_FLOW": 1798856799.513834,
-    "ETHUSD:DERIV_FLOW": 1798856800.811922,
+    "ETHUSD:DERIV_FLOW": 1798882179.93653,
     "EURUSD:BREAKOUT": 1795792516.451569,
     "USDJPY:BREAKOUT": 1795103102.580275,
     "USDJPY:KRONOS": 1795410007.322975,
