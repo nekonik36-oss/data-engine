@@ -1,6 +1,6 @@
 {
-  "updated_utc": "2027-01-02 02:26:42 UTC",
-  "total_episodes": 2116,
+  "updated_utc": "2027-01-02 02:30:29 UTC",
+  "total_episodes": 2118,
   "strategy_stats": {
     "SND": {
       "trades": 85,
@@ -38,11 +38,11 @@
       "multiplier": 0.958
     },
     "DERIV_FLOW": {
-      "trades": 727,
-      "wins": 418,
+      "trades": 729,
+      "wins": 420,
       "losses": 306,
-      "ema_r": 0.282,
-      "multiplier": 1.071
+      "ema_r": 0.309,
+      "multiplier": 1.077
     }
   },
   "regime_strategy_multipliers": {
@@ -66,7 +66,7 @@
     "TRENDING_UP:BREAKOUT": 0.93,
     "TRENDING_UP:TREND_PULLBACK": 0.879,
     "RANGING:DERIV_FLOW": 1.384,
-    "TRENDING_DOWN:DERIV_FLOW": 1.347,
+    "TRENDING_DOWN:DERIV_FLOW": 1.361,
     "SESSION_SWEEP_WINDOW:DERIV_FLOW": 1.165,
     "MACRO_NEWS_WINDOW:SND": 0.984,
     "MACRO_NEWS_WINDOW:TREND_PULLBACK": 0.966,
@@ -659,21 +659,6 @@
   "live_episodes": 42,
   "active_shadow_trades": [
     {
-      "key": "BTCUSD:DERIV_FLOW",
-      "symbol": "BTCUSD",
-      "strategy_name": "DERIV_FLOW",
-      "direction": "SHORT",
-      "regime": "TRENDING_DOWN",
-      "entry_price": 47328.36,
-      "sl_price": 47515.95909,
-      "sl_dist": 187.59909,
-      "tp1_price": 47206.42059,
-      "tp2_price": 47056.34131,
-      "opened_epoch": 1798856799.513834,
-      "tp1_hit": true,
-      "peak_r": 0.722
-    },
-    {
       "key": "ETHUSD:DERIV_FLOW",
       "symbol": "ETHUSD",
       "strategy_name": "DERIV_FLOW",
@@ -687,21 +672,6 @@
       "opened_epoch": 1798856800.811922,
       "tp1_hit": true,
       "peak_r": 0.843
-    },
-    {
-      "key": "SOLUSD:DERIV_FLOW",
-      "symbol": "SOLUSD",
-      "strategy_name": "DERIV_FLOW",
-      "direction": "SHORT",
-      "regime": "TRENDING_DOWN",
-      "entry_price": 58.2,
-      "sl_price": 58.48075,
-      "sl_dist": 0.28075,
-      "tp1_price": 58.01751,
-      "tp2_price": 57.79292,
-      "opened_epoch": 1798856802.087371,
-      "tp1_hit": true,
-      "peak_r": 0.677
     }
   ],
   "shadow_cooldowns": {
@@ -738,7 +708,7 @@
     "EURUSD:SND": 1794841214.521494,
     "USDJPY:SND": 1795107610.766821
   },
-  "shadow_episodes": 2056,
+  "shadow_episodes": 2058,
   "probation_strategies": [
     "SND"
   ]
